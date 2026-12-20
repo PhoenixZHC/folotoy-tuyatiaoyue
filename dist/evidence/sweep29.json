@@ -1,0 +1,1442 @@
+[
+  {
+    "trial": 0,
+    "kind": "press",
+    "recognition": 24,
+    "ready": 24,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 0,
+    "kind": "reverse",
+    "recognition": 40,
+    "ready": 90,
+    "displacement": 9.5,
+    "coast": 0.75
+  },
+  {
+    "trial": 0,
+    "kind": "release",
+    "recognition": 30,
+    "ready": 80,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 1,
+    "kind": "press",
+    "recognition": 22,
+    "ready": 22,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 1,
+    "kind": "reverse",
+    "recognition": 32,
+    "ready": 82,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 1,
+    "kind": "release",
+    "recognition": 22,
+    "ready": 72,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 2,
+    "kind": "press",
+    "recognition": 18,
+    "ready": 18,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 2,
+    "kind": "reverse",
+    "recognition": 26,
+    "ready": 76,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 2,
+    "kind": "release",
+    "recognition": 26,
+    "ready": 76,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 3,
+    "kind": "press",
+    "recognition": 14,
+    "ready": 14,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 3,
+    "kind": "reverse",
+    "recognition": 36,
+    "ready": 86,
+    "displacement": 9.5,
+    "coast": 0.75
+  },
+  {
+    "trial": 3,
+    "kind": "release",
+    "recognition": 28,
+    "ready": 80,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 4,
+    "kind": "press",
+    "recognition": 26,
+    "ready": 26,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 4,
+    "kind": "reverse",
+    "recognition": 30,
+    "ready": 80,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 4,
+    "kind": "release",
+    "recognition": 32,
+    "ready": 82,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 5,
+    "kind": "press",
+    "recognition": 26,
+    "ready": 26,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 5,
+    "kind": "reverse",
+    "recognition": 38,
+    "ready": 88,
+    "displacement": 9.5,
+    "coast": 0.75
+  },
+  {
+    "trial": 5,
+    "kind": "release",
+    "recognition": 22,
+    "ready": 72,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 6,
+    "kind": "press",
+    "recognition": 24,
+    "ready": 24,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 6,
+    "kind": "reverse",
+    "recognition": 30,
+    "ready": 80,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 6,
+    "kind": "release",
+    "recognition": 24,
+    "ready": 76,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 7,
+    "kind": "press",
+    "recognition": 18,
+    "ready": 18,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 7,
+    "kind": "reverse",
+    "recognition": 40,
+    "ready": 90,
+    "displacement": 9.5,
+    "coast": 0.75
+  },
+  {
+    "trial": 7,
+    "kind": "release",
+    "recognition": 30,
+    "ready": 80,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 8,
+    "kind": "press",
+    "recognition": 16,
+    "ready": 16,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 8,
+    "kind": "reverse",
+    "recognition": 34,
+    "ready": 86,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 8,
+    "kind": "release",
+    "recognition": 28,
+    "ready": 78,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 9,
+    "kind": "press",
+    "recognition": 32,
+    "ready": 32,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 9,
+    "kind": "reverse",
+    "recognition": 26,
+    "ready": 76,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 9,
+    "kind": "release",
+    "recognition": 20,
+    "ready": 70,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 10,
+    "kind": "press",
+    "recognition": 26,
+    "ready": 26,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 10,
+    "kind": "reverse",
+    "recognition": 36,
+    "ready": 86,
+    "displacement": 9.5,
+    "coast": 0.75
+  },
+  {
+    "trial": 10,
+    "kind": "release",
+    "recognition": 28,
+    "ready": 76,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 11,
+    "kind": "press",
+    "recognition": 24,
+    "ready": 24,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 11,
+    "kind": "reverse",
+    "recognition": 30,
+    "ready": 80,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 11,
+    "kind": "release",
+    "recognition": 28,
+    "ready": 76,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 12,
+    "kind": "press",
+    "recognition": 22,
+    "ready": 22,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 12,
+    "kind": "reverse",
+    "recognition": 40,
+    "ready": 88,
+    "displacement": 9.5,
+    "coast": 0.75
+  },
+  {
+    "trial": 12,
+    "kind": "release",
+    "recognition": 32,
+    "ready": 82,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 13,
+    "kind": "press",
+    "recognition": 20,
+    "ready": 20,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 13,
+    "kind": "reverse",
+    "recognition": 30,
+    "ready": 80,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 13,
+    "kind": "release",
+    "recognition": 22,
+    "ready": 72,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 14,
+    "kind": "press",
+    "recognition": 32,
+    "ready": 32,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 14,
+    "kind": "reverse",
+    "recognition": 24,
+    "ready": 74,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 14,
+    "kind": "release",
+    "recognition": 24,
+    "ready": 74,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 15,
+    "kind": "press",
+    "recognition": 24,
+    "ready": 24,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 15,
+    "kind": "reverse",
+    "recognition": 34,
+    "ready": 84,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 15,
+    "kind": "release",
+    "recognition": 28,
+    "ready": 78,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 16,
+    "kind": "press",
+    "recognition": 20,
+    "ready": 20,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 16,
+    "kind": "reverse",
+    "recognition": 28,
+    "ready": 78,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 16,
+    "kind": "release",
+    "recognition": 30,
+    "ready": 80,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 17,
+    "kind": "press",
+    "recognition": 18,
+    "ready": 18,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 17,
+    "kind": "reverse",
+    "recognition": 36,
+    "ready": 86,
+    "displacement": 9.5,
+    "coast": 0.75
+  },
+  {
+    "trial": 17,
+    "kind": "release",
+    "recognition": 36,
+    "ready": 86,
+    "displacement": 10.25,
+    "coast": 1.5
+  },
+  {
+    "trial": 18,
+    "kind": "press",
+    "recognition": 16,
+    "ready": 16,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 18,
+    "kind": "reverse",
+    "recognition": 28,
+    "ready": 78,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 18,
+    "kind": "release",
+    "recognition": 24,
+    "ready": 74,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 19,
+    "kind": "press",
+    "recognition": 30,
+    "ready": 30,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 19,
+    "kind": "reverse",
+    "recognition": 38,
+    "ready": 88,
+    "displacement": 9.5,
+    "coast": 0.75
+  },
+  {
+    "trial": 19,
+    "kind": "release",
+    "recognition": 26,
+    "ready": 76,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 20,
+    "kind": "press",
+    "recognition": 26,
+    "ready": 26,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 20,
+    "kind": "reverse",
+    "recognition": 32,
+    "ready": 82,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 20,
+    "kind": "release",
+    "recognition": 30,
+    "ready": 80,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 21,
+    "kind": "press",
+    "recognition": 24,
+    "ready": 24,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 21,
+    "kind": "reverse",
+    "recognition": 26,
+    "ready": 74,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 21,
+    "kind": "release",
+    "recognition": 20,
+    "ready": 70,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 22,
+    "kind": "press",
+    "recognition": 22,
+    "ready": 22,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 22,
+    "kind": "reverse",
+    "recognition": 34,
+    "ready": 84,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 22,
+    "kind": "release",
+    "recognition": 20,
+    "ready": 70,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 23,
+    "kind": "press",
+    "recognition": 18,
+    "ready": 18,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 23,
+    "kind": "reverse",
+    "recognition": 28,
+    "ready": 78,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 23,
+    "kind": "release",
+    "recognition": 26,
+    "ready": 76,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 24,
+    "kind": "press",
+    "recognition": 30,
+    "ready": 30,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 24,
+    "kind": "reverse",
+    "recognition": 22,
+    "ready": 72,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 24,
+    "kind": "release",
+    "recognition": 28,
+    "ready": 78,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 25,
+    "kind": "press",
+    "recognition": 28,
+    "ready": 28,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 25,
+    "kind": "reverse",
+    "recognition": 30,
+    "ready": 80,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 25,
+    "kind": "release",
+    "recognition": 34,
+    "ready": 84,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 26,
+    "kind": "press",
+    "recognition": 24,
+    "ready": 24,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 26,
+    "kind": "reverse",
+    "recognition": 22,
+    "ready": 72,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 26,
+    "kind": "release",
+    "recognition": 24,
+    "ready": 74,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 27,
+    "kind": "press",
+    "recognition": 22,
+    "ready": 22,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 27,
+    "kind": "reverse",
+    "recognition": 32,
+    "ready": 82,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 27,
+    "kind": "release",
+    "recognition": 24,
+    "ready": 74,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 28,
+    "kind": "press",
+    "recognition": 20,
+    "ready": 20,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 28,
+    "kind": "reverse",
+    "recognition": 24,
+    "ready": 74,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 28,
+    "kind": "release",
+    "recognition": 32,
+    "ready": 82,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 29,
+    "kind": "press",
+    "recognition": 14,
+    "ready": 14,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 29,
+    "kind": "reverse",
+    "recognition": 36,
+    "ready": 86,
+    "displacement": 9.5,
+    "coast": 0.75
+  },
+  {
+    "trial": 29,
+    "kind": "release",
+    "recognition": 32,
+    "ready": 82,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 30,
+    "kind": "press",
+    "recognition": 24,
+    "ready": 24,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 30,
+    "kind": "reverse",
+    "recognition": 28,
+    "ready": 78,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 30,
+    "kind": "release",
+    "recognition": 20,
+    "ready": 70,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 31,
+    "kind": "press",
+    "recognition": 22,
+    "ready": 22,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 31,
+    "kind": "reverse",
+    "recognition": 36,
+    "ready": 86,
+    "displacement": 9.5,
+    "coast": 0.75
+  },
+  {
+    "trial": 31,
+    "kind": "release",
+    "recognition": 28,
+    "ready": 78,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 32,
+    "kind": "press",
+    "recognition": 18,
+    "ready": 18,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 32,
+    "kind": "reverse",
+    "recognition": 30,
+    "ready": 80,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 32,
+    "kind": "release",
+    "recognition": 28,
+    "ready": 78,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 33,
+    "kind": "press",
+    "recognition": 32,
+    "ready": 32,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 33,
+    "kind": "reverse",
+    "recognition": 22,
+    "ready": 72,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 33,
+    "kind": "release",
+    "recognition": 34,
+    "ready": 84,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 34,
+    "kind": "press",
+    "recognition": 28,
+    "ready": 28,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 34,
+    "kind": "reverse",
+    "recognition": 34,
+    "ready": 84,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 34,
+    "kind": "release",
+    "recognition": 22,
+    "ready": 72,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 35,
+    "kind": "press",
+    "recognition": 26,
+    "ready": 26,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 35,
+    "kind": "reverse",
+    "recognition": 26,
+    "ready": 76,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 35,
+    "kind": "release",
+    "recognition": 24,
+    "ready": 74,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 36,
+    "kind": "press",
+    "recognition": 22,
+    "ready": 22,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 36,
+    "kind": "reverse",
+    "recognition": 36,
+    "ready": 86,
+    "displacement": 9.5,
+    "coast": 0.75
+  },
+  {
+    "trial": 36,
+    "kind": "release",
+    "recognition": 28,
+    "ready": 78,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 37,
+    "kind": "press",
+    "recognition": 20,
+    "ready": 20,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 37,
+    "kind": "reverse",
+    "recognition": 30,
+    "ready": 80,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 37,
+    "kind": "release",
+    "recognition": 30,
+    "ready": 80,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 38,
+    "kind": "press",
+    "recognition": 16,
+    "ready": 16,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 38,
+    "kind": "reverse",
+    "recognition": 38,
+    "ready": 88,
+    "displacement": 9.5,
+    "coast": 0.75
+  },
+  {
+    "trial": 38,
+    "kind": "release",
+    "recognition": 20,
+    "ready": 70,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 39,
+    "kind": "press",
+    "recognition": 30,
+    "ready": 30,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 39,
+    "kind": "reverse",
+    "recognition": 32,
+    "ready": 82,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 39,
+    "kind": "release",
+    "recognition": 24,
+    "ready": 74,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 40,
+    "kind": "press",
+    "recognition": 28,
+    "ready": 28,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 40,
+    "kind": "reverse",
+    "recognition": 24,
+    "ready": 74,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 40,
+    "kind": "release",
+    "recognition": 26,
+    "ready": 76,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 41,
+    "kind": "press",
+    "recognition": 26,
+    "ready": 26,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 41,
+    "kind": "reverse",
+    "recognition": 32,
+    "ready": 82,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 41,
+    "kind": "release",
+    "recognition": 34,
+    "ready": 84,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 42,
+    "kind": "press",
+    "recognition": 20,
+    "ready": 20,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 42,
+    "kind": "reverse",
+    "recognition": 28,
+    "ready": 78,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 42,
+    "kind": "release",
+    "recognition": 20,
+    "ready": 70,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 43,
+    "kind": "press",
+    "recognition": 18,
+    "ready": 18,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 43,
+    "kind": "reverse",
+    "recognition": 36,
+    "ready": 88,
+    "displacement": 9.5,
+    "coast": 0.75
+  },
+  {
+    "trial": 43,
+    "kind": "release",
+    "recognition": 22,
+    "ready": 72,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 44,
+    "kind": "press",
+    "recognition": 14,
+    "ready": 14,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 44,
+    "kind": "reverse",
+    "recognition": 30,
+    "ready": 80,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 44,
+    "kind": "release",
+    "recognition": 28,
+    "ready": 78,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 45,
+    "kind": "press",
+    "recognition": 24,
+    "ready": 24,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 45,
+    "kind": "reverse",
+    "recognition": 38,
+    "ready": 90,
+    "displacement": 9.5,
+    "coast": 0.75
+  },
+  {
+    "trial": 45,
+    "kind": "release",
+    "recognition": 28,
+    "ready": 78,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 46,
+    "kind": "press",
+    "recognition": 22,
+    "ready": 22,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 46,
+    "kind": "reverse",
+    "recognition": 32,
+    "ready": 82,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 46,
+    "kind": "release",
+    "recognition": 34,
+    "ready": 84,
+    "displacement": 10.25,
+    "coast": 1.5
+  },
+  {
+    "trial": 47,
+    "kind": "press",
+    "recognition": 18,
+    "ready": 18,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 47,
+    "kind": "reverse",
+    "recognition": 26,
+    "ready": 76,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 47,
+    "kind": "release",
+    "recognition": 24,
+    "ready": 74,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 48,
+    "kind": "press",
+    "recognition": 14,
+    "ready": 14,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 48,
+    "kind": "reverse",
+    "recognition": 34,
+    "ready": 84,
+    "displacement": 9.5,
+    "coast": 0.75
+  },
+  {
+    "trial": 48,
+    "kind": "release",
+    "recognition": 26,
+    "ready": 76,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 49,
+    "kind": "press",
+    "recognition": 30,
+    "ready": 30,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 49,
+    "kind": "reverse",
+    "recognition": 26,
+    "ready": 76,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 49,
+    "kind": "release",
+    "recognition": 32,
+    "ready": 82,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 50,
+    "kind": "press",
+    "recognition": 26,
+    "ready": 26,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 50,
+    "kind": "reverse",
+    "recognition": 36,
+    "ready": 86,
+    "displacement": 9.5,
+    "coast": 0.75
+  },
+  {
+    "trial": 50,
+    "kind": "release",
+    "recognition": 20,
+    "ready": 70,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 51,
+    "kind": "press",
+    "recognition": 22,
+    "ready": 22,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 51,
+    "kind": "reverse",
+    "recognition": 30,
+    "ready": 80,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 51,
+    "kind": "release",
+    "recognition": 22,
+    "ready": 72,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 52,
+    "kind": "press",
+    "recognition": 20,
+    "ready": 20,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 52,
+    "kind": "reverse",
+    "recognition": 38,
+    "ready": 88,
+    "displacement": 9.5,
+    "coast": 0.75
+  },
+  {
+    "trial": 52,
+    "kind": "release",
+    "recognition": 28,
+    "ready": 78,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 53,
+    "kind": "press",
+    "recognition": 16,
+    "ready": 16,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 53,
+    "kind": "reverse",
+    "recognition": 32,
+    "ready": 82,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 53,
+    "kind": "release",
+    "recognition": 30,
+    "ready": 80,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 54,
+    "kind": "press",
+    "recognition": 14,
+    "ready": 14,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 54,
+    "kind": "reverse",
+    "recognition": 24,
+    "ready": 74,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 54,
+    "kind": "release",
+    "recognition": 18,
+    "ready": 68,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 55,
+    "kind": "press",
+    "recognition": 28,
+    "ready": 28,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 55,
+    "kind": "reverse",
+    "recognition": 34,
+    "ready": 84,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 55,
+    "kind": "release",
+    "recognition": 24,
+    "ready": 74,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 56,
+    "kind": "press",
+    "recognition": 24,
+    "ready": 24,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 56,
+    "kind": "reverse",
+    "recognition": 28,
+    "ready": 78,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 56,
+    "kind": "release",
+    "recognition": 24,
+    "ready": 74,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 57,
+    "kind": "press",
+    "recognition": 22,
+    "ready": 22,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 57,
+    "kind": "reverse",
+    "recognition": 36,
+    "ready": 86,
+    "displacement": 9.5,
+    "coast": 0.75
+  },
+  {
+    "trial": 57,
+    "kind": "release",
+    "recognition": 30,
+    "ready": 80,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 58,
+    "kind": "press",
+    "recognition": 18,
+    "ready": 18,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 58,
+    "kind": "reverse",
+    "recognition": 30,
+    "ready": 80,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 58,
+    "kind": "release",
+    "recognition": 32,
+    "ready": 82,
+    "displacement": 7,
+    "coast": 1.5
+  },
+  {
+    "trial": 59,
+    "kind": "press",
+    "recognition": 16,
+    "ready": 16,
+    "displacement": 0.5625,
+    "coast": 0
+  },
+  {
+    "trial": 59,
+    "kind": "reverse",
+    "recognition": 22,
+    "ready": 72,
+    "displacement": 6.25,
+    "coast": 0.75
+  },
+  {
+    "trial": 59,
+    "kind": "release",
+    "recognition": 22,
+    "ready": 72,
+    "displacement": 7,
+    "coast": 1.5
+  }
+]

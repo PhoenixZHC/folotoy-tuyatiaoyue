@@ -1,0 +1,34 @@
+[
+  {
+    "zone": 1,
+    "idle": 368,
+    "held": 1387,
+    "active": 522,
+    "hits": 0,
+    "shots": 7
+  },
+  {
+    "zone": 2,
+    "idle": 381,
+    "held": 1387,
+    "active": 611,
+    "hits": 0,
+    "shots": 8
+  },
+  {
+    "zone": 3,
+    "idle": 372,
+    "held": 389,
+    "active": 611,
+    "hits": 0,
+    "shots": 9
+  },
+  {
+    "zone": 4,
+    "idle": 368,
+    "held": 386,
+    "active": 605,
+    "hits": 0,
+    "shots": 9
+  }
+]

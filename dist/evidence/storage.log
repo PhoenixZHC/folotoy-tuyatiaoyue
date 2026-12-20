@@ -1,0 +1,2 @@
+PASS legacy save and book, profile hex, truncation, invalid fields, NVS init, write and commit failures
+PASS CW2017 absent, low, unconfigured, asleep, invalid SOC, invalid voltage, read error and recovery

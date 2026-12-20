@@ -1,0 +1,373 @@
+PASS high tilt default, existing preferences, two losses, results shortcut, retry, win, keys and fallback
+PASS pink ledge single rebound, delayed fracture, pause, seam, boots, center and overlapping pads
+PASS old save migration, language toggle, streaks, repeat prevention, magnet, shield
+PASS basket landing, current altitude digits, 12 scrolling backgrounds
+PASS ADC, motion, fallback, pause, wrap, pads, pickups, damage, save, UI, audio, 500000 random ticks
+PASS edge poses, eight notes, 50 streak, pause, multiplier, spring beetles, cone, piercing
+PASS belt, flip timing, lever, charge, linked pair, veil, polarity, single recovery
+PASS paper planes, fan, pause, locked basket, warning, damage, shield and delivery
+PASS eight new pads, lift replay, portal pair, gravity, 2-tick edge recovery
+PASS rocket, rotor, boots, slow time, star, parachute, gold mail, coins and score
+PASS item priority, three real boosts, last impulse, pause, restart, actual coin reward and star expiry
+PASS storm stomp, jelly pulse, imp timeout, vortex, attraction and diving bird
+PASS wardrobe locks, 6 unlocks, 5 selections, no double bank, local top five and record
+PASS stamp edge, late contact, single pickup, free modes, goal and independent stars
+route,mark,runs,delivered,earned,noMagnetWins,noMagnetEarned,meanStamps,meanHeightAtMark,jumpsWithStamp,platformJumps,longestDryRun
+1,10,200,200,200,34,34,37.8,760.5,5687,6460,2
+route,pads,letters,powers,empty,longestWithoutLetter,maxGapY,first1000
+1,55,47,8,0,1,111,16
+PASS profile validity, abandoned runs and personal best isolation
+PASS warning geometry, 600 holds, 4824 fixed tilts, 100 idle sprints
+PASS sprint last tick 1799 vs 1800
+PASS 12 locks, geometry, double damage, restart, pause, timer, lava, one heart, precision, party, isolation
+PASS all 12 attack edges, wrapped border and one pixel outside
+Tilt rush sensitivity=0 cleared=12 hits=0 elapsed=8582
+Tilt rush sensitivity=1 cleared=12 hits=0 elapsed=7716
+Tilt rush sensitivity=2 cleared=12 hits=0 elapsed=8404
+PASS no unattended wins in 12 neutral-input duels
+mode 2 guard 0 elapsed 462 hits 0
+mode 2 guard 1 elapsed 462 hits 0
+mode 2 guard 2 elapsed 545 hits 0
+mode 2 guard 3 elapsed 545 hits 0
+mode 2 guard 4 elapsed 545 hits 0
+mode 2 guard 5 elapsed 602 hits 0
+mode 2 guard 6 elapsed 590 hits 0
+mode 2 guard 7 elapsed 693 hits 0
+mode 2 guard 8 elapsed 691 hits 0
+mode 2 guard 9 elapsed 691 hits 0
+mode 2 guard 10 elapsed 649 hits 0
+mode 2 guard 11 elapsed 691 hits 0
+mode 1 guard 0 elapsed 462 hits 0
+mode 1 guard 1 elapsed 793 hits 0
+mode 1 guard 2 elapsed 1350 hits 0
+mode 1 guard 3 elapsed 1726 hits 0
+mode 1 guard 4 elapsed 2329 hits 0
+mode 1 guard 5 elapsed 2986 hits 0
+mode 1 guard 6 elapsed 3546 hits 0
+mode 1 guard 7 elapsed 4202 hits 0
+mode 1 guard 8 elapsed 4849 hits 0
+mode 1 guard 9 elapsed 5592 hits 0
+mode 1 guard 10 elapsed 6422 hits 0
+mode 1 guard 11 elapsed 7164 hits 0
+PASS 12 duels and 12 consecutive guardians
+PASS ADC 2000 holds, noisy edges, brief read errors and direct reversal
+Motion route=1 sensitivity=0 peak=2872 jumps=32 stars=3
+Motion route=2 sensitivity=0 peak=3084 jumps=35 stars=3
+Motion route=3 sensitivity=0 peak=3258 jumps=37 stars=3
+Motion route=4 sensitivity=0 peak=3460 jumps=37 stars=3
+Motion route=5 sensitivity=0 peak=3612 jumps=32 stars=3
+Motion route=6 sensitivity=0 peak=3213 jumps=42 stars=3
+Motion route=7 sensitivity=0 peak=3363 jumps=36 stars=3
+Motion route=8 sensitivity=0 peak=3589 jumps=38 stars=3
+Motion route=9 sensitivity=0 peak=3742 jumps=36 stars=3
+Motion route=10 sensitivity=0 peak=3951 jumps=45 stars=3
+Motion route=11 sensitivity=0 peak=3549 jumps=34 stars=3
+Motion route=12 sensitivity=0 peak=3723 jumps=43 stars=3
+Motion route=13 sensitivity=0 peak=3927 jumps=45 stars=3
+Motion route=14 sensitivity=0 peak=4070 jumps=47 stars=3
+Motion route=15 sensitivity=0 peak=4272 jumps=43 stars=3
+Motion route=16 sensitivity=0 peak=3902 jumps=47 stars=3
+Motion route=17 sensitivity=0 peak=4094 jumps=47 stars=3
+Motion route=18 sensitivity=0 peak=4242 jumps=32 stars=3
+Motion route=19 sensitivity=0 peak=4432 jumps=46 stars=3
+Motion route=20 sensitivity=0 peak=4660 jumps=55 stars=3
+Motion route=21 sensitivity=0 peak=4264 jumps=53 stars=3
+Motion route=22 sensitivity=0 peak=4472 jumps=60 stars=3
+Motion route=23 sensitivity=0 peak=4637 jumps=60 stars=3
+Motion route=24 sensitivity=0 peak=4835 jumps=58 stars=3
+Motion route=25 sensitivity=0 peak=5017 jumps=61 stars=3
+Motion route=26 sensitivity=0 peak=5481 jumps=34 stars=3
+Motion route=27 sensitivity=0 peak=5625 jumps=40 stars=3
+Motion route=28 sensitivity=0 peak=5832 jumps=40 stars=3
+Motion route=29 sensitivity=0 peak=6042 jumps=44 stars=3
+Motion route=30 sensitivity=0 peak=6238 jumps=43 stars=3
+Motion route=31 sensitivity=0 peak=5106 jumps=65 stars=3
+Motion route=32 sensitivity=0 peak=5290 jumps=64 stars=3
+Motion route=33 sensitivity=0 peak=5510 jumps=48 stars=3
+Motion route=34 sensitivity=0 peak=5689 jumps=45 stars=3
+Motion route=35 sensitivity=0 peak=5881 jumps=36 stars=3
+Motion route=36 sensitivity=0 peak=5542 jumps=69 stars=3
+Motion route=37 sensitivity=0 peak=5779 jumps=67 stars=3
+Motion route=38 sensitivity=0 peak=5952 jumps=51 stars=3
+Motion route=39 sensitivity=0 peak=6139 jumps=81 stars=3
+Motion route=40 sensitivity=0 peak=6345 jumps=78 stars=3
+Motion route=41 sensitivity=0 peak=6065 jumps=72 stars=3
+Motion route=42 sensitivity=0 peak=6259 jumps=77 stars=3
+Motion route=43 sensitivity=0 peak=6421 jumps=82 stars=3
+Motion route=44 sensitivity=0 peak=6594 jumps=84 stars=3
+Motion route=45 sensitivity=0 peak=6829 jumps=81 stars=3
+Motion route=46 sensitivity=0 peak=6532 jumps=65 stars=3
+Motion route=47 sensitivity=0 peak=6756 jumps=69 stars=3
+Motion route=48 sensitivity=0 peak=6904 jumps=66 stars=3
+Motion route=49 sensitivity=0 peak=7097 jumps=74 stars=3
+Motion route=50 sensitivity=0 peak=7291 jumps=61 stars=2
+Motion route=51 sensitivity=0 peak=7087 jumps=80 stars=3
+Motion route=52 sensitivity=0 peak=7253 jumps=91 stars=3
+Motion route=53 sensitivity=0 peak=7452 jumps=82 stars=2
+Motion route=54 sensitivity=0 peak=7633 jumps=82 stars=3
+Motion route=55 sensitivity=0 peak=7853 jumps=87 stars=3
+Motion route=56 sensitivity=0 peak=7653 jumps=74 stars=3
+Motion route=57 sensitivity=0 peak=7811 jumps=73 stars=3
+Motion route=58 sensitivity=0 peak=8011 jumps=83 stars=3
+Motion route=59 sensitivity=0 peak=8222 jumps=78 stars=3
+Motion route=60 sensitivity=0 peak=8407 jumps=81 stars=2
+Motion route=1 sensitivity=1 peak=2872 jumps=32 stars=3
+Motion route=2 sensitivity=1 peak=3084 jumps=35 stars=3
+Motion route=3 sensitivity=1 peak=3258 jumps=37 stars=3
+Motion route=4 sensitivity=1 peak=3460 jumps=38 stars=3
+Motion route=5 sensitivity=1 peak=3612 jumps=32 stars=3
+Motion route=6 sensitivity=1 peak=3213 jumps=42 stars=3
+Motion route=7 sensitivity=1 peak=3363 jumps=36 stars=3
+Motion route=8 sensitivity=1 peak=3589 jumps=38 stars=3
+Motion route=9 sensitivity=1 peak=3742 jumps=36 stars=3
+Motion route=10 sensitivity=1 peak=3951 jumps=45 stars=3
+Motion route=11 sensitivity=1 peak=3549 jumps=34 stars=3
+Motion route=12 sensitivity=1 peak=3723 jumps=40 stars=3
+Motion route=13 sensitivity=1 peak=3927 jumps=45 stars=3
+Motion route=14 sensitivity=1 peak=4070 jumps=47 stars=3
+Motion route=15 sensitivity=1 peak=4272 jumps=43 stars=3
+Motion route=16 sensitivity=1 peak=3902 jumps=47 stars=3
+Motion route=17 sensitivity=1 peak=4094 jumps=47 stars=3
+Motion route=18 sensitivity=1 peak=4242 jumps=32 stars=3
+Motion route=19 sensitivity=1 peak=4432 jumps=46 stars=3
+Motion route=20 sensitivity=1 peak=4660 jumps=55 stars=3
+Motion route=21 sensitivity=1 peak=4264 jumps=53 stars=3
+Motion route=22 sensitivity=1 peak=4472 jumps=60 stars=3
+Motion route=23 sensitivity=1 peak=4637 jumps=60 stars=3
+Motion route=24 sensitivity=1 peak=4835 jumps=58 stars=3
+Motion route=25 sensitivity=1 peak=5017 jumps=61 stars=3
+Motion route=26 sensitivity=1 peak=5481 jumps=34 stars=3
+Motion route=27 sensitivity=1 peak=5625 jumps=40 stars=3
+Motion route=28 sensitivity=1 peak=5832 jumps=40 stars=3
+Motion route=29 sensitivity=1 peak=6042 jumps=44 stars=3
+Motion route=30 sensitivity=1 peak=6238 jumps=43 stars=3
+Motion route=31 sensitivity=1 peak=5106 jumps=65 stars=3
+Motion route=32 sensitivity=1 peak=5290 jumps=64 stars=3
+Motion route=33 sensitivity=1 peak=5510 jumps=48 stars=3
+Motion route=34 sensitivity=1 peak=5689 jumps=45 stars=3
+Motion route=35 sensitivity=1 peak=5881 jumps=36 stars=3
+Motion route=36 sensitivity=1 peak=5542 jumps=69 stars=3
+Motion route=37 sensitivity=1 peak=5779 jumps=67 stars=3
+Motion route=38 sensitivity=1 peak=5952 jumps=51 stars=3
+Motion route=39 sensitivity=1 peak=6139 jumps=81 stars=3
+Motion route=40 sensitivity=1 peak=6345 jumps=78 stars=3
+Motion route=41 sensitivity=1 peak=6065 jumps=72 stars=3
+Motion route=42 sensitivity=1 peak=6259 jumps=77 stars=3
+Motion route=43 sensitivity=1 peak=6421 jumps=82 stars=3
+Motion route=44 sensitivity=1 peak=6594 jumps=84 stars=3
+Motion route=45 sensitivity=1 peak=6829 jumps=81 stars=3
+Motion route=46 sensitivity=1 peak=6532 jumps=65 stars=3
+Motion route=47 sensitivity=1 peak=6756 jumps=70 stars=3
+Motion route=48 sensitivity=1 peak=6904 jumps=66 stars=3
+Motion route=49 sensitivity=1 peak=7097 jumps=74 stars=3
+Motion route=50 sensitivity=1 peak=7291 jumps=61 stars=2
+Motion route=51 sensitivity=1 peak=7087 jumps=80 stars=3
+Motion route=52 sensitivity=1 peak=7253 jumps=91 stars=3
+Motion route=53 sensitivity=1 peak=7452 jumps=82 stars=2
+Motion route=54 sensitivity=1 peak=7633 jumps=82 stars=3
+Motion route=55 sensitivity=1 peak=7853 jumps=87 stars=3
+Motion route=56 sensitivity=1 peak=7653 jumps=75 stars=3
+Motion route=57 sensitivity=1 peak=7811 jumps=72 stars=3
+Motion route=58 sensitivity=1 peak=8011 jumps=81 stars=3
+Motion route=59 sensitivity=1 peak=8222 jumps=78 stars=3
+Motion route=60 sensitivity=1 peak=8407 jumps=84 stars=2
+Motion route=1 sensitivity=2 peak=2872 jumps=32 stars=3
+Motion route=2 sensitivity=2 peak=3084 jumps=35 stars=3
+Motion route=3 sensitivity=2 peak=3258 jumps=37 stars=3
+Motion route=4 sensitivity=2 peak=3460 jumps=38 stars=3
+Motion route=5 sensitivity=2 peak=3612 jumps=32 stars=3
+Motion route=6 sensitivity=2 peak=3213 jumps=42 stars=3
+Motion route=7 sensitivity=2 peak=3363 jumps=36 stars=3
+Motion route=8 sensitivity=2 peak=3589 jumps=38 stars=3
+Motion route=9 sensitivity=2 peak=3742 jumps=36 stars=3
+Motion route=10 sensitivity=2 peak=3951 jumps=45 stars=3
+Motion route=11 sensitivity=2 peak=3549 jumps=34 stars=3
+Motion route=12 sensitivity=2 peak=3723 jumps=41 stars=3
+Motion route=13 sensitivity=2 peak=3927 jumps=44 stars=3
+Motion route=14 sensitivity=2 peak=4070 jumps=47 stars=3
+Motion route=15 sensitivity=2 peak=4272 jumps=43 stars=3
+Motion route=16 sensitivity=2 peak=3902 jumps=47 stars=3
+Motion route=17 sensitivity=2 peak=4094 jumps=47 stars=3
+Motion route=18 sensitivity=2 peak=4242 jumps=50 stars=3
+Motion route=19 sensitivity=2 peak=4432 jumps=46 stars=3
+Motion route=20 sensitivity=2 peak=4660 jumps=56 stars=3
+Motion route=21 sensitivity=2 peak=4264 jumps=53 stars=3
+Motion route=22 sensitivity=2 peak=4472 jumps=60 stars=3
+Motion route=23 sensitivity=2 peak=4637 jumps=59 stars=3
+Motion route=24 sensitivity=2 peak=4835 jumps=58 stars=3
+Motion route=25 sensitivity=2 peak=5017 jumps=61 stars=3
+Motion route=26 sensitivity=2 peak=5481 jumps=34 stars=3
+Motion route=27 sensitivity=2 peak=5625 jumps=40 stars=3
+Motion route=28 sensitivity=2 peak=5832 jumps=40 stars=3
+Motion route=29 sensitivity=2 peak=6042 jumps=42 stars=3
+Motion route=30 sensitivity=2 peak=6238 jumps=43 stars=3
+Motion route=31 sensitivity=2 peak=5106 jumps=65 stars=3
+Motion route=32 sensitivity=2 peak=5290 jumps=64 stars=3
+Motion route=33 sensitivity=2 peak=5510 jumps=48 stars=3
+Motion route=34 sensitivity=2 peak=5689 jumps=45 stars=3
+Motion route=35 sensitivity=2 peak=5881 jumps=36 stars=3
+Motion route=36 sensitivity=2 peak=5542 jumps=69 stars=3
+Motion route=37 sensitivity=2 peak=5779 jumps=67 stars=3
+Motion route=38 sensitivity=2 peak=5952 jumps=72 stars=3
+Motion route=39 sensitivity=2 peak=6139 jumps=81 stars=3
+Motion route=40 sensitivity=2 peak=6345 jumps=79 stars=2
+Motion route=41 sensitivity=2 peak=6065 jumps=72 stars=3
+Motion route=42 sensitivity=2 peak=6259 jumps=77 stars=3
+Motion route=43 sensitivity=2 peak=6421 jumps=82 stars=3
+Motion route=44 sensitivity=2 peak=6594 jumps=84 stars=3
+Motion route=45 sensitivity=2 peak=6829 jumps=81 stars=3
+Motion route=46 sensitivity=2 peak=6532 jumps=65 stars=3
+Motion route=47 sensitivity=2 peak=6756 jumps=69 stars=3
+Motion route=48 sensitivity=2 peak=6904 jumps=70 stars=3
+Motion route=49 sensitivity=2 peak=7097 jumps=74 stars=3
+Motion route=50 sensitivity=2 peak=7291 jumps=61 stars=2
+Motion route=51 sensitivity=2 peak=7087 jumps=80 stars=3
+Motion route=52 sensitivity=2 peak=7253 jumps=91 stars=3
+Motion route=53 sensitivity=2 peak=7452 jumps=83 stars=2
+Motion route=54 sensitivity=2 peak=7633 jumps=84 stars=3
+Motion route=55 sensitivity=2 peak=7853 jumps=87 stars=3
+Motion route=56 sensitivity=2 peak=7653 jumps=75 stars=3
+Motion route=57 sensitivity=2 peak=7811 jumps=75 stars=3
+Motion route=58 sensitivity=2 peak=8011 jumps=78 stars=3
+Motion route=59 sensitivity=2 peak=8222 jumps=78 stars=3
+Motion route=60 sensitivity=2 peak=8407 jumps=82 stars=3
+PASS 1000 calibration / timeout / recovery cycles
+PASS failed submission, two late DMA waits, ownership retained, full frame recovered
+PASS full vs dirty 1043 frames / 7857 delayed DMA sends / 71794432 bytes, no overwrite, skip, reverse, pause, restart, submission error trapped
+PASS partial history allocation failure, full-width fallback frames match
+route=1 jumps=32 seconds=29.1
+route=2 jumps=35 seconds=31.7
+route=3 jumps=37 seconds=33.5
+route=4 jumps=38 seconds=34.8
+route=5 jumps=32 seconds=31.0
+route=6 jumps=42 seconds=37.0
+route=7 jumps=36 seconds=35.0
+route=8 jumps=38 seconds=36.8
+route=9 jumps=36 seconds=34.0
+route=10 jumps=45 seconds=43.1
+route=11 jumps=34 seconds=33.1
+route=12 jumps=40 seconds=38.0
+route=13 jumps=44 seconds=40.2
+route=14 jumps=47 seconds=43.7
+route=15 jumps=43 seconds=42.2
+route=16 jumps=47 seconds=46.3
+route=17 jumps=47 seconds=44.3
+route=18 jumps=32 seconds=33.4
+route=19 jumps=46 seconds=43.4
+route=20 jumps=55 seconds=52.2
+route=21 jumps=53 seconds=49.0
+route=22 jumps=60 seconds=56.0
+route=23 jumps=60 seconds=54.2
+route=24 jumps=58 seconds=55.1
+route=25 jumps=61 seconds=57.1
+route=26 jumps=34 seconds=43.9
+route=27 jumps=40 seconds=48.5
+route=28 jumps=40 seconds=49.4
+route=29 jumps=42 seconds=51.0
+route=30 jumps=40 seconds=50.5
+route=31 jumps=65 seconds=60.3
+route=32 jumps=64 seconds=61.5
+route=33 jumps=48 seconds=49.2
+route=34 jumps=45 seconds=47.1
+route=35 jumps=36 seconds=40.5
+partial 35 stamps 72/35 hits 1
+route=36 jumps=69 seconds=65.1
+route=37 jumps=67 seconds=65.8
+route=38 jumps=51 seconds=52.3
+route=39 jumps=81 seconds=73.7
+route=40 jumps=78 seconds=70.5
+route=41 jumps=71 seconds=65.8
+route=42 jumps=77 seconds=70.4
+route=43 jumps=82 seconds=75.4
+route=44 jumps=84 seconds=76.7
+route=45 jumps=81 seconds=73.9
+route=46 jumps=65 seconds=64.7
+route=47 jumps=69 seconds=63.9
+route=48 jumps=66 seconds=65.2
+route=49 jumps=74 seconds=69.4
+route=50 jumps=61 seconds=62.6
+route=51 jumps=80 seconds=74.7
+route=52 jumps=92 seconds=83.9
+route=53 jumps=86 seconds=80.4
+route=54 jumps=82 seconds=78.6
+route=55 jumps=87 seconds=78.5
+route=56 jumps=75 seconds=75.5
+route=57 jumps=72 seconds=73.8
+route=58 jumps=78 seconds=80.8
+route=59 jumps=78 seconds=81.3
+route=60 jumps=83 seconds=82.2
+partial 60 stamps 113/50 hits 1
+cleared=60 full=58 stars=178 steps=200475
+endless=30627 hits=0
+route=1 jumps=32 seconds=29.1
+route=2 jumps=35 seconds=31.7
+route=3 jumps=37 seconds=33.5
+route=4 jumps=38 seconds=34.8
+route=5 jumps=32 seconds=31.0
+route=6 jumps=42 seconds=37.0
+route=7 jumps=36 seconds=35.0
+route=8 jumps=38 seconds=36.8
+route=9 jumps=36 seconds=34.0
+route=10 jumps=45 seconds=43.1
+route=11 jumps=34 seconds=33.1
+route=12 jumps=40 seconds=38.0
+route=13 jumps=44 seconds=40.2
+route=14 jumps=47 seconds=43.7
+route=15 jumps=43 seconds=42.2
+route=16 jumps=47 seconds=46.3
+route=17 jumps=47 seconds=44.3
+route=18 jumps=32 seconds=33.4
+route=19 jumps=46 seconds=43.4
+route=20 jumps=55 seconds=52.2
+route=21 jumps=53 seconds=49.0
+route=22 jumps=60 seconds=56.0
+route=23 jumps=60 seconds=54.2
+route=24 jumps=58 seconds=55.1
+route=25 jumps=61 seconds=57.1
+route=26 jumps=34 seconds=43.9
+route=27 jumps=40 seconds=48.5
+route=28 jumps=40 seconds=49.4
+route=29 jumps=42 seconds=51.0
+route=30 jumps=40 seconds=50.5
+route=31 jumps=65 seconds=60.3
+route=32 jumps=64 seconds=61.5
+route=33 jumps=48 seconds=49.2
+route=34 jumps=45 seconds=47.1
+Retry 35 attempt 1, award 2
+Retry 35 attempt 2, award 2
+Retry 35 attempt 3, award 3
+route=35 jumps=36 seconds=40.6
+route=36 jumps=69 seconds=65.1
+route=37 jumps=67 seconds=65.8
+route=38 jumps=51 seconds=52.3
+route=39 jumps=81 seconds=73.7
+route=40 jumps=78 seconds=70.5
+route=41 jumps=71 seconds=65.8
+route=42 jumps=77 seconds=70.4
+route=43 jumps=82 seconds=75.4
+route=44 jumps=84 seconds=76.7
+route=45 jumps=81 seconds=73.9
+route=46 jumps=65 seconds=64.7
+route=47 jumps=69 seconds=63.9
+route=48 jumps=66 seconds=65.2
+route=49 jumps=74 seconds=69.4
+route=50 jumps=61 seconds=62.6
+route=51 jumps=80 seconds=74.7
+route=52 jumps=92 seconds=83.9
+route=53 jumps=86 seconds=80.4
+route=54 jumps=82 seconds=78.6
+route=55 jumps=87 seconds=78.5
+route=56 jumps=75 seconds=75.5
+route=57 jumps=72 seconds=73.8
+route=58 jumps=78 seconds=80.8
+route=59 jumps=78 seconds=81.3
+Retry 60 attempt 1, award 3
+route=60 jumps=82 seconds=81.0
+cleared=60 full=60 stars=180 steps=213477
+endless=30579 hits=0
+PASS matched storm impact: heart shield 2/2 vs uncovered 1/2
+PASS new effects reel, stomp, gate, canopy rescue and in-flight power graphics
+PASS all seven branch platforms, fan fire and guard pattern
+PASS clock 360 ticks, 180 world updates, identical courier jumps and normal expiry
+PASS 100 stamps, gold fan, coin reward, magnet, wings, shield and star hits, stacked items
+PASS eight interactions, deterministic strip rendering, unchanged game state

@@ -1,0 +1,37 @@
+{
+  "complete": true,
+  "passed": [
+    "title",
+    "map",
+    "one rebound before pink ledge fractures",
+    "flyingAgain"
+  ],
+  "frames": {
+    "title": "042e9c7787497470d4efe0a5b3c81fbcb01de2bf113c91762e2dab231c982f50",
+    "map": "6468ed339e168aa876242fd2219d304051b51a3199a081e174bd3b208b2850fc",
+    "a": "34cda7841defe508298d6f623cf329a1aa681780cbf0241acd435e24cf1eb679",
+    "b": "69d55a64ccb54fcf2c4aee198cf2690220aff4668e76ad6dbf3e213ab22771e0",
+    "c": "54a9e6bcf0ab105da85717942fceff5b9d654782bc74f56f9a4eb679da9a025f",
+    "contact": "39e5e653903324bdc424413a7e5fee232a45973ceedef4bff30383a1798744e4",
+    "fragile": "565e61dd330d6b607a83a3ee67751e5556a37027c2f72bbe2ced7743d01c1874",
+    "break": "c8102ebde83e95103bd269290d2685c3e729063e0ec6cc8c29b8b5f00d771320",
+    "fall": "a4ac77ed95130deecee5e2d218660b9291d30f29cac5b54815aecac37515e53b",
+    "rescue": "c3a4d6d31f90160c8846ddb9d3595216e3b7a302a51e9ee4c1244668c60d2b0e",
+    "seam": "6d6d235c725231de306530430894dbcf9dd18ca3a0b4de1d2c62efa3ba569c73",
+    "pre": "f05a0d647721cd4c1c034650c386542fd23979dec10072b505b76d10d78ae29b",
+    "compressed": "4b2993b2ef20d3d6156c5009e8e4b8e7cfb996d6695cda04fbf0a44dd0943d8e",
+    "wind": "18b683eb7ed8e1923f3aa75f416d2b7b4dcb817ec2f5c6e759e032a30c592872",
+    "flare": "d71b1472ea1e24707fbc3bb4573efed7dca3609b98ee7845e3cdf336d6ee395e",
+    "paused": "cdd307cb5a13a5a5b9b0195323a849a67e4dce5b3819b63a578c6b28ac7915f9",
+    "still": "cdd307cb5a13a5a5b9b0195323a849a67e4dce5b3819b63a578c6b28ac7915f9",
+    "resume": "6d6ef7232b5b5514737242bbf1ff3e59cbfd08cadbbb99177cb2870e123a92dc",
+    "flyingAgain": "6d6ef7232b5b5514737242bbf1ff3e59cbfd08cadbbb99177cb2870e123a92dc"
+  },
+  "ms": 9148,
+  "samples": 140640,
+  "peak": 9493,
+  "sha256": "bc2e8e4105434b1022a1eecddc082a6c6dcf6933ec644b430d90f28308cfee88",
+  "flash": "bc2e8e4105434b1022a1eecddc082a6c6dcf6933ec644b430d90f28308cfee88",
+  "elf": "0e409c2fb7a5459c1f338b5b08b3c7dadd9a473c9d9ab6ec79eebc9d06e2c52d",
+  "sim": "6c775577f54fcb1b318123a95e648b195d6a17576e6606e9a40f10eabd94164b"
+}

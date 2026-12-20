@@ -1,0 +1,21 @@
+{
+  "complete": true,
+  "passed": [
+    "home",
+    "select",
+    "testPlay",
+    "60 starts, 60 reversals and 60 stops"
+  ],
+  "frames": {
+    "home": "ccd0abd431c0648bfbea48cea3375bc118456d31f0e47cc805a0fc7d9be8f9a0",
+    "select": "6468ed339e168aa876242fd2219d304051b51a3199a081e174bd3b208b2850fc",
+    "testPlay": "688abf785cda017a1bc1a219e7da1b815a2687a20ffab11060b5b8fcde1d6fe9"
+  },
+  "ms": 55470,
+  "samples": 881760,
+  "peak": 9376,
+  "sha256": "584301f76d51a5344c205818fae586096966910bcb0f27cd70f54e0fa3110cb9",
+  "flash": "584301f76d51a5344c205818fae586096966910bcb0f27cd70f54e0fa3110cb9",
+  "elf": "b21b1be929141574a1608235ffa9b239f96a959bb6c3fd1dcab1591760e2681b",
+  "sim": "6c775577f54fcb1b318123a95e648b195d6a17576e6606e9a40f10eabd94164b"
+}

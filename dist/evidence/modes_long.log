@@ -1,0 +1,34 @@
+PASS profile validity, abandoned runs and personal best isolation
+PASS warning geometry, 600 holds, 4824 fixed tilts, 5000 idle sprints
+PASS sprint last tick 1799 vs 1800
+PASS 12 locks, geometry, double damage, restart, pause, timer, lava, one heart, precision, party, isolation
+PASS all 12 attack edges, wrapped border and one pixel outside
+Tilt rush sensitivity=0 cleared=12 hits=0 elapsed=8582
+Tilt rush sensitivity=1 cleared=12 hits=0 elapsed=7716
+Tilt rush sensitivity=2 cleared=12 hits=0 elapsed=8404
+PASS no unattended wins in 12 neutral-input duels
+mode 2 guard 0 elapsed 462 hits 0
+mode 2 guard 1 elapsed 462 hits 0
+mode 2 guard 2 elapsed 545 hits 0
+mode 2 guard 3 elapsed 545 hits 0
+mode 2 guard 4 elapsed 545 hits 0
+mode 2 guard 5 elapsed 602 hits 0
+mode 2 guard 6 elapsed 590 hits 0
+mode 2 guard 7 elapsed 693 hits 0
+mode 2 guard 8 elapsed 691 hits 0
+mode 2 guard 9 elapsed 691 hits 0
+mode 2 guard 10 elapsed 649 hits 0
+mode 2 guard 11 elapsed 691 hits 0
+mode 1 guard 0 elapsed 462 hits 0
+mode 1 guard 1 elapsed 793 hits 0
+mode 1 guard 2 elapsed 1350 hits 0
+mode 1 guard 3 elapsed 1726 hits 0
+mode 1 guard 4 elapsed 2329 hits 0
+mode 1 guard 5 elapsed 2986 hits 0
+mode 1 guard 6 elapsed 3546 hits 0
+mode 1 guard 7 elapsed 4202 hits 0
+mode 1 guard 8 elapsed 4849 hits 0
+mode 1 guard 9 elapsed 5592 hits 0
+mode 1 guard 10 elapsed 6422 hits 0
+mode 1 guard 11 elapsed 7164 hits 0
+PASS 12 duels and 12 consecutive guardians

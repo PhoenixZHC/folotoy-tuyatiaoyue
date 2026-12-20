@@ -1,0 +1,40 @@
+{
+  "complete": true,
+  "passed": [
+    "home",
+    "select",
+    "replayMap",
+    "delivery 50"
+  ],
+  "frames": {
+    "home": "52a2859a4f16f9f805681ca71c592f9faba2084e2c0f950621c2e1e66c97545c",
+    "select": "35597753716a174559d41d6bdaab3cb07aa34ee5aef4800f18ade39ad3bd43ec",
+    "replayMap": "233f6f2866d04f774ecb32ffd8b51a91bc9357205d9d0684bdd3c48da351f34c",
+    "streak1": "a1f84705aefb89ce48e39ff3da61116854a4a430f319ae97e2670fc4711629e9",
+    "streak2": "56e1cad5bb986872bd1bd65851a1f9cbcd48e8e8436164da130f5189cb871db3",
+    "streak3": "a3d456d63f60f62eeedce82b8afa494cc8d81fbc670d626b3faabab9f1d4ab3d",
+    "effect-charge": "a3d456d63f60f62eeedce82b8afa494cc8d81fbc670d626b3faabab9f1d4ab3d",
+    "streak4": "cb41e4b64987a3798e223f1520ea114d75e9da4aa62ea87df2179fa2b1755867",
+    "streak5": "2ce326fb0e7b6f5be33fb67ceac89f78c606b631b6528cbdbebaa2942ebc59af",
+    "streak6": "9057634fadd0b35bde3a5d111d4a6301c64a4cc12935e26fa284f41b753a5b90",
+    "effect-star": "251b2f5a51807fb2da2fdddde5911bf852839471ca1ac0a401308cf70c9bd6e8",
+    "effect-kills": "fcad8367c938071c97aace956117bf1ed28a71b1b45061a560bf033807054ca4",
+    "effect-spread": "06013afe5af1b39642a9ba2cd8ed52cfc65a1fcd15ca0bc4827dbfe975d92b7d",
+    "effect-bonus_time": "733f13060e2ede4c1bbea3948930e4231e2c23709b101a0a78194699269cae1b",
+    "effect-boots": "5ef029a97b12800281bc8799eba403637f11cfc6d30a772443c90abedcd45d94",
+    "effect-rainbow": "f9eca92ad4deb93000368ac6d9c7c17b2086daef51e2855374ba3168d1a7b521",
+    "guard09": "6732864d9ea1487853bdb400dba049d7cf311c7d8748c8dcd1860beb8a27ea1d",
+    "attack09": "67244d0da11b9827f7cb0ec5584332033986f80468c4d2aa7107829e69dc45d1",
+    "effect-chute": "c9f5669f1c97f7116822c22062768d9969c80db62fcd59378f46d4343e885f37",
+    "effect-frenzy": "61391d38f172f572e23d3c75cd176a79163e1e10bffe1f608f36ad6010ae691a",
+    "stars": "25edc5e0e6b86ae1f28e3210ce97acf991cd4d1b87dd9a744f73e505ff8e8746",
+    "delivered50": "25edc5e0e6b86ae1f28e3210ce97acf991cd4d1b87dd9a744f73e505ff8e8746"
+  },
+  "ms": 250501,
+  "samples": 4002240,
+  "peak": 10207,
+  "sha256": "bc2e8e4105434b1022a1eecddc082a6c6dcf6933ec644b430d90f28308cfee88",
+  "flash": "cdd2f28a803f9aa831df8784156f4e99d86a7808b3a9f5c06786cbeaa77d4e31",
+  "elf": "0e409c2fb7a5459c1f338b5b08b3c7dadd9a473c9d9ab6ec79eebc9d06e2c52d",
+  "sim": "6c775577f54fcb1b318123a95e648b195d6a17576e6606e9a40f10eabd94164b"
+}

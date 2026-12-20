@@ -1,0 +1,28 @@
+{
+  "complete": true,
+  "passed": [
+    "home",
+    "select",
+    "portal and rocket by steering"
+  ],
+  "frames": {
+    "home": "902d73f224dc90fac8b32dc07d709f630b6f31c4c995b47aaa5b25115cb3a945",
+    "select": "9562e89cb1a340195a1c52f0effd7e918b493b351fcc7b99239e340082b7c7a3",
+    "streak1": "bc8c8e3cfd4840fa50b359d750bf3b73e1447e176966e308c2072466858d6513",
+    "streak2": "a32239654a8a54dac6b46b38809ba258e092dba1928826563c140adf2c18a551",
+    "effect-portal": "33a0d7c0da480f5201fba0ab3ae0df17222d29404582c3aff6c2bc34169db0d8",
+    "gate": "955142f51cbec128605dc15eb21d06263b8bb111f0ba8a16167801cc09e35098",
+    "streak3": "93b6dc72a5c6b6cacf2393dfb37ba16911b6e44e62371b8266e280e6b5d7f937",
+    "effect-charge": "93b6dc72a5c6b6cacf2393dfb37ba16911b6e44e62371b8266e280e6b5d7f937",
+    "streak4": "79b069a2789e2bed6cea8d2c976b7519014e7397bc62129d13a03ca226564bfa",
+    "effect-rocket": "46c7d537f12f714b3788a45479db5d0eec17dba02fc550927ea678d0bc3b06f3",
+    "booster": "3c1179d22ad7571fa7544b946c5e28b7479a6e4803fcbd0981c5a442ae211254"
+  },
+  "ms": 8208,
+  "samples": 125520,
+  "peak": 8759,
+  "sha256": "bc2e8e4105434b1022a1eecddc082a6c6dcf6933ec644b430d90f28308cfee88",
+  "flash": "23b4d14f0e313f7bd81bce85aab08f25a157231a72660e7951b1e88fce2c4078",
+  "elf": "0e409c2fb7a5459c1f338b5b08b3c7dadd9a473c9d9ab6ec79eebc9d06e2c52d",
+  "sim": "6c775577f54fcb1b318123a95e648b195d6a17576e6606e9a40f10eabd94164b"
+}

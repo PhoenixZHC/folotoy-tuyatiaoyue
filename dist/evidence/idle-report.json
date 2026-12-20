@@ -1,0 +1,23 @@
+{
+  "complete": true,
+  "passed": [
+    "home",
+    "select",
+    "5 minute idle",
+    "wakeOnly",
+    "wakePlay"
+  ],
+  "frames": {
+    "home": "ccd0abd431c0648bfbea48cea3375bc118456d31f0e47cc805a0fc7d9be8f9a0",
+    "select": "6468ed339e168aa876242fd2219d304051b51a3199a081e174bd3b208b2850fc",
+    "wakeOnly": "6468ed339e168aa876242fd2219d304051b51a3199a081e174bd3b208b2850fc",
+    "wakePlay": "1fb84bf0499ca84a9eac2c77b20cdf865547d1b9899ed6d0148fc3aafab6ffa7"
+  },
+  "ms": 305396,
+  "samples": 4880640,
+  "peak": 10106,
+  "sha256": "bc2e8e4105434b1022a1eecddc082a6c6dcf6933ec644b430d90f28308cfee88",
+  "flash": "bc2e8e4105434b1022a1eecddc082a6c6dcf6933ec644b430d90f28308cfee88",
+  "elf": "0e409c2fb7a5459c1f338b5b08b3c7dadd9a473c9d9ab6ec79eebc9d06e2c52d",
+  "sim": "6c775577f54fcb1b318123a95e648b195d6a17576e6606e9a40f10eabd94164b"
+}

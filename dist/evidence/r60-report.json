@@ -1,0 +1,41 @@
+{
+  "complete": true,
+  "passed": [
+    "home",
+    "select",
+    "replayMap",
+    "delivery 60"
+  ],
+  "frames": {
+    "home": "a1e14eddcc025db98aba05d186cece624a2b059115823a5ad1593de1b7c2a6dc",
+    "select": "db28f41d17e2cac5e385e93957151264ba5aa8fcaf4d855ee3c22b4d7cdc88da",
+    "replayMap": "db28f41d17e2cac5e385e93957151264ba5aa8fcaf4d855ee3c22b4d7cdc88da",
+    "streak1": "50e0df2d7a8d8b980a365b6c694f55671db817015e477caaff2494d1a7e520ff",
+    "streak2": "1bd78f211042af4403e18c5a55b0896d11816b35b1340ac7c9074827a13ed6bd",
+    "streak3": "f59c925f225afbc552bfdbb1d91c6ebeaa5bfcc7c8a7da4634d293baf46156d7",
+    "effect-charge": "f59c925f225afbc552bfdbb1d91c6ebeaa5bfcc7c8a7da4634d293baf46156d7",
+    "streak4": "7ef5fd25f2687523e9c20174bd26b6eb83ecd87c8505e96d2727a0388cbf93d0",
+    "streak5": "c9fe1bb419db8ece9c29a1e30fa701178d9114e91752bae428ddbe8e26ba009c",
+    "streak6": "650e03e01fa03b1934019957b53704aa7a697d0832d808e6fb9ea72b62c5570c",
+    "effect-spread": "62d82652e71b47860922a8a03a26db6ff5cc369ae80ae8e6d9860c3178eebfdf",
+    "effect-kills": "06ee46ef2430caa3f49c67190c1fc9929253c5802fd12ee08d2f2b1a752c0d38",
+    "effect-slow": "4ac5f8b2d678517b8b8cd8a1fe51f18f7be57fad50c98002978ddf9df7dd2589",
+    "effect-bonus_time": "e7e0818ce88edb8c8962d8f14b2f80de9a4e6fd97bb0d009376d96c83f9e3fd1",
+    "effect-star": "f7a6d62ab53e60bbcf08f0199711e20a3d8598becc66546cc8422051fca46b6b",
+    "effect-rotor": "b4b2bb2e1fcc28dd5189c6a718d1282aa2d47114a9cf635cc0dce57083b3f10e",
+    "effect-rainbow": "c3f48ab01804e552e531abae0824727421243fee2636dad815e06a75beb58084",
+    "guard11": "2c3262f133039dc7e691de3017ba34833d31ce5781f6382f50f5008f9a0f3957",
+    "attack11": "a6e3623125f26f659a5273576d7bb7d441dd0c2481026e2b8e1d0f129dcaba2f",
+    "effect-boots": "bdd0070f9c84589496a853bc627c7ea202bb174502c66889d3ebd3262688e2a7",
+    "effect-frenzy": "7265ab413b7946b15ca97e384c0f445c36894a1a333d1b7e77e66e74c768fa30",
+    "stars": "51233b9b6b23e8389de0b19aa16a29ab8f4973f3af5fa07c0a4cf4523c354ee3",
+    "delivered60": "51233b9b6b23e8389de0b19aa16a29ab8f4973f3af5fa07c0a4cf4523c354ee3"
+  },
+  "ms": 171634,
+  "samples": 2740320,
+  "peak": 10041,
+  "sha256": "bc2e8e4105434b1022a1eecddc082a6c6dcf6933ec644b430d90f28308cfee88",
+  "flash": "fe5a5cc13333f6d92e3b8bb6a1367cea2b8e94744cf2300ce590b231c485d7b3",
+  "elf": "0e409c2fb7a5459c1f338b5b08b3c7dadd9a473c9d9ab6ec79eebc9d06e2c52d",
+  "sim": "6c775577f54fcb1b318123a95e648b195d6a17576e6606e9a40f10eabd94164b"
+}

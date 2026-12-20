@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>云端邮差 · 首关跟练</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;background:#171e40;color:#1b2444;font:700 15px system-ui,sans-serif}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:url(data:image/png;base64,__SKY__) center/cover;image-rendering:pixelated}
+main{width:min(94vw,440px,calc(75svh - 168px));min-width:min(94vw,295px);margin:14px auto 22px;background:#fff0c9;border:3px solid #202640;border-radius:28px;padding:13px 15px 16px;box-shadow:inset 0 4px #fffae8,0 6px #ce946b,0 9px #202640,0 22px 40px #130d3655}
+header,nav,footer,.keys{display:flex;align-items:center;justify-content:space-between;gap:6px}
+header{margin-bottom:13px}header b{font-size:16px;letter-spacing:.5px}
+video{display:block;width:100%;aspect-ratio:3/4;border-radius:18px;background:#182036;box-shadow:0 0 0 3px #202640;image-rendering:pixelated;cursor:pointer}
+.keys{margin:12px 0 7px;background:#222944;border:3px solid #222944;border-radius:15px;gap:3px}
+.keys span{flex:1;text-align:center;color:#e0e6ff;border-radius:11px;line-height:32px;font-size:15px}
+.keys .lit{background:#ffcb54;color:#202640;box-shadow:inset 0 -3px #e7973a}.keys .lit[data-key="0"]{background:#93eed6;box-shadow:inset 0 -3px #4fc4ae}
+input{display:block;width:100%;margin:1px auto 6px;accent-color:#c94c44;cursor:pointer;height:23px}
+button{color:inherit;cursor:pointer;border:2px solid #202640;background:#fff9e8;font:inherit;font-size:13px;line-height:1;height:34px;border-radius:11px;box-shadow:0 2px #202640;touch-action:manipulation}
+button:active{transform:translateY(2px);box-shadow:none}
+button:focus-visible{outline:3px solid #1d7de3;outline-offset:3px}
+header button{height:28px;border-radius:20px;min-width:52px}
+nav button{flex:1;font-size:13px;padding:0 3px}
+nav button.active{background:#ffd163}
+footer{margin:11px 0 0}footer button{min-width:42px}
+footer button:first-child{min-width:60px;color:white;background:#bf443d;font-size:15px}
+time{font-size:12px;font-variant-numeric:tabular-nums}
+</style>
+<main>
+<header><b data-en="01 · Stamp replay">01 · 首关跟练</b><button id="lang">English</button></header>
+<video id="film" playsinline preload="auto" src="data:video/mp4;base64,__VIDEO__"></video>
+<div class="keys"><span data-key="1" data-en="← Left">← 左移</span><span data-key="0" data-en="Release">松手</span><span data-key="2" data-en="Right →">右移 →</span></div>
+<input id="track" type="range" min="0" step="0.01" value="0" aria-label="进度">
+<nav><button data-en="Takeoff">起跳</button><button data-en="★ Stamp 10">★ 第 10 张</button><button data-en="Landing">落篮</button></nav>
+<footer><button id="toggle">▶</button><time>0:00 / 0:36</time><button id="rate">1×</button><button id="sound" data-en="Mute">静音</button></footer>
+</main>
+<script>
+const keys=__KEYS__,cues=__CUES__;
+const get=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
+const v=get('#film'),toggle=get('#toggle'),track=get('#track'),chapters=all('nav button'),clock=get('time'),pads=all('.keys span');
+let english=false,old=-1,last=-1,drag=false,wasPlaying=false;
+const fmt=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+const translate=(zh,en)=>english?en:zh;
+for(const el of all('[data-en]'))el.dataset.zh=el.textContent;
+function labels(){
+  toggle.textContent=v.paused?'▶':'Ⅱ';
+  toggle.setAttribute('aria-label',v.paused?translate('播放','Play'):translate('暂停','Pause'));
+  get('#sound').textContent=v.muted?translate('开声音','Unmute'):translate('静音','Mute');
+  track.setAttribute('aria-label',translate('进度','Seek'));
+  get('#rate').setAttribute('aria-label',translate('播放速度','Playback speed'));
+}
+function update(){
+  const t=v.currentTime*1000;
+  let key=0;
+  for(const [ms,k] of keys){if(ms>t)break;key=k}
+  if(old!==key){
+    for(const pad of pads)pad.classList.toggle('lit',Number(pad.dataset.key)===key);
+    old=key;
+  }
+  const i=cues.filter(c=>t+1>=c).length-1;
+  if(i!==last){chapters.forEach((b,j)=>b.classList.toggle('active',i===j));last=i}
+  if(!drag)track.value=v.currentTime;
+  const text=fmt(v.currentTime)+' / '+fmt(v.duration||36);
+  if(clock.textContent!==text)clock.textContent=text;
+}
+function animate(){update();if(!v.paused)requestAnimationFrame(animate)}
+v.onloadedmetadata=()=>{track.max=v.duration;v.currentTime=cues[0]/1000};
+v.onplay=()=>{labels();animate()};v.onpause=()=>{labels();update()};v.onseeked=update;
+v.addEventListener('playing',labels);
+function play(){v.play().catch(e=>{if(e.name!=='AbortError')toggle.textContent='↻'})}
+v.onclick=toggle.onclick=()=>{if(v.paused)play();else v.pause();labels()};
+get('#rate').onclick=e=>{
+  v.playbackRate=v.playbackRate===1 ? .5 : v.playbackRate===.5 ? .25 : 1;
+  e.currentTarget.textContent=v.playbackRate+'×';
+};
+get('#sound').onclick=()=>{v.muted=!v.muted;labels()};
+chapters.forEach((b,i)=>b.onclick=()=>{v.currentTime=cues[i]/1000;play()});
+track.onpointerdown=()=>{drag=true;wasPlaying=!v.paused;v.pause()};
+track.oninput=()=>{v.currentTime=+track.value;update()};
+track.onpointerup=track.onpointercancel=()=>{drag=false;if(wasPlaying)play()};
+get('#lang').onclick=e=>{
+ english=!english;document.documentElement.lang=english?'en':'zh-CN';
+ e.currentTarget.textContent=translate('English','中文');
+ for(const el of all('[data-en]'))el.textContent=english?el.dataset.en:el.dataset.zh;
+ document.title=get('header b').textContent;labels();
+};
+document.addEventListener('keydown',e=>{
+ if(e.target.matches('input'))return;
+ if(e.code==='Space'&&!e.target.matches('button')){e.preventDefault();toggle.click()}
+ if(e.code==='ArrowLeft'||e.code==='ArrowRight'){
+   e.preventDefault();v.pause();v.currentTime+=e.code==='ArrowLeft'?-1/30:1/30;
+ }
+});
+labels();update();
+</script></html>

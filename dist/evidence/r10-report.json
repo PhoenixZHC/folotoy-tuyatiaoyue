@@ -1,0 +1,38 @@
+{
+  "complete": true,
+  "passed": [
+    "home",
+    "select",
+    "replayMap",
+    "delivery 10"
+  ],
+  "frames": {
+    "home": "2bff8eea4420da703af099d7290d72f4fa6dfb1f5652df915438fd636bf1bd1f",
+    "select": "f8a3d5f4c69077767d76f883a3016a9296daaf00b61b4273e01ef8e64665847d",
+    "replayMap": "9f602d731474aaeb803304d5c9b6d13907b886df299900fd0a9d37749625b04a",
+    "streak1": "378a8c23b5a982d79364cb6683a9aa0dfab600b3e12b3df7ff3cfe760b5f8bf9",
+    "streak2": "7d1e991ee695e634f415784c6f84c689942c2540b9ba4fcb094ae3f08628c9b4",
+    "streak3": "13b4f68358c00cbe13c4a912534f8ffacb71314f524fc0425642ce5beda8f342",
+    "effect-charge": "13b4f68358c00cbe13c4a912534f8ffacb71314f524fc0425642ce5beda8f342",
+    "streak4": "19fd8d3047a7ae24bafbc3dadf47433ec2c1da7e59c2d7ab159690a57c6acff1",
+    "streak5": "0e35263d0c15680d600b44c32ecb3e16fa4330c1e1f6c285d253e8a278eb2e1e",
+    "streak6": "ce0429b3bff3ad46ef23864e894c38877bf140fe4c5cea16b843a44ea5193951",
+    "effect-kills": "da42ff6a203bb1050153c655524e2d2f9668fea7bd17f9ffbf44a6ced74310bf",
+    "effect-boots": "9466d0772e04b283c2e98b5f01e907b16597e6ee1c88ce77c26edfaf67a36326",
+    "effect-bonus_time": "ba379844c5e38fd1ae012bec5f972e69e9b9311a98eeabc03d6002b1a3373e58",
+    "effect-slow": "827f915a873960587404dfa40c9c93de7ad3b56bc510a3d44daf8f581773c3ca",
+    "effect-rainbow": "86569fb23053a95f362d52f2b6d2acaad307348bf35f0f28264236c0d2d0439d",
+    "guard01": "cfbceebe5dc08cd0ae6069ad32f4a39ac98d810bd683b111d06b701846b25194",
+    "attack01": "2b445015a250886e0ea2efb584be0ba5e875c586196d7a3d8ae2876d134e2af9",
+    "effect-frenzy": "7148d45d84b21837adf226361030868f339f21ee6ae8f3cb8464d0b073380bf6",
+    "stars": "c6de560a92c466ed9c9344780470a43cccf270137b90b96efe755803d872a323",
+    "delivered10": "c6de560a92c466ed9c9344780470a43cccf270137b90b96efe755803d872a323"
+  },
+  "ms": 47924,
+  "samples": 761040,
+  "peak": 9360,
+  "sha256": "bc2e8e4105434b1022a1eecddc082a6c6dcf6933ec644b430d90f28308cfee88",
+  "flash": "57220efa9bb41f57e3a17cb0dbeb51052f42eae1cfb5d8e8b44677d7ba0d211d",
+  "elf": "0e409c2fb7a5459c1f338b5b08b3c7dadd9a473c9d9ab6ec79eebc9d06e2c52d",
+  "sim": "6c775577f54fcb1b318123a95e648b195d6a17576e6606e9a40f10eabd94164b"
+}

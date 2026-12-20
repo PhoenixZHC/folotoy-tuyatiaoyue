@@ -1,0 +1,15 @@
+/build*/
+/.work/
+/sdkconfig
+/sdkconfig.old
+/待清理/
+/dist/CloudPost-[0-9]*.zip
+/dist/CloudPost-debug.zip
+/dist/CloudPost-source.zip
+*.elf
+*.map
+.DS_Store
+.env
+.env.*
+__pycache__/
+*.pyc

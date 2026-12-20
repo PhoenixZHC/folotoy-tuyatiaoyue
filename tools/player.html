@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>云端邮差 · AI Passport</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;background:#182045;display:grid;place-items:center;color:#283356;font-family:system-ui,"Noto Sans CJK SC",sans-serif}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(#13193b11,#20174144),url(data:image/png;base64,__SKY__) center center/cover;image-rendering:pixelated}
+main{width:min(92vw,57svh,408px);padding:min(2.2svh,18px);border-radius:34px;background:#fff0c9;border:3px solid #202640;box-shadow:inset 0 5px #fffae8,inset 0 -4px #f8cc91,0 7px #c6835e,0 10px #202640,0 21px 36px #130d3666}
+canvas{display:block;width:100%;image-rendering:pixelated;border-radius:24px;background:#182036;aspect-ratio:3/4;touch-action:none;box-shadow:0 0 0 4px #262946,0 -5px 0 2px #d9a975,0 6px 0 1px #fff9e4}
+header,footer{display:flex;align-items:center;justify-content:space-between;padding:0 4px}
+header{margin:0 0 15px;letter-spacing:1.6px;font-weight:900;font-size:14px}
+header span,header button{display:flex;align-items:center;gap:6px}
+svg{display:block;width:18px;height:18px;fill:currentColor}
+header #disk{width:16px;height:16px;color:#268069;display:none}header #disk.on{display:block}header #disk.fault{color:#b62e37;display:block}header span svg{width:24px;color:#d24443}
+footer{margin-top:17px;font-size:11px;font-weight:800;letter-spacing:.15px}
+#state{display:flex;align-items:center;gap:5px}
+#state:before{content:"";width:6px;height:6px;border-radius:50%;background:#3bcb93;border:1px solid #183c50}
+nav{display:flex;gap:10px;margin-top:19px}
+button{border:2px solid #242945;font:inherit;font-weight:800;color:#242945;cursor:pointer;touch-action:none;user-select:none}
+nav button{display:flex;align-items:center;justify-content:center;gap:8px;background:#ffce59;flex:1;padding:10px 0;border-radius:16px;box-shadow:0 4px 0 #283356,inset 0 3px #ffe59a,inset 0 -4px #ec9e42;transition:transform .05s}
+nav button:last-child{background:#d64b42;color:white;box-shadow:0 4px 0 #283356,inset 0 3px #ff9372,inset 0 -4px #ac3345}
+nav button:active,nav button.on{box-shadow:inset 0 3px #15172c33;transform:translateY(4px)}
+header button{font-size:12px;border-radius:16px;background:#fff8e6;padding:4px 9px;gap:4px}
+header button[aria-pressed=true]{background:#a3e9ce}
+header button[aria-pressed=true] .off,header button[aria-pressed=false] .on{display:none}
+@media(max-width:340px){header{font-size:12px;letter-spacing:.5px}footer{font-size:10px}}
+@media(max-height:610px){main{width:min(92vw,53svh);padding:10px}footer{display:none}button,header{font-size:11px!important;letter-spacing:.1px}header{margin-bottom:12px}nav{gap:5px;margin-top:12px}nav button{padding:4px 0}}
+@media(max-height:430px){main{width:49svh}header span{font-size:0}header button{padding:2px 6px}nav button{gap:2px}}
+#backup{padding:5px 7px;background:#fff9e6;border-radius:10px;margin-left:auto;margin-right:6px}
+#backup:disabled{border-color:transparent;background:none;cursor:default}
+#backup:not(:disabled) #disk{display:block}
+#disk:not(.on):not(.fault){color:#475172}
+dialog{color:#242945;background:#fff0c9;border:3px solid #242945;border-radius:22px;width:min(88vw,322px);box-shadow:0 5px #c6835e;padding:18px}
+dialog::backdrop{background:#13193baa}
+dialog button{border-radius:12px;padding:8px 12px;background:#ffce59}
+dialog button:first-child{float:right;padding:0 7px;font-size:18px;background:#fff9e6}
+dialog p{font-size:14px;min-height:40px}
+dialog button:disabled{opacity:.52;cursor:default}
+@media(max-height:430px){#backup{padding:3px;margin-right:3px}header>span{gap:0}}
+</style>
+<main>
+<header><span><svg viewBox="0 0 24 18" aria-hidden="true"><path d="M1 1h22v16H1z"/><path d="M2 2l10 8L22 2" stroke="#fff6df" stroke-width="2" fill="none"/></svg>CLOUD POST</span><button id="backup" disabled aria-label="备份进度"><svg id="disk" viewBox="0 0 16 16" role="img" aria-label="已保存"><path d="M1 1h11l3 3v11H1z"/><path fill="#fff0c9" d="M4 2h7v4H4zM4 9h8v5H4z"/></svg></button><button id="mute" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9h4l6-5v16l-6-5H2z"/><g stroke="currentColor" stroke-width="2.5" fill="none"><path class="off" d="M15 9l6 6m0-6l-6 6"/><path class="on" d="M15 8q5 4 0 8m3-11q8 7 0 14"/></g></svg><span>开启声音</span></button></header>
+<canvas width="240" height="320" aria-label="AI Passport 模拟器"></canvas>
+<nav><button data-id="1" aria-label="上键，向左"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M1 9l13-8v16z"/></svg>上</button><button data-id="2" aria-label="下键，向右">下<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M17 9L4 1v16z"/></svg></button><button data-id="3">确定</button></nav>
+<footer><span id="state">正在启动</span><span>方向键移动 · 回车确认</span></footer>
+</main>
+<dialog aria-labelledby="backtitle"><button onclick="this.parentElement.close()">×</button><strong id="backtitle"></strong><p id="notice" role="status"></p><button id="download"></button> <button id="upload"></button><input id="file" type="file" accept=".json" hidden></dialog>
+<script>
+(async()=>{
+const el=document.querySelector('canvas'),ctx=el.getContext('2d'),state=document.querySelector('#state');
+const frame=ctx.createImageData(240,320),unpack=s=>Uint8Array.from(atob(s),x=>x.charCodeAt(0));
+const w=(await WebAssembly.instantiate(unpack('__WASM__'),{})).instance.exports;
+const mem=()=>new Uint8Array(w.memory.buffer),dv=()=>new DataView(w.memory.buffer);
+function give(b,fn){
+ const p=w.pemu_alloc(b.length);mem().set(b,p);
+ try{return fn(p,b.length)}finally{w.pemu_free(p,b.length)}
+}
+function get(p){
+ const d=dv(),off=d.getUint32(p,true),n=d.getUint32(p+4,true),code=d.getUint32(p+8,true);
+ const b=mem().slice(off,off+n);w.pemu_result_free(p);
+ if(code)throw Error(new TextDecoder().decode(b));
+ return b;
+}
+const loader=give(new TextEncoder().encode('{"fw":"cloudpost"}'),(p,n)=>w.pemu_new(p,n));
+// Profile v1 is the firmware's committed data. Only the emulator checkpoint is build-specific.
+const profileKey='cloudpost:profile:v1:'+location.pathname;
+const fromHex=s=>Uint8Array.from(s.match(/../g),x=>parseInt(x,16));
+function nvsCRC(bytes){
+ let crc=0;
+ for(const byte of bytes){
+    crc^=byte;
+    for(let i=0;i<8;i++)crc=(crc>>>1)^((crc&1)?0xedb88320:0);
+ }
+ return (~crc)>>>0;
+}
+function validate(record){
+ if(record?.format!=='CloudPost/1'||typeof record.data!=='string'||!/^[0-9a-f]{568}$/.test(record.data))throw Error();
+ const bytes=fromHex(record.data),v=new DataView(bytes.buffer),u32=i=>v.getUint32(i,true);
+ if(record.crc!==nvsCRC(bytes)||u32(0)!==0x31504346||u32(4)!==0x43500101||
+    u32(8)>100000000||bytes.slice(12,72).some(x=>x>3)||bytes[72]>=60||
+    bytes.slice(73,76).some(x=>x>1)||bytes[76]>2||bytes[77]>1||v.getUint16(78,true)>999||
+    u32(80)!==0x42504f32||u32(100)>=4096||bytes.slice(104,109).some(x=>x>=7))throw Error();
+ for(let i=112;i<212;i+=20)if(u32(i)>999999999||u32(i+4)>99999999||u32(i+8)>999||
+    (i>112&&u32(i)>u32(i-20)))throw Error();
+ for(let i=212;i<284;i+=4)if(u32(i)>(i<264?9999999:999999999))throw Error();
+ return {format:record.format,data:record.data,crc:record.crc};
+}
+let profile=null;
+try{profile=validate(JSON.parse(localStorage.getItem(profileKey)))}catch{}
+const slot='cloudpost:checkpoint:__BUILD_ID__:'+location.pathname;
+// The simulator binds each checkpoint to its original flash image, including NVS.
+let pending=null,seed=profile;
+try{
+ const saved=JSON.parse(localStorage.getItem(slot));
+ if(saved&&saved.committed===(profile?.crc??null)){
+    seed=saved.seed===null?null:validate(saved.seed);
+    pending=saved;
+ }
+}catch{}
+const image=unpack('__BIN__');
+if(seed){
+ // IDF 5.5.4 NVS v2 page, cloudpost namespace, 284-byte profile blob, index at 416.
+ const page=unpack('__PROFILE_PAGE__'),v=new DataView(page.buffer),data=fromHex(seed.data);
+ page.set(data,128);v.setUint32(124,seed.crc,true);
+ v.setUint32(100,nvsCRC([...page.slice(96,100),...page.slice(104,128)]),true);
+ image.set(page,0x9000);
+}
+function profileChunk(port,line){
+ const chunk=line.match(/POST: profile (\d+) ([0-9a-f]+)/);
+ if(!chunk)return;
+ const offset=+chunk[1];
+ if(offset===0)port.partial='';
+ if(offset*2!==port.partial?.length||chunk[2].length!==(offset===192?184:192))return;
+ port.partial+=chunk[2];
+ if(port.partial.length!==568)return;
+ try{
+    profile=validate({format:'CloudPost/1',data:port.partial,crc:nvsCRC(fromHex(port.partial))});
+    localStorage.setItem(profileKey,JSON.stringify(profile));
+ }catch{blocked=true;status()}
+ delete port.partial;
+}
+give(image,(p,n)=>get(w.pemu_load(loader,1,p,n)));
+give(unpack('__ELF__'),(p,n)=>get(w.pemu_load(loader,2,p,n)));
+const h=new DataView(get(w.pemu_build(loader)).buffer).getUint32(0,true);
+let sound,when=0,cursor=0,playing=false;
+function pump(){
+ const d=dv(),layout=w.pemu_io_layout(h),ctrl=d.getUint32(layout+8,true)+48,meta=layout+96;
+ const n=Number(d.getBigUint64(ctrl,true)),ptr=d.getUint32(meta,true),cap=d.getUint32(meta+4,true);
+ cursor=Math.max(cursor,Number(d.getBigUint64(ctrl+8,true)),n-1920);
+ if(!playing||cursor>=n){cursor=n;return}
+ const b=sound.createBuffer(1,n-cursor,16000),a=b.getChannelData(0);
+ for(let j=0;cursor<n;cursor++,j++)a[j]=d.getInt16(ptr+(cursor%cap)*2,true)/32768;
+ const src=sound.createBufferSource();src.buffer=b;src.connect(sound.destination);
+ if(when<sound.currentTime||when>sound.currentTime+.25)when=sound.currentTime+.055;
+ src.start(when);when+=b.duration;
+}
+const mute=document.querySelector('#mute');
+let english=false,screen=-1,choice=0,goal=null,restoreChoice=0,macroKey=0,after=0,deadline=0;
+const ms=()=>Number(w.pemu_now_ps(h)/1000000000n);
+const langKey='cloudpost-language';
+const backup=document.querySelector('#backup'),dialog=document.querySelector('dialog'),
+ download=document.querySelector('#download'),upload=document.querySelector('#upload'),
+ file=document.querySelector('#file'),notice=document.querySelector('#notice');
+function backupLabel(){
+ backup.title=english?'Progress backup':'备份进度';
+ backup.setAttribute('aria-label',backup.title);
+}
+backup.onclick=()=>{
+ if(screen!==0||goal!==null||old)return;
+ dialog.querySelector('strong').textContent=backup.title;
+ download.textContent=english?'Export':'导出存档';
+ upload.textContent=english?'Import':'导入存档';
+ dialog.querySelector('button').setAttribute('aria-label',english?'Close':'关闭');
+ download.disabled=!profile;
+ notice.textContent=english?(profile?'Includes completed runs and settings.':'Play or change a setting to enable export.'):(profile?'包含已结算的进度和设置。':'首次结算或更改设置后可导出。');
+ dialog.showModal();
+};
+download.onclick=()=>{
+ const a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(profile)],{type:'application/json'}));
+ a.download='CloudPost.json';a.click();
+ setTimeout(()=>URL.revokeObjectURL(a.href),1500);
+};
+upload.onclick=()=>file.click();
+let restarting=false;
+file.onchange=async()=>{
+ const f=file.files[0];file.value='';
+ if(!f)return;
+ let incoming;
+ try{
+    if(f.size>4096)throw Error();
+    incoming=validate(JSON.parse(await f.text()));
+ }catch{notice.textContent=english?'Invalid backup. Progress unchanged.':'存档无效，当前进度未改动。';return}
+ if(screen!==0||!dialog.open||!confirm(english?'Replace current progress and restart?':'用这份存档替换当前进度并重启？'))return;
+ try{
+    localStorage.setItem(profileKey,JSON.stringify(incoming));
+    localStorage.removeItem(slot);
+    restarting=true;location.reload();
+ }catch{notice.textContent=english?'Local storage unavailable':'无法写入本地存储'}
+};
+function translate(){
+ backupLabel();
+ document.documentElement.lang=english?'en':'zh-CN';
+ document.title=english?'Cloud Post · AI Passport':'云端邮差 · AI Passport';
+ mute.querySelector('span').textContent=english?(playing?'Mute':'Sound'):(playing?'关闭声音':'开启声音');
+ buttons[0].lastChild.textContent=english?'Up':'上';
+ buttons[1].firstChild.textContent=english?'Down':'下';
+ buttons[2].textContent=english?'OK':'确定';
+ buttons[0].setAttribute('aria-label',english?'Up or left':'上键，向左');
+ buttons[1].setAttribute('aria-label',english?'Down or right':'下键，向右');
+ el.setAttribute('aria-label',english?'AI Passport simulator':'AI Passport 模拟器');
+ document.querySelector('footer span:last-child').textContent=english?'Arrows · Enter':'方向键移动 · 回车确认';
+}
+// Only request button presses. The firmware remains the authority on the current page and language.
+function switchTo(en){
+ if(old||screen!==0||goal!==null||en===english)return;
+ goal=en;restoreChoice=choice;after=ms();deadline=after+2400;
+}
+// Hold either half of the playfield to steer. Sliding across sends a reversal.
+let steering=null;
+function steer(e){
+ const r=el.getBoundingClientRect();
+ press(e.clientX-r.left<r.width/2?1:2);
+}
+el.addEventListener('pointerdown',e=>{
+ if(screen!==4||steering!==null||old||e.button!==0)return;
+ el.setPointerCapture(e.pointerId);steering=e.pointerId;steer(e);
+});
+el.addEventListener('pointermove',e=>{
+ if(steering===e.pointerId&&screen===4)steer(e);
+});
+function endSteer(e){
+ if(e.pointerId!==steering)return;
+ steering=null;
+ if(old===1||old===2)press(0);
+}
+for(const event of ['pointerup','pointercancel','lostpointercapture'])el.addEventListener(event,endSteer);
+el.addEventListener('click',e=>{
+ const r=el.getBoundingClientRect(),x=(e.clientX-r.left)*240/r.width,y=(e.clientY-r.top)*320/r.height;
+ if(x>=45&&x<=195&&y>=63&&y<94)switchTo(x>=112);
+});
+const disk=document.querySelector('#disk');
+let dirty=false,saveAt=0,frozen=false,saved=false,blocked=false;
+function status(){
+ disk.classList.toggle('fault',blocked);
+ disk.classList.toggle('on',saved&&!dirty);
+ const msg=blocked?(english?'Local save unavailable':'无法本地保存'):(english?'Saved locally':'已保存在本地');
+ disk.setAttribute('aria-label',msg);if(backup.disabled)backup.title=msg;else backupLabel();
+}
+function save(){
+ if(restarting||blocked||screen<0||goal!==null||macroKey)return;
+ try{
+    const bytes=get(w.pemu_snapshot(h,0));
+    let encoded='';
+    for(let i=0;i<bytes.length;i+=24576)encoded+=btoa(String.fromCharCode(...bytes.subarray(i,i+24576)));
+    localStorage.setItem(slot,JSON.stringify({screen,choice,english,ports,encoded,seed,committed:profile?.crc??null}));
+    saved=true;dirty=false;
+ }catch{blocked=true}
+ status();
+}
+function restore(){
+ try{
+    // Distinguish blocked storage from a first visit.
+    if(!pending){localStorage.getItem(langKey);return}
+    const r=pending;pending=null;
+    if(!Number.isInteger(r.screen)||r.screen<0||r.screen>14||!Number.isInteger(r.choice)||
+       typeof r.english!=='boolean'||!Array.isArray(r.ports)||r.ports.length!==2||
+       !r.ports.every((p,i)=>p.id===ports[i].id&&Number.isSafeInteger(p.pos)&&p.pos>=0&&typeof p.line==='string'))throw Error();
+    give(unpack(r.encoded),(p,n)=>get(w.pemu_restore(h,p,n)));
+    screen=r.screen;choice=r.choice;english=r.english;
+    for(const [i,p] of ports.entries())Object.assign(p,r.ports[i]);
+    translate();saved=true;status();
+    for(const k of [1,2,3])edge(k,false);
+    if(screen===4){
+        run(65);sync();
+        if(screen===4){edge(3,true);run(85);edge(3,false);run(90);sync()}
+    }
+ }catch{
+    // A damaged or inaccessible local snapshot must not prevent a normal boot.
+    try{
+        localStorage.removeItem(slot);
+        if(seed?.crc!==profile?.crc){restarting=true;location.reload()}
+    }catch{blocked=true}
+    status();
+ }
+}
+const ports=[0,2].map(id=>({id,pos:0,line:''}));
+function sync(){
+ const d=dv(),layout=w.pemu_io_layout(h),base=d.getUint32(layout+8,true);
+ for(const p of ports){
+    const ctrl=base+16*p.id,meta=layout+48+16*p.id;
+    const n=Number(d.getBigUint64(ctrl,true)),ptr=d.getUint32(meta,true),cap=d.getUint32(meta+4,true);
+    p.pos=Math.max(p.pos,Number(d.getBigUint64(ctrl+8,true)),n-cap);
+    while(p.pos<n){
+      const ch=d.getUint8(ptr+(p.pos++%cap));
+      if(ch!==10){if(p.line.length<512)p.line+=String.fromCharCode(ch);continue}
+      profileChunk(p,p.line);
+      const m=p.line.match(/POST: ui=(\d+) sel=(\d+).* lang=(\d)/);p.line='';
+      if(!m)continue;
+      const first=screen<0,previous=english;
+      screen=+m[1];choice=+m[2];english=m[3]==='1';
+      if(steering!==null&&screen!==4)release();
+      if(first||previous!==english)translate();
+      if(!first){dirty=true;saveAt=ms()+(screen===7?720:145);status()}
+      try{
+        if(first&&!profile)switchTo(localStorage.getItem(langKey)==='en');
+        else if(previous!==english)localStorage.setItem(langKey,english?'en':'zh');
+      }catch{}
+    }
+ }
+ if(goal===null||ms()<after)return;
+ if(macroKey){edge(macroKey,false);macroKey=0;after=ms()+80;return}
+ if(ms()>deadline||screen!==0||english===goal&&choice===restoreChoice){goal=null;return}
+ const target=english===goal?restoreChoice:5;
+ macroKey=choice===target?3:(target-choice+6)%6<=3?2:1;
+ edge(macroKey,true);after=ms()+85;
+}
+mute.onclick=()=>{
+ if(!sound)sound=new AudioContext();
+ playing=!playing;
+ if(playing)sound.resume();else sound.suspend();
+ mute.setAttribute('aria-pressed',String(playing));
+ translate();
+};
+let old=0;
+const buttons=[...document.querySelectorAll('nav button')];
+function edge(id,on){
+ const a=new Uint32Array([1313424720,1,48,0,0xffffffff,0xffffffff,0,id-1,+on,0,0,0]);
+ give(new Uint8Array(a.buffer),(p,n)=>get(w.pemu_input(h,p,n)));
+ buttons[id-1].classList.toggle('on',on);
+}
+let timer,downAt=0;
+function press(id){
+ if(id===old||goal!==null)return;
+ clearTimeout(timer);
+ if(!id&&old&&performance.now()-downAt<52){
+    timer=setTimeout(()=>press(0),Math.ceil(53-performance.now()+downAt));return
+ }
+ if(old)edge(old,false);
+ if(id){edge(id,true);downAt=performance.now()}
+ old=id;
+}
+for(let b of buttons){
+ b.onpointerdown=e=>{b.setPointerCapture(e.pointerId);press(+b.dataset.id)};
+ b.onlostpointercapture=()=>{if(old===+b.dataset.id)press(0)};
+}
+const mapping={ArrowLeft:1,ArrowUp:1,ArrowRight:2,ArrowDown:2,Enter:3,' ':3};
+onkeydown=e=>{if(!dialog.open&&mapping[e.key]){e.preventDefault();if(!e.repeat)press(mapping[e.key])}};
+onkeyup=e=>{if(mapping[e.key]===old)press(0)};
+function release(){
+ steering=null;
+ clearTimeout(timer);
+ if(old)edge(old,false);
+ old=0;
+}
+function checkpoint(){
+ release();
+ if(screen===4||dirty)save();
+}
+onblur=release;
+addEventListener('pagehide',checkpoint);
+document.addEventListener('visibilitychange',()=>{
+ if(document.hidden){
+    checkpoint();frozen=true;
+ }else{
+    frozen=false;last=performance.now();
+    if(screen===4){edge(3,true);run(85);edge(3,false);run(90);sync()}
+ }
+});
+function run(delta){
+ const end=w.pemu_now_ps(h)+BigInt(delta)*1000000000n;
+ while(w.pemu_now_ps(h)<end){
+    if(w.pemu_run(h,end,30000000n)>1)throw Error('Simulation stopped');
+ }
+}
+restore();
+let last=performance.now();
+function tick(t){
+ const delta=Math.max(1,Math.min(65,Math.round(t-last)));last=t;
+ if(frozen){requestAnimationFrame(tick);return}
+ try{run(delta)}catch{state.textContent=english?'Stopped':'模拟器停止';return}
+ const ptr=dv().getUint32(w.pemu_io_layout(h)+16,true);
+ const src=new Uint16Array(w.memory.buffer,ptr,76800);
+ for(let i=0;i<76800;i++){
+    const n=src[i],j=i*4;
+    frame.data[j]=(n>>11)*255/31;frame.data[j+1]=((n>>5)&63)*255/63;
+    frame.data[j+2]=(n&31)*255/31;frame.data[j+3]=255;
+ }
+ ctx.putImageData(frame,0,0);pump();sync();
+ const disabled=screen!==0||goal!==null||!!old;
+ if(backup.disabled!==disabled){backup.disabled=disabled;status()}
+ if(dirty&&screen!==4&&!old&&ms()>=saveAt)save();
+ if(w.pemu_now_ps(h)>600000000000n)state.textContent=blocked?(english?'Save unavailable':'无法本地保存'):'PassportSim 1.0.3';
+ requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+})().catch(e=>{document.querySelector('#state').textContent='启动失败';console.error(e)});
+</script>
+<!-- __NOTICES__ -->
+</html>

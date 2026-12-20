@@ -1,0 +1,12 @@
+{
+  "cloudpost-full.bin": "bc2e8e4105434b1022a1eecddc082a6c6dcf6933ec644b430d90f28308cfee88",
+  "cloudpost.bin": "3fd8cfcebe3e77edccf4cb0bf4a1e940c3eb63769e8c4ba1e272f0b9c566f2ed",
+  "cloudpost.elf": "0e409c2fb7a5459c1f338b5b08b3c7dadd9a473c9d9ab6ec79eebc9d06e2c52d",
+  "cloudpost-web.elf": "0f9613af875b75fe0ba9b259dc4cc7d94a1eb9de648ae058c130a7020f7ba58a",
+  "cloudpost.map": "82675cb256b518bc9d1dfce1f23cb7f3f3fb97f657e98f8247b8552c257b17c1",
+  "bootloader/bootloader.bin": "0159442c10931aa2941f04fb6ab16d3b8488826e77c82312693d69d6ee09a3b6",
+  "partition_table/partition-table.bin": "420931e3f5af072d899b5357c043fd9f283bf165fc9df6113b6d43d82b48a06d",
+  "flash_args": "e4bd11e35825e5280c7671f8ae1ffd796e731a16c2403f0e6b78572ec8b6fd2c",
+  "flasher_args.json": "346638551e5e9c93ddccd89f4d712923d809cf03f072104f276551d15d3443a5",
+  "project_description.json": "5c21d9102d7f8fa3e19266e41308ec9dc40179ce03bc30bb3ad73819d5792e5b"
+}

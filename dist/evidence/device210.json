@@ -1,0 +1,21 @@
+{
+  "board": "ESP32-C3 8MB standard",
+  "application": "d9c79277cba57aecc8584bc6c7ab64f3df7c7d04cc82b06b5e6e8f8658329e74",
+  "elf": "616814612d0579e4f34db9039cacc6a4bb710534fd53923cbfc9cec5e112241f",
+  "app_offset": "0x10000",
+  "verified": true,
+  "seconds": 90,
+  "boot": [
+    "I (520) app_init: App version:      2.10.0",
+    "I (520) app_init: ELF file SHA256:  616814612...",
+    "I (658) bsp_disp: 背光 LEDC 就绪 gpio=21",
+    "I (658) bsp_disp: 显示就绪 240x320",
+    "I (670) bsp_audio: ES8311 就绪",
+    "I (689) bsp_audio: codec 打开 16000Hz/16bit/1ch",
+    "I (710) POST: motion ESP_ERR_NOT_FOUND",
+    "I (719) POST: boot heap=82324 dma=53248",
+    "I (719) POST: mix track=1 master=10 bgm=10 fx=10",
+    "I (719) POST: ui=0 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=4 score=0 kills=0 total=73 skin=0",
+    "I (60705) POST: mix track=1 master=0 bgm=10 fx=10"
+  ]
+}

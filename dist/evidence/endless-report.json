@@ -1,0 +1,34 @@
+{
+  "complete": true,
+  "passed": [
+    "home",
+    "select",
+    "homeAgain",
+    "highScore",
+    "afterPower",
+    "restored",
+    "endless to 6 milestones, 53408 points"
+  ],
+  "frames": {
+    "home": "ccd0abd431c0648bfbea48cea3375bc118456d31f0e47cc805a0fc7d9be8f9a0",
+    "select": "6468ed339e168aa876242fd2219d304051b51a3199a081e174bd3b208b2850fc",
+    "activeboots": "5408d4c4056bd94e15b4796a4d7971cc2cca20b5c4f2748d2137e670c6b35999",
+    "mile1": "c15839c619731943e224aa1791e9138229978015b3bacab76d89c9d7a78a7fc3",
+    "mile2": "6b6866080494848911657dabfdbcd17d03066a00a0f232e7bc8898c4e811a8e5",
+    "mile3": "a8cce3cb314a926ade7a98923600d0681a35b12131d05520d15b88b7f1aa222d",
+    "mile4": "aa17ff4779ecaa2adb0d88efae38687c11c068f34a38203f29ac4b47a1ab7704",
+    "mile5": "41d4c92042d680fc9253e5e4adc036d3148947d6ed4644a2981b4fa4e19d5041",
+    "mile6": "5b6a9f64bb2fb781f43b431b29706625ac637778f209958aa079356bea66057e",
+    "homeAgain": "20e64b4cf99dbb42762e46d84e3a7fa1b49942b04d97d31363af3169c791b5b7",
+    "highScore": "75868b4268513c16d82f9eedc6bf40983c562b80908516907ee4351c08d4c295",
+    "afterPower": "b2043bf25e51fe1ca1703b0641c6e2c9f69f2fab5aa72788aacb989edb885d55",
+    "restored": "75868b4268513c16d82f9eedc6bf40983c562b80908516907ee4351c08d4c295"
+  },
+  "ms": 75232,
+  "samples": 1166640,
+  "peak": 10098,
+  "sha256": "bc2e8e4105434b1022a1eecddc082a6c6dcf6933ec644b430d90f28308cfee88",
+  "flash": "bc2e8e4105434b1022a1eecddc082a6c6dcf6933ec644b430d90f28308cfee88",
+  "elf": "0e409c2fb7a5459c1f338b5b08b3c7dadd9a473c9d9ab6ec79eebc9d06e2c52d",
+  "sim": "6c775577f54fcb1b318123a95e648b195d6a17576e6606e9a40f10eabd94164b"
+}

@@ -1,0 +1,29 @@
+{
+  "complete": true,
+  "passed": [
+    "home",
+    "select",
+    "two spring beetles by steering"
+  ],
+  "frames": {
+    "home": "2bff8eea4420da703af099d7290d72f4fa6dfb1f5652df915438fd636bf1bd1f",
+    "select": "f8a3d5f4c69077767d76f883a3016a9296daaf00b61b4273e01ef8e64665847d",
+    "streak1": "ddcd1b9a5670c8cd7c3ed684c38b6ce6442b5448d38bda2da8071176cc95b75c",
+    "streak2": "a3fa8f4e454aa4c3c77fdbb08967c606cd81f2c44bd5c5bd5f40116797618afb",
+    "approachBeetle": "898ed1b0cd07f70146d920cd533d040097035efa62ba0846aa1afe6bb05caed5",
+    "streak3": "21f7f02e3be6f66db87cf48838e98893172c719e645861d6f43fb85abbbd9d89",
+    "effect-charge": "21f7f02e3be6f66db87cf48838e98893172c719e645861d6f43fb85abbbd9d89",
+    "effect-kills": "4fbeb4c9016496fcd6360833b0b4143367118a1a475d439c27b3627a1fadd932",
+    "effect-stomps": "4fbeb4c9016496fcd6360833b0b4143367118a1a475d439c27b3627a1fadd932",
+    "one": "4fbeb4c9016496fcd6360833b0b4143367118a1a475d439c27b3627a1fadd932",
+    "two": "92f1d7f7afd2432d520fd37ab1dcc3ae3db8f00f0997e17f1927e0571c63ba44",
+    "springExit": "d11d1680ec57019f8bd20a668d52be6dbf907d229aac233140f849e82fe550e8"
+  },
+  "ms": 6760,
+  "samples": 102480,
+  "peak": 8759,
+  "sha256": "bc2e8e4105434b1022a1eecddc082a6c6dcf6933ec644b430d90f28308cfee88",
+  "flash": "57220efa9bb41f57e3a17cb0dbeb51052f42eae1cfb5d8e8b44677d7ba0d211d",
+  "elf": "0e409c2fb7a5459c1f338b5b08b3c7dadd9a473c9d9ab6ec79eebc9d06e2c52d",
+  "sim": "6c775577f54fcb1b318123a95e648b195d6a17576e6606e9a40f10eabd94164b"
+}

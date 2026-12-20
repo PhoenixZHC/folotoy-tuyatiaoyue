@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>云端邮差 · 原声试听</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:4vh 16px;background:#161c40 url(data:image/png;base64,__SKY__) center/cover fixed;color:#242746;font:16px system-ui,sans-serif}
+img{image-rendering:pixelated}main{max-width:760px;margin:auto;border:3px solid #191d37;background:#fff2cf;border-radius:25px;box-shadow:0 7px #c8805d,0 10px #181e35,0 25px 60px #08082060;padding:clamp(12px,3vw,26px)}
+header,nav,.row{display:flex;align-items:center;gap:10px}h1{font-size:clamp(18px,3.6vw,26px);margin:0}header{margin-bottom:18px}header img{width:29px}button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation;background:#fffaf0;border:2px solid #242746;border-radius:12px;padding:7px 12px;font-weight:700}button:hover{background:#ffe8ad}button:focus-visible,input:focus-visible{outline:3px solid #3582eb}#lang{margin-left:auto;font-size:14px}
+section{background:#232a50;color:white;padding:20px;border-radius:17px;position:relative;overflow:hidden}section img{position:absolute;height:68%;right:6%;top:3%}small{color:#97e6d4;font-size:12px;letter-spacing:2px;font-weight:bold}h2{margin:6px 0 15px;font-size:clamp(20px,4vw,28px);color:#ffcf59;position:relative}.row{position:relative;font:13px monospace}input{accent-color:#ffd162;min-width:30px}#seek{width:100%}nav{margin:14px 0 20px}nav button{background:#ffce59;box-shadow:0 3px #242746;min-width:42px}#toggle{background:#ca3c3a;color:white;min-width:70px}nav label{margin-left:auto;font-weight:600;font-size:14px}#volume{width:20%}
+h3{font-size:16px;letter-spacing:1px;margin:0 0 10px}#list,#pads{display:grid;gap:6px;grid-template-columns:repeat(3,minmax(0,1fr))}#list button{text-align:left;display:flex;align-items:center;font-size:14px;padding:9px 10px;gap:8px}#list i{font:12px monospace;opacity:.72}#list button.current{background:#8ce6cb}#pads{grid-template-columns:repeat(6,minmax(0,1fr))}#pads button{font-size:13px;padding:8px 2px;border:1px solid #ddbc7f;border-radius:8px}#pads button.active{background:#ffcc5b}hr{border:0;border-top:2px dashed #e1bf83;margin:18px 0}
+@media(max-width:620px){#list{grid-template-columns:repeat(2,minmax(0,1fr))}#pads{grid-template-columns:repeat(4,minmax(0,1fr))}section img{height:58%;right:3%}nav{gap:5px}nav button{padding:6px}#list button{font-size:13px;padding:8px 6px;gap:5px}section{padding:14px}body{padding:15px 8px 30px}header{gap:5px}header button{padding:6px}header img{width:22px}h2{max-width:77%}}
+</style>
+<main>
+<header><img alt="" src="data:image/png;base64,__STAMP__"><h1>云端邮差 · 原声试听</h1><button id="lang">English</button></header>
+<section><img alt="" src="data:image/png;base64,__SHIP__"><small></small><h2></h2><div class="row"><span id="now">0:00</span><input aria-label="进度" id="seek" type="range" min="0" value="0" step="0.05"><span id="end"></span></div></section>
+<nav><button id="prev">◀</button><button id="toggle"></button><button id="next">▶</button><label for="volume"></label><input id="volume" type="range" min="0" max="100" value="65"></nav>
+<h3 id="tracks"></h3><div id="list"></div><hr><h3 id="effects"></h3><div id="pads"></div>
+</main>
+<script>
+const tracks=__TRACKS__,pads=__PADS__,q=s=>document.querySelector(s);
+const player=new Audio(),fx=new Audio();
+let en=0,index=0;
+const word=(a,b)=>en?b:a;
+const time=t=>Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
+function status(){
+ q('#toggle').textContent=player.paused?word('播放','Play'):word('暂停','Pause');
+ q('small').textContent='CLOUD POST   /   '+String(index+1).padStart(2,'0')+'   OF   15';
+ q('h2').textContent=tracks[index][en];
+ q('#end').textContent=time(tracks[index][2]);
+ q('#list').querySelectorAll('button').forEach((b,i)=>b.classList.toggle('current',index===i));
+}
+function pick(i,play=true){
+ index=(i+tracks.length)%tracks.length;
+ player.src='data:audio/mpeg;base64,'+tracks[index][3];
+ q('#seek').max=tracks[index][2];q('#seek').value=0;q('#now').textContent='0:00';
+ if(play)player.play();
+ status();
+}
+function layout(){
+ document.documentElement.lang=en?'en':'zh-CN';
+ q('h1').textContent=document.title=word('云端邮差 · 原声试听','Cloud Post · OST');
+ q('#lang').textContent=word('English','中文');
+ q('label').textContent=word('音量','Vol');
+ q('#seek').ariaLabel=word('进度','Seek');
+ q('#prev').ariaLabel=word('上一首','Previous');q('#next').ariaLabel=word('下一首','Next');
+ q('#tracks').textContent=word('原声曲目','Soundtrack')+'  ·  15';
+ q('#effects').textContent=word('游戏音效','Sound effects')+'  ·  29';
+ q('#list').replaceChildren();q('#pads').replaceChildren();
+ tracks.forEach((t,i)=>{
+    const b=document.createElement('button');b.innerHTML='<i>'+String(i+1).padStart(2,'0')+'</i>'+t[en];
+    b.onclick=()=>pick(i);q('#list').append(b);
+ });
+ pads.forEach(t=>{
+    const b=document.createElement('button');b.textContent=t[en];
+    b.onclick=()=>{
+        fx.src='data:audio/wav;base64,'+t[3];fx.play();
+        q('#pads .active')?.classList.remove('active');b.classList.add('active');
+        fx.onended=()=>b.classList.remove('active');
+    };q('#pads').append(b);
+ });
+ status();
+}
+q('#volume').oninput=()=>player.volume=fx.volume=q('#volume').value/100;
+q('#volume').oninput();
+q('#lang').onclick=()=>{en=1-en;layout()};
+q('#toggle').onclick=()=>player.paused?player.play():player.pause();
+q('#prev').onclick=()=>pick(index-1);q('#next').onclick=()=>pick(index+1);
+q('#seek').oninput=e=>player.currentTime=+e.target.value;
+player.onended=()=>pick(index+1);
+player.ontimeupdate=()=>{q('#now').textContent=time(player.currentTime);q('#seek').value=player.currentTime};
+player.onplay=player.onpause=status;
+layout();pick(0,false);
+</script></html>

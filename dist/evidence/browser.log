@@ -1,0 +1,5 @@
+PASS trials, duel selection and reload
+PASS volume changed, reloaded, previewed and imported
+PASS portable profile, corrupt backup rejection, cancellation, clean import, English and exact ranking
+PASS pause reload, in-flight autosave, resumed movement, ranking persistence, damaged save and disabled storage
+PASS hold and slide steering, Chrome bilingual player, click and key switching, reload, in-game lockout, audio, pause, resume, 7 viewport sizes

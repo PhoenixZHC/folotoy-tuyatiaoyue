@@ -1,0 +1,34 @@
+{
+  "complete": true,
+  "passed": [
+    "home",
+    "select",
+    "stamp star at step 185",
+    "route 1 stamp star without magnet",
+    "delivery 1"
+  ],
+  "frames": {
+    "home": "ccd0abd431c0648bfbea48cea3375bc118456d31f0e47cc805a0fc7d9be8f9a0",
+    "select": "6468ed339e168aa876242fd2219d304051b51a3199a081e174bd3b208b2850fc",
+    "intro": "a3a8a1a8689325fabdae848396b90c676aa2d5d78f17d40a0231b4b1018a6414",
+    "tutorial": "f666bfb069edd06939e3cc60cf99f64a6e1c0130e2173ecec45efb25f15081a7",
+    "rising": "43776f5b9d15a4300c0c526d78de15039eb334db0e8c2cabe46dc32aeb57ce56",
+    "nine": "24237ccab5f7c5a47eb26b54415cfbaccfc5de250abf3b645ca73ac4fd5e2b44",
+    "ten": "d42530abd597f5a3b17c0b4c170736bb691c54ac0f41da329500ae11dae0b73b",
+    "island": "3dde7120b4ed45de3468fac56bc23f644f6ce47d5a6290d2de44d1b886c20694",
+    "effect-kills": "54b881012a249ce496fe118f3e7341311bc0dd3418b189afcfd57c3971305d90",
+    "zone00": "91e40eac8b370e07b1c7ec543ff8dab5e3418c2716ae172afd9c9ad5a6c91a87",
+    "sky": "d21d33edc3522fa2b508852119fe840359a2b0845535dde449a07c5fbadb6d22",
+    "dock": "1e5c98e9676a4bee7bf63bd406e4b7f4937908a7a3d321c8f86fddc19e5de80c",
+    "approach": "2226fda5df7518ac1f4ced3168c608cbd93a4e71d1226f6e499b6605ead4c7ff",
+    "stampResult": "2b4cf7e0138bb98310b302931987f1acb1056fff9930547d5870690d59281a19",
+    "delivered1": "2b4cf7e0138bb98310b302931987f1acb1056fff9930547d5870690d59281a19"
+  },
+  "ms": 36041,
+  "samples": 570960,
+  "peak": 9376,
+  "sha256": "bc2e8e4105434b1022a1eecddc082a6c6dcf6933ec644b430d90f28308cfee88",
+  "flash": "bc2e8e4105434b1022a1eecddc082a6c6dcf6933ec644b430d90f28308cfee88",
+  "elf": "0e409c2fb7a5459c1f338b5b08b3c7dadd9a473c9d9ab6ec79eebc9d06e2c52d",
+  "sim": "6c775577f54fcb1b318123a95e648b195d6a17576e6606e9a40f10eabd94164b"
+}

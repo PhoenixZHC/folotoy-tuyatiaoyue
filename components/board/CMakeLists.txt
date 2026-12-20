@@ -1,0 +1,6 @@
+file(GLOB board_sources "${CMAKE_CURRENT_SOURCE_DIR}/src/*.c")
+if(POST_SIMULATE_QMI)
+    list(REMOVE_ITEM board_sources "${CMAKE_CURRENT_SOURCE_DIR}/src/bsp_motion.c")
+    list(APPEND board_sources "${CMAKE_CURRENT_SOURCE_DIR}/../../tests/motion_bus.c")
+endif()
+idf_component_register(SRCS ${board_sources} INCLUDE_DIRS include REQUIRES esp_driver_gpio esp_driver_spi esp_driver_ledc esp_driver_i2c esp_driver_i2s esp_lcd esp_adc esp_codec_dev esp_timer)

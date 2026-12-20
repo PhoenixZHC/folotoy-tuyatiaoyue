@@ -1,0 +1,86 @@
+[
+  {
+    "zone": 1,
+    "elapsed": 468,
+    "hits": 0,
+    "shots": 7,
+    "hp": 2
+  },
+  {
+    "zone": 2,
+    "elapsed": 845,
+    "hits": 0,
+    "shots": 13,
+    "hp": 2
+  },
+  {
+    "zone": 3,
+    "elapsed": 1359,
+    "hits": 0,
+    "shots": 20,
+    "hp": 2
+  },
+  {
+    "zone": 4,
+    "elapsed": 1918,
+    "hits": 0,
+    "shots": 28,
+    "hp": 2
+  },
+  {
+    "zone": 5,
+    "elapsed": 3326,
+    "hits": 0,
+    "shots": 46,
+    "hp": 2
+  },
+  {
+    "zone": 6,
+    "elapsed": 3946,
+    "hits": 0,
+    "shots": 53,
+    "hp": 2
+  },
+  {
+    "zone": 7,
+    "elapsed": 4561,
+    "hits": 0,
+    "shots": 62,
+    "hp": 2
+  },
+  {
+    "zone": 8,
+    "elapsed": 5310,
+    "hits": 0,
+    "shots": 71,
+    "hp": 2
+  },
+  {
+    "zone": 9,
+    "elapsed": 6060,
+    "hits": 0,
+    "shots": 83,
+    "hp": 2
+  },
+  {
+    "zone": 10,
+    "elapsed": 6810,
+    "hits": 0,
+    "shots": 94,
+    "hp": 2
+  },
+  {
+    "zone": 11,
+    "elapsed": 7468,
+    "hits": 0,
+    "shots": 104,
+    "hp": 2
+  },
+  {
+    "zone": 12,
+    "elapsed": 8215,
+    "hits": 0,
+    "shots": 116,
+    "hp": 2
+  }
+]

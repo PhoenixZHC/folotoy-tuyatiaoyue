@@ -1,0 +1,7 @@
+# Preserve the exact bytes covered by the distribution checksums on every OS.
+dist/** -text
+main/*.inc linguist-generated=true
+dist/** linguist-generated=true
+*.sh text eol=lf
+dist/evidence/*.log -diff
+components/esp_codec_dev/** -text whitespace=cr-at-eol
