@@ -8,7 +8,7 @@ load:0x403cbf10,len:0xc44
 load:0x403ce710,len:0x2ff8
 entry 0x403cbf1a
 I (7) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader
-I (7) boot: compile time Dec 19 2026 17:08:29
+I (7) boot: compile time Dec 20 2026 21:45:33
 I (7) boot: chip revision: v1.1
 I (7) boot: efuse block revision: v1.3
 I (7) boot.esp32c3: SPI Speed      : 80MHz
@@ -21,12 +21,12 @@ I (8) boot:  0 nvs              WiFi data        01 02 00009000 00006000
 I (8) boot:  1 phy_init         RF data          01 01 0000f000 00001000
 I (8) boot:  2 factory          factory app      00 00 00010000 007f0000
 I (8) boot: End of partition table
-I (8) esp_image: segment 0: paddr=00010020 vaddr=3c050020 size=2714c0h (2561216) map
-I (178) esp_image: segment 1: paddr=002814e8 vaddr=3fc8f600 size=091e4h ( 37348) load
-I (181) esp_image: segment 2: paddr=0028a6d4 vaddr=40380000 size=05944h ( 22852) load
-I (183) esp_image: segment 3: paddr=00290020 vaddr=42000020 size=4c3c0h (312256) map
-I (204) esp_image: segment 4: paddr=002dc3e8 vaddr=40385944 size=09ab0h ( 39600) load
-I (207) esp_image: segment 5: paddr=002e5ea0 vaddr=50000000 size=00020h (    32) load
+I (8) esp_image: segment 0: paddr=00010020 vaddr=3c050020 size=271898h (2562200) map
+I (178) esp_image: segment 1: paddr=002818c0 vaddr=3fc8f600 size=091e4h ( 37348) load
+I (181) esp_image: segment 2: paddr=0028aaac vaddr=40380000 size=0556ch ( 21868) load
+I (183) esp_image: segment 3: paddr=00290020 vaddr=42000020 size=4dd88h (318856) map
+I (204) esp_image: segment 4: paddr=002dddb0 vaddr=4038556c size=09e88h ( 40584) load
+I (208) esp_image: segment 5: paddr=002e7c40 vaddr=50000000 size=00020h (    32) load
 I (212) boot: Loaded app from partition at offset 0x10000
 I (212) boot: Disabling RNG early entropy source...
 I (212) cpu_start: Unicore app
@@ -34,18 +34,18 @@ I (220) cpu_start: Pro cpu start user code
 I (220) cpu_start: cpu freq: 160000000 Hz
 I (220) app_init: Application information:
 I (220) app_init: Project name:     cloudpost
-I (220) app_init: App version:      2.11.0
-I (220) app_init: Compile time:     Dec 20 2026 21:18:47
-I (220) app_init: ELF file SHA256:  0e409c2fb...
+I (220) app_init: App version:      2.12.0
+I (220) app_init: Compile time:     Dec 20 2026 21:45:30
+I (220) app_init: ELF file SHA256:  edcf27b04...
 I (220) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND
-I (220) efuse_init: Min chip rev:     v0.3
-I (220) efuse_init: Max chip rev:     v1.99 
-I (220) efuse_init: Chip rev:         v1.1
-I (220) heap_init: Initializing. RAM available for dynamic allocation:
-I (220) heap_init: At 3FC9C850 len 000237B0 (141 KiB): RAM
-I (220) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM
-I (220) heap_init: At 3FCDC710 len 0000294C (10 KiB): Retention RAM
-I (220) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM
+I (221) efuse_init: Min chip rev:     v0.3
+I (221) efuse_init: Max chip rev:     v1.99 
+I (221) efuse_init: Chip rev:         v1.1
+I (221) heap_init: Initializing. RAM available for dynamic allocation:
+I (221) heap_init: At 3FC9C850 len 000237B0 (141 KiB): RAM
+I (221) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM
+I (221) heap_init: At 3FCDC710 len 0000294C (10 KiB): Retention RAM
+I (221) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM
 I (221) spi_flash: detected chip: generic
 I (221) spi_flash: flash io: dio
 I (221) sleep_gpio: Configure to isolate all GPIO pins in sleep state
@@ -164,7 +164,7 @@ I (12202) POST: mix track=1 master=7 bgm=7 fx=8
 I (12202) POST: ui=3 sel=4 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
 I (12385) POST: mix track=1 master=6 bgm=7 fx=8
 I (12385) POST: ui=3 sel=4 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
-I (12398) POST: frames=11 span_ms=2000 peak_us=13133 bytes=25600 lag=0 x=0 h=0 stack=5700
+I (12398) POST: frames=11 span_ms=2000 peak_us=13132 bytes=25600 lag=0 x=0 h=0 stack=5700
 I (12569) POST: profile 0 4643503101015043000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010102000000324f5042000000000000000000000000
 I (12569) POST: profile 96 00000000000000000000000000a5c6780000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
 I (12569) POST: profile 192 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
@@ -200,7 +200,7 @@ I (15752) POST: mix track=2 master=6 bgm=4 fx=9
 I (15752) POST: ui=3 sel=7 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
 I (16402) POST: mix track=3 master=6 bgm=4 fx=9
 I (16402) POST: ui=3 sel=7 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
-I (16415) POST: frames=10 span_ms=2000 peak_us=13349 bytes=94976 lag=0 x=0 h=0 stack=5700
+I (16415) POST: frames=10 span_ms=2000 peak_us=13348 bytes=94976 lag=0 x=0 h=0 stack=5700
 I (17052) POST: mix track=4 master=6 bgm=4 fx=9
 I (17052) POST: ui=3 sel=7 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
 I (17685) POST: mix track=5 master=6 bgm=4 fx=9
@@ -214,14 +214,14 @@ I (19618) POST: mix track=8 master=6 bgm=4 fx=9
 I (19618) POST: ui=3 sel=7 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
 I (20252) POST: mix track=9 master=6 bgm=4 fx=9
 I (20252) POST: ui=3 sel=7 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
-I (20402) POST: frames=7 span_ms=2000 peak_us=13276 bytes=31744 lag=0 x=0 h=0 stack=5700
+I (20402) POST: frames=7 span_ms=2000 peak_us=13275 bytes=31744 lag=0 x=0 h=0 stack=5700
 I (20902) POST: mix track=10 master=6 bgm=4 fx=9
 I (20902) POST: ui=3 sel=7 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
 I (21535) POST: mix track=11 master=6 bgm=4 fx=9
 I (21535) POST: ui=3 sel=7 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
 I (22185) POST: mix track=12 master=6 bgm=4 fx=9
 I (22185) POST: ui=3 sel=7 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
-I (22402) POST: frames=7 span_ms=2000 peak_us=13236 bytes=32768 lag=0 x=0 h=0 stack=5700
+I (22402) POST: frames=7 span_ms=2000 peak_us=13235 bytes=32768 lag=0 x=0 h=0 stack=5700
 I (22818) POST: mix track=13 master=6 bgm=4 fx=9
 I (22818) POST: ui=3 sel=7 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
 I (23468) POST: mix track=14 master=6 bgm=4 fx=9
@@ -244,7 +244,7 @@ load:0x403cbf10,len:0xc44
 load:0x403ce710,len:0x2ff8
 entry 0x403cbf1a
 I (7) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader
-I (7) boot: compile time Dec 19 2026 17:08:29
+I (7) boot: compile time Dec 20 2026 21:45:33
 I (7) boot: chip revision: v1.1
 I (7) boot: efuse block revision: v1.3
 I (7) boot.esp32c3: SPI Speed      : 80MHz
@@ -257,12 +257,12 @@ I (8) boot:  0 nvs              WiFi data        01 02 00009000 00006000
 I (8) boot:  1 phy_init         RF data          01 01 0000f000 00001000
 I (8) boot:  2 factory          factory app      00 00 00010000 007f0000
 I (8) boot: End of partition table
-I (8) esp_image: segment 0: paddr=00010020 vaddr=3c050020 size=2714c0h (2561216) map
-I (178) esp_image: segment 1: paddr=002814e8 vaddr=3fc8f600 size=091e4h ( 37348) load
-I (181) esp_image: segment 2: paddr=0028a6d4 vaddr=40380000 size=05944h ( 22852) load
-I (183) esp_image: segment 3: paddr=00290020 vaddr=42000020 size=4c3c0h (312256) map
-I (204) esp_image: segment 4: paddr=002dc3e8 vaddr=40385944 size=09ab0h ( 39600) load
-I (207) esp_image: segment 5: paddr=002e5ea0 vaddr=50000000 size=00020h (    32) load
+I (8) esp_image: segment 0: paddr=00010020 vaddr=3c050020 size=271898h (2562200) map
+I (178) esp_image: segment 1: paddr=002818c0 vaddr=3fc8f600 size=091e4h ( 37348) load
+I (181) esp_image: segment 2: paddr=0028aaac vaddr=40380000 size=0556ch ( 21868) load
+I (183) esp_image: segment 3: paddr=00290020 vaddr=42000020 size=4dd88h (318856) map
+I (204) esp_image: segment 4: paddr=002dddb0 vaddr=4038556c size=09e88h ( 40584) load
+I (208) esp_image: segment 5: paddr=002e7c40 vaddr=50000000 size=00020h (    32) load
 I (212) boot: Loaded app from partition at offset 0x10000
 I (212) boot: Disabling RNG early entropy source...
 I (212) cpu_start: Unicore app
@@ -270,18 +270,18 @@ I (220) cpu_start: Pro cpu start user code
 I (220) cpu_start: cpu freq: 160000000 Hz
 I (220) app_init: Application information:
 I (220) app_init: Project name:     cloudpost
-I (220) app_init: App version:      2.11.0
-I (220) app_init: Compile time:     Dec 20 2026 21:18:47
-I (220) app_init: ELF file SHA256:  0e409c2fb...
+I (220) app_init: App version:      2.12.0
+I (220) app_init: Compile time:     Dec 20 2026 21:45:30
+I (220) app_init: ELF file SHA256:  edcf27b04...
 I (220) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND
-I (220) efuse_init: Min chip rev:     v0.3
-I (220) efuse_init: Max chip rev:     v1.99 
-I (220) efuse_init: Chip rev:         v1.1
-I (220) heap_init: Initializing. RAM available for dynamic allocation:
-I (220) heap_init: At 3FC9C850 len 000237B0 (141 KiB): RAM
-I (220) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM
-I (220) heap_init: At 3FCDC710 len 0000294C (10 KiB): Retention RAM
-I (220) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM
+I (221) efuse_init: Min chip rev:     v0.3
+I (221) efuse_init: Max chip rev:     v1.99 
+I (221) efuse_init: Chip rev:         v1.1
+I (221) heap_init: Initializing. RAM available for dynamic allocation:
+I (221) heap_init: At 3FC9C850 len 000237B0 (141 KiB): RAM
+I (221) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM
+I (221) heap_init: At 3FCDC710 len 0000294C (10 KiB): Retention RAM
+I (221) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM
 I (221) spi_flash: detected chip: generic
 I (221) spi_flash: flash io: dio
 I (221) sleep_gpio: Configure to isolate all GPIO pins in sleep state

@@ -47,7 +47,7 @@ for path in [image,build/'cloudpost-web.elf',P('.work/sim/pemu_wasm.wasm')]:
 for part in files[:2]:shutil.copy(build/part,D)
 write(E/'manifest.json',manifest)
 archive(D/'CloudPost-debug.zip',[(build/f,f) for f in files]+[(E/'manifest.json','manifest.json'),(P('sdkconfig'),'sdkconfig')])
-for job in ['accept','campaign','idle','mixer','power','motion','manual','feedback','bilingual','showcase','endless','response']:
+for job in ['accept','wardrobe','campaign','idle','mixer','power','motion','manual','feedback','bilingual','showcase','endless','response']:
     report=check(P('.work')/job,P('build-motion') if job=='motion' else build)
     if job!='campaign' or 'blocks' not in report:assert report['flash']==report['sha256']
     if job=='feedback':assert 'one rebound before pink ledge fractures' in report['passed']
@@ -64,7 +64,7 @@ measurements=json.loads(latency.read_text())
 assert all(sum(x['kind']==kind for x in measurements)==15 for kind in ['press','release','reverse'])
 assert all(x['recognition']<=80 and x['ready']<=200 for x in measurements)
 shutil.copy(latency,E/'response.json')
-for tag,fw in [('sweep211',build),('sweep29',P('.work/r29/fw'))]:
+for tag,fw in [('sweep212',build),('sweep29',P('.work/r29/fw'))]:
     run=P('.work')/tag
     if tag=='sweep29':
         run=P('.work/r29/results/sweep29')
@@ -150,6 +150,16 @@ sheet([power/(name+'.rgb') for name in ['club','wear','scarf','album','board','a
 sheet([end/(name+'.rgb') for name in ['mile1','mile2','mile3','highScore']],E/'endless.png')
 assert (end/'restored.rgb').read_bytes()==(end/'highScore.rgb').read_bytes()
 sheet([P('.work/shots',f'wear0{i}.rgb') for i in range(1,7)],E/'outfits.png',3)
+# Compare the stable controls independently of the animated fitting room.
+for lang in range(2):
+    for part in range(5):
+        for item in range(8):
+            key=f'{lang}{part}{item}.rgb'
+            ref=P('.work/shots','fresh'+key).read_bytes()
+            actual=P('.work/wardrobe','fit'+key).read_bytes()
+            for top,end_row in [(13,49),(179,310)]:
+                assert ref[top*480:end_row*480]==actual[top*480:end_row*480],key
+sheet([P('.work/shots',f'fit{key}.rgb') for key in ('001','014','023','036','144','117')],E/'wardrobe.png',3)
 campaign=json.loads((c/'report.json').read_text())
 if 'blocks' in campaign:
     for n in (5,10,15):
@@ -382,6 +392,6 @@ local={D/'CloudPost-debug.zip',D/'CloudPost-source.zip'}
 (D/'SHA256SUMS').write_text(sums(p for p in checks if p not in local))
 all_sums=P('.work/package-SHA256SUMS')
 all_sums.write_text(sums(checks))
-archive(D/'CloudPost-2.11.0.zip',[(p,'dist/'+str(p.relative_to(D))) for p in checks]+[(all_sums,'dist/SHA256SUMS')]+
+archive(D/'CloudPost-2.12.0.zip',[(p,'dist/'+str(p.relative_to(D))) for p in checks]+[(all_sums,'dist/SHA256SUMS')]+
         [(p,str(p)) for p in [P('README.md'),P('partitions.csv'),P('components/board/LICENSE'),P('components/esp_codec_dev/LICENSE'),*sorted(P('docs').glob('*.*'))]])
 print('Verified',sha(image))

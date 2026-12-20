@@ -64,6 +64,27 @@ int main(void){
         for(int i=1;i<=6;i++){
             g.page=WARDROBE;g.choice=i;snprintf(name,sizeof name,"wear%d%d",en,i);snap(&g,name);
         }
+        Game fresh;game_init(&fresh,NULL,34);
+        fresh.page=WARDROBE;
+        fresh.save.english=en;
+        Game model=g;
+        model.book.style[0]=1;
+        model.book.style[1]=1;
+        model.book.kills=4;
+        model.book.gold=9;
+        model.save.best=1799;
+        model.save.chain_best=8;
+        for(int slot=0;slot<PARTS;slot++){
+            model.slot=slot;
+            for(int style=0;style<=STYLES;style++){
+                fresh.choice=style;fresh.slot=slot;
+                snprintf(name,sizeof name,"fresh%d%d%d",en,slot,style);
+                snap(&fresh,name);
+                model.choice=style;
+                snprintf(name,sizeof name,"fit%d%d%d",en,slot,style);
+                snap(&model,name);
+            }
+        }
     }
     for(int i=0;i<6;i++){
         start_game(&g,10*i+2);

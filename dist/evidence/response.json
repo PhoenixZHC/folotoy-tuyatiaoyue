@@ -2,17 +2,17 @@
   {
     "trial": 0,
     "kind": "press",
-    "recognition": 24,
-    "ready": 24,
+    "recognition": 26,
+    "ready": 26,
     "displacement": 0.5625,
     "coast": 0
   },
   {
     "trial": 0,
     "kind": "reverse",
-    "recognition": 24,
-    "ready": 74,
-    "displacement": 6.25,
+    "recognition": 40,
+    "ready": 88,
+    "displacement": 9.5,
     "coast": 0.75
   },
   {
@@ -35,15 +35,15 @@
     "trial": 1,
     "kind": "reverse",
     "recognition": 24,
-    "ready": 74,
+    "ready": 76,
     "displacement": 6.25,
     "coast": 0.75
   },
   {
     "trial": 1,
     "kind": "release",
-    "recognition": 32,
-    "ready": 82,
+    "recognition": 30,
+    "ready": 80,
     "displacement": 7,
     "coast": 1.5
   },
@@ -66,16 +66,16 @@
   {
     "trial": 2,
     "kind": "release",
-    "recognition": 30,
-    "ready": 80,
+    "recognition": 32,
+    "ready": 82,
     "displacement": 7,
     "coast": 1.5
   },
   {
     "trial": 3,
     "kind": "press",
-    "recognition": 32,
-    "ready": 32,
+    "recognition": 14,
+    "ready": 14,
     "displacement": 0.5625,
     "coast": 0
   },
@@ -98,16 +98,16 @@
   {
     "trial": 4,
     "kind": "press",
-    "recognition": 28,
-    "ready": 28,
+    "recognition": 30,
+    "ready": 30,
     "displacement": 0.5625,
     "coast": 0
   },
   {
     "trial": 4,
     "kind": "reverse",
-    "recognition": 24,
-    "ready": 74,
+    "recognition": 22,
+    "ready": 72,
     "displacement": 6.25,
     "coast": 0.75
   },
@@ -131,15 +131,15 @@
     "trial": 5,
     "kind": "reverse",
     "recognition": 24,
-    "ready": 74,
+    "ready": 76,
     "displacement": 6.25,
     "coast": 0.75
   },
   {
     "trial": 5,
     "kind": "release",
-    "recognition": 32,
-    "ready": 82,
+    "recognition": 30,
+    "ready": 80,
     "displacement": 7,
     "coast": 1.5
   },
@@ -202,7 +202,7 @@
   {
     "trial": 8,
     "kind": "reverse",
-    "recognition": 24,
+    "recognition": 26,
     "ready": 74,
     "displacement": 6.25,
     "coast": 0.75
@@ -283,15 +283,15 @@
     "trial": 11,
     "kind": "release",
     "recognition": 32,
-    "ready": 82,
+    "ready": 84,
     "displacement": 7,
     "coast": 1.5
   },
   {
     "trial": 12,
     "kind": "press",
-    "recognition": 22,
-    "ready": 22,
+    "recognition": 20,
+    "ready": 20,
     "displacement": 0.5625,
     "coast": 0
   },

@@ -1,4 +1,4 @@
-# Cloud Post 2.11.0 · Quick start
+# Cloud Post 2.12.0 · Quick start
 
 [中文](quick-start.zh-CN.md) · [Launch the offline player](../dist/CloudPost.html) · [Watch the first delivery](../dist/first-flight-en.mp4)
 
@@ -65,7 +65,13 @@ Belts push you sideways. A red platform turns into dashes when it flips away. Ai
 
 The [blue clock](../dist/clock.gif) slows moving platforms, birds and guards to half speed for six seconds. You jump and steer at normal speed. The six segments in the top right disappear one per second. The last one turns gold. Dodge the red crosses in guard attacks.
 
-Endless has a random bonus section every 1,000 units of height. Every three precise landings raises your score multiplier, up to 5x. Open Club & trials for the local top five, stamp album, awards and wardrobe. Press Up or Down to preview gear, then OK to equip it and move to the next category. The last option exits.
+Endless has a random bonus section every 1,000 units of height. Every three precise landings raises your score multiplier, up to 5x. Open Club & trials for the local top five, stamp album, awards and wardrobe.
+
+### Wardrobe
+
+The top row shows the outfit, scarf, pack, trail and landing effect. Use Up and Down to move the gold frame. A check marks what you wear. You can preview locked items and see your progress below. Press OK to wear an available item or keep the current one and advance. Select the return arrow on the far right and press OK to leave early. Confirmed choices stay saved.
+
+![Wardrobe controls](../dist/evidence/wardrobe.png)
 
 [Power-ups in motion](../dist/powers.gif) · [Outfits](../dist/evidence/outfits.png)
 

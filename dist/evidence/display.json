@@ -5,8 +5,8 @@
     "main/game.c": "089eef97ef5170d3c23d0ed57ea56e0025bf40b014f6c435a7b04324ed5da3be",
     "main/game.h": "230fae3fa0432e1e7af29fed5d73b5a7614305f7c2f44b3fe3e2a497881f0515",
     "main/main.c": "00fcaf6ab0028e857c806eb3767d5809a507e778d45ace0b092dc0045a30f2a7",
-    "main/render.c": "f0cc7b7fc90a52fe083003002dab37fcee492536528c95e4c6258cf23f95f7a5",
-    "main/art.inc": "93c1f5445b68c8b5f4306914cbc29908f0380aea8e6f52fe19c139cd683b29f0",
+    "main/render.c": "eb7a740d51fb8b8726ed7c8bbdde0d81f6b931b08f082c016b7e4aeafc9b7faa",
+    "main/art.inc": "7f1ee348c5300bbc15380bda06d311568876b4a585c5985dffce654e562aa357",
     "tests/display_lab.c": "1b6686daae43992e8a6ea333883aca8bc50a433a5d6a53a1761803b86e8ee6ff",
     "tests/steer.c": "581447bc6211e218a3e4944628d56301bfe7b5a406fedef1f052fdc9ed6e8232",
     "tools/display_lab.py": "d79863f53b790ca6276d63826bb52b6cf968f9e53f100b9a5ab4961c65931a2b"
@@ -26,7 +26,7 @@
       "peak": 10308,
       "over": 0,
       "frame": "41ccc89d2d435a4f1a07772ca516647cdae0ec5185b86d109360401085ccf622",
-      "binary": "bd1fea6d7dd5f826133aeb31ee59ce277a374d4d129362a7b02bd9ea78df1d4c"
+      "binary": "d6d2ec25c14abb171069c588d24d03b1e130d58a552559838fc23ee3746f1763"
     },
     {
       "mode": "double",
@@ -42,7 +42,7 @@
       "peak": 9460,
       "over": 0,
       "frame": "41ccc89d2d435a4f1a07772ca516647cdae0ec5185b86d109360401085ccf622",
-      "binary": "ba224da9927d267540bdf4e436f8fdc73df9d3fc26bbef42aa03f11e9773cc4d"
+      "binary": "d99fc3a42198569f141abe0448dd6e2dbf03a4d55bc17a4b37a25d04dbbcc267"
     },
     {
       "mode": "single",
@@ -58,7 +58,7 @@
       "peak": 9461,
       "over": 0,
       "frame": "41ccc89d2d435a4f1a07772ca516647cdae0ec5185b86d109360401085ccf622",
-      "binary": "4888969eb69de61bc84e40ca01057bb081d2bea67b0ff1eaed0d1b3f90ec581b"
+      "binary": "86ea94a6bfd96796d24882bdd4c5ee1880b2d21f4bedbfbf0394fc3f70241213"
     },
     {
       "mode": "dirty",
@@ -74,7 +74,7 @@
       "peak": 10699,
       "over": 0,
       "frame": "41ccc89d2d435a4f1a07772ca516647cdae0ec5185b86d109360401085ccf622",
-      "binary": "30d905fabef2181960cbdee7f8f16d043cc78a39291a3edd71fe4b9c0f455a52"
+      "binary": "cd0eebfffd18cda9bdc8b0f0a277272c8eaac7126105d179d0cc09e14e3e3a67"
     },
     {
       "mode": "double",
@@ -90,7 +90,7 @@
       "peak": 9916,
       "over": 0,
       "frame": "41ccc89d2d435a4f1a07772ca516647cdae0ec5185b86d109360401085ccf622",
-      "binary": "c4d7cb40b56fdd65f1490b95761774ada763ad52ac368321b352607eddc555c4"
+      "binary": "3352507371d96bd9e1036ab2d0da4581653107ec0eaf6fc2f546ebc5f4467f7e"
     },
     {
       "mode": "single",
@@ -106,7 +106,7 @@
       "peak": 9916,
       "over": 0,
       "frame": "41ccc89d2d435a4f1a07772ca516647cdae0ec5185b86d109360401085ccf622",
-      "binary": "076c33b3b5512870f43a1c8ec86026ea421d44bb251dcd9c236a9f5bad70b46a"
+      "binary": "f2b63625afb66ef51b693d6764131dbfb373a56d0a0ae65168674f8061a525d7"
     },
     {
       "mode": "dirty",
@@ -122,7 +122,7 @@
       "peak": 9702,
       "over": 0,
       "frame": "41ccc89d2d435a4f1a07772ca516647cdae0ec5185b86d109360401085ccf622",
-      "binary": "f71e5d27d457f663554563c165af6c2af83c6fc323bd5b56ce6da99f4ab09e93"
+      "binary": "6daa584fedb9db0c228d8e3743781cae6a4826f44fd4d5c3b26e99426ffa82c3"
     },
     {
       "mode": "double",
@@ -138,7 +138,7 @@
       "peak": 8825,
       "over": 0,
       "frame": "41ccc89d2d435a4f1a07772ca516647cdae0ec5185b86d109360401085ccf622",
-      "binary": "c9f5d461c6aa98ae89a268f05d13d4ec27bfdfc612d924408b4dd0de6653113d"
+      "binary": "c534d028a34035f0e63762d4ab6a3a7ae7af35c928768747aa0f88d1791f8c6c"
     },
     {
       "mode": "single",
@@ -154,7 +154,7 @@
       "peak": 8825,
       "over": 0,
       "frame": "41ccc89d2d435a4f1a07772ca516647cdae0ec5185b86d109360401085ccf622",
-      "binary": "67a6f4ee23ca2a860a73dc64bafe9df74952447ac639e5909f3e06c2896bed0b"
+      "binary": "dbdbac06b117710bcbbaaaa4b4ddd4357fd501302c67ab440f85c061839dad65"
     }
   ]
 }

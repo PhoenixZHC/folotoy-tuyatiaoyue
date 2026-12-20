@@ -735,6 +735,140 @@ static void guide(Canvas c,const Game *g){
     char s[60];snprintf(s,sizeof s,L("上下翻页 %d/13  确定返回","Up/Down %d/13 OK"),i+1);
     soft(c,10,279,220,24,INK);center(c,283,s,16,WHITE);
 }
+// The active category expands to show its name. The other four keep their icons.
+static void garment(Canvas c,int x,int y,int part,bool active){
+    uint16_t col=active?INK:WHITE,cut=active?GOLD:INK;
+    switch(part){
+    case 0: // T-shirt
+        box(c,x-6,y-7,13,15,col);
+        box(c,x-10,y-5,21,6,col);
+        box(c,x-8,y-6,17,2,col);
+        box(c,x-3,y-7,7,2,cut);box(c,x-2,y-5,5,1,cut);
+        box(c,x+1,y,4,2,cut);
+        break;
+    case 1:
+        box(c,x-7,y-6,15,5,col);box(c,x-5,y-1,5,9,col);
+        box(c,x+1,y-1,5,6,col);box(c,x-5,y+5,5,1,cut);
+        box(c,x+1,y+2,5,1,cut);break;
+    case 2:
+        soft(c,x-4,y-9,9,9,col);box(c,x-2,y-7,5,2,cut);
+        soft(c,x-8,y-5,17,13,col);box(c,x-6,y,13,2,cut);
+        box(c,x-1,y,3,4,cut);break;
+    case 3:
+        shine(c,x+4,y-4,col);shine(c,x-2,y+2,col);
+        box(c,x-8,y+6,3,3,col);box(c,x-7,y-5,3,3,col);break;
+    case 4:
+        chevron(c,x,y-1,-1,col);chevron(c,x,y+4,-1,col);
+        box(c,x-9,y+7,19,2,col);break;
+    }
+}
+static void fitting(Canvas c,const Game *g,const uint8_t *style){
+    int t=g->ticks%384,part=g->slot;
+    bool back=g->choice==STYLES;
+    if(visible(c,12,40)){
+        const char *parts[]={L("服装","Outfit"),L("围巾","Scarf"),L("背包","Pack"),L("尾焰","Trail"),L("落地","Landing")};
+        soft(c,10,13,220,36,INK);
+        for(int j=0,x=14;j<PARTS;j++){
+            bool active=j==part;
+            if(active){
+                soft(c,x,17,104,28,GOLD);
+                label(c,x+26+(77-width(parts[j],16))/2,23,parts[j],16,INK);
+            }
+            garment(c,x+13,30,j,active);
+            x+=active?104:27;
+        }
+    }
+    if(!visible(c,52,127))return;
+    int lift=5+wave(t);
+    // Airmail pedestal. Only preview particles that exist on the selected kit.
+    panel(c,53,157,134,15,PAPER);
+    for(int x=60;x<178;x+=16)for(int k=0;k<7;k++)
+        box(c,x+3-k/2,162+k,7,1,x%32==28?CORAL:BLUE);
+    soft(c,85,156,70,5,SAND);
+    if(style[3])for(int j=0;j<7;j++){
+        int a=(t+j*8)%56;
+        int x=86-a,y=128+lift+wave(a*2)*2+a/4;
+        shine(c,x,y,INK);shine(c,x,y-1,dye(style[3]));
+    }
+    if(style[4]||part==4)for(int side=-1;side<=1;side+=2)for(int j=0;j<4;j++){
+        int a=(t+j*12)%48;
+        int x=120+side*(19+a*3/2),y=156-a*(48-a)/28;
+        shine(c,x,y,INK);shine(c,x,y-1,style[4]?dye(style[4]):GOLD);
+    }
+    dressed(c,66,54+lift,pilot,style,3,false,0);
+    // Mark the small accessories without covering them.
+    if(!back&&(part==1||part==2)){
+        int x=part==1?158:74,y=(part==1?115:131)+lift;
+        int sign=part==1?1:-1;
+        for(int j=0;j<7;j++){
+            int u=x+sign*(j+wave(t*2)/2);
+            box(c,u-1,y-j-2,3,j*2+5,INK);
+        }
+        for(int j=1;j<7;j++)box(c,x+sign*(j+wave(t*2)/2),y-j+1,1,j*2-1,GOLD);
+    }
+}
+static void swatch(Canvas c,int x,int y,int n,bool focus,bool worn,bool open){
+    if(focus){
+        soft(c,x-13,y-15,26,30,INK);soft(c,x-11,y-13,22,26,GOLD);
+    }
+    soft(c,x-9,y-10,18,20,INK);
+    if(n==STYLES){
+        box(c,x-6,y-1,12,3,WHITE);box(c,x+4,y-5,2,5,WHITE);
+        for(int k=-4;k<=4;k++)box(c,x-6+abs(k),y+k,3,2,WHITE);
+        return;
+    }
+    soft(c,x-7,y-8,14,16,dye(n));
+    if(worn){
+        for(int j=0;j<4;j++)box(c,x-5+j,y+j-1,3,3,INK);
+        for(int j=0;j<7;j++)box(c,x-2+j,y+2-j,3,3,INK);
+    }else if(!open){
+        soft(c,x-4,y-6,8,10,INK);box(c,x-2,y-4,4,5,dye(n));
+        box(c,x-5,y-1,10,7,INK);box(c,x-1,y+1,2,3,WHITE);
+    }else box(c,x-4,y-6,8,2,WHITE);
+}
+static void wardrobe(Canvas c,const Game *g,const char *name,const char *goal,unsigned value,int need){
+    int n=g->choice,part=g->slot,worn=g->book.style[part];
+    bool back=n==STYLES,open=!back&&unlocked(g,n);
+    uint8_t style[PARTS];memcpy(style,g->book.style,PARTS);
+    if(!back)style[part]=n;
+    fitting(c,g,style);
+    if(!visible(c,178,132))return;
+    panel(c,9,179,222,99,PAPER);
+    const char *title=back?L("返回","Back"):name;
+    int size=width(title,21)>111?16:21;
+    label(c,21,size==16?191:188,title,size,INK);
+    if(!back){
+        const char *status=n==worn?L("已穿戴","Worn"):open?L("试穿","Preview"):L("未解锁","Locked");
+        int w=width(status,16)+14;
+        soft(c,218-w,187,w,24,n==worn?MINT:open?GOLD:INK);
+        label(c,225-w,191,status,16,open?INK:WHITE);
+    }
+    if(visible(c,214,31))for(int j=0;j<=STYLES;j++)
+        swatch(c,29+j*26,230,j,n==j,j==worn,unlocked(g,j));
+    if(back)center(c,252,L("返回俱乐部","Back to club"),16,NAVY);
+    else if(!open){
+        char s[40];snprintf(s,sizeof s,"%s %u/%d",goal,value,need);
+        int w=width(s,16);
+        label(c,20,252,s,16,NAVY);
+        soft(c,30+w,255,189-w,10,INK);
+        box(c,32+w,257,185-w,6,SAND);
+        box(c,32+w,257,(185-w)*value/need,6,TEAL);
+    }else{
+        const char *next[]={L("围巾","Scarf"),L("背包","Pack"),L("尾焰","Trail"),L("落地","Landing")};
+        char s[48];
+        if(part==PARTS-1)snprintf(s,sizeof s,"%s",L("最后一项","Final step"));
+        else snprintf(s,sizeof s,L("下一项  >  %s","Next  >  %s"),next[part]);
+        center(c,252,s,16,NAVY);
+    }
+    soft(c,13,286,214,24,INK);
+    chevron(c,31,290,1,GOLD);chevron(c,31,304,-1,GOLD);
+    label(c,43,290,L("切换","Browse"),16,WHITE);
+    if(open||back){
+        const char *action=back?L("返回","Back"):n!=worn?L("穿戴","Wear"):part==PARTS-1?L("完成","Done"):L("继续","Next");
+        label(c,125,290,L("确定","OK"),16,GOLD);
+        label(c,168,290,action,16,WHITE);
+    }else label(c,121,290,L("末项返回","Last exits"),16,GOLD);
+}
 static void club(Canvas c,const Game *g){
     int i=g->choice;
     const Book *b=&g->book;
@@ -781,36 +915,30 @@ static void club(Canvas c,const Game *g){
         snprintf(s,sizeof s,"%02d  %s",i+1,L(zones,english_zones)[i]);center(c,224,s,16,INK);
         snprintf(s,sizeof s,L("累计邮票 %u","Total %u"),(unsigned)b->total);center(c,247,s,16,TEAL);
     }else{
-        const char *parts[]={L("服装","Outfit"),L("围巾","Scarf"),L("背包","Pack"),L("尾焰","Trail"),L("落地","Landing")};
         const char *styles[]={L("邮差","Courier"),L("飞行员","Aviator"),L("宇航员","Astronaut"),L("忍者","Ninja"),L("潜水员","Diver"),L("圣诞老人","Santa"),L("黄金邮差","Golden")};
         const char *req[]={L("初始","Default"),L("邮票","Stamps"),L("无尽","Peak"),L("击败","KOs"),L("连击","Streak"),L("金邮票","Gold mail"),L("星星","Stars")};
         unsigned value[]={0,b->total,g->save.best,b->kills,g->save.chain_best,b->gold,stars_total(&g->save)};
         const int need[]={0,15,1800,5,8,10,60};
-        bool dress=g->page==WARDROBE;
-        int part=dress?g->slot:0,n=dress?i:i+1;
-        if(dress)snprintf(s,sizeof s,"%d/5   %s",part+1,parts[part]);
-        else snprintf(s,sizeof s,L("成就 %d/6","Awards %d/6"),n);
-        header(c,16,s);
-        if(n==STYLES){button(c,149,L("返回","Back"),true);}
-        else{
-            uint8_t style[PARTS];memcpy(style,b->style,PARTS);style[part]=n;
-            int t=dress?g->ticks:0;
-            for(int j=0;j<5;j++){
-                int u=49+6*j,v=139+wave(t+j*8);
-                shine(c,u,v,dye(style[3]));
-                shine(c,78+j*21,170+wave(t*2+j*8),style[4]?dye(style[4]):WHITE);
-            }
-            dressed(c,66,65+wave(t),pilot,style,3,false,0);
-            panel(c,15,182,210,88,PAPER);
-            center(c,190,styles[n],21,INK);
-            if(n)snprintf(s,sizeof s,"%s %u/%d",req[n],value[n]>(unsigned)need[n]?(unsigned)need[n]:value[n],need[n]);
-            else snprintf(s,sizeof s,"%s",req[n]);
-            center(c,216,s,16,NAVY);
-            bool ok=unlocked(g,n);
-            if(ok&&dress)hint=L("上下预览  确定穿戴","Up/Down  OK wear");
-            if(!ok&&dress)hint=L("上下浏览  末项返回","Last entry to exit");
-            center(c,240,ok?L("已解锁","Unlocked"):L("未解锁","Locked"),16,ok?TEAL:CORAL);
+        if(g->page==WARDROBE){
+            const char *colors[]={L("初始","Default"),L("天空蓝","Sky"),L("雪白","Snow"),L("紫罗兰","Violet"),L("薄荷绿","Mint"),L("樱花粉","Blush"),L("黄金","Gold")};
+            int k=i==STYLES?0:i;
+            wardrobe(c,g,g->slot?colors[k]:styles[k],req[k],value[k],need[k]);return;
         }
+        int n=i+1;
+        snprintf(s,sizeof s,L("成就 %d/6","Awards %d/6"),n);
+        header(c,16,s);
+        uint8_t style[PARTS];memcpy(style,b->style,PARTS);style[0]=n;
+        for(int j=0;j<5;j++){
+            shine(c,49+6*j,139+wave(j*8),dye(style[3]));
+            shine(c,78+j*21,170+wave(j*8),style[4]?dye(style[4]):WHITE);
+        }
+        dressed(c,66,65+wave(0),pilot,style,3,false,0);
+        panel(c,15,182,210,88,PAPER);
+        center(c,190,styles[n],21,INK);
+        snprintf(s,sizeof s,"%s %u/%d",req[n],value[n]>(unsigned)need[n]?(unsigned)need[n]:value[n],need[n]);
+        center(c,216,s,16,NAVY);
+        bool ok=unlocked(g,n);
+        center(c,240,ok?L("已解锁","Unlocked"):L("未解锁","Locked"),16,ok?TEAL:CORAL);
     }
     soft(c,12,282,216,24,INK);center(c,286,hint,16,WHITE);
 }

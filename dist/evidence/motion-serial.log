@@ -8,7 +8,7 @@ load:0x403cbf10,len:0xc44
 load:0x403ce710,len:0x2ff8
 entry 0x403cbf1a
 I (7) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader
-I (7) boot: compile time Dec 19 2026 17:20:54
+I (7) boot: compile time Dec 20 2026 21:48:54
 I (7) boot: chip revision: v1.1
 I (7) boot: efuse block revision: v1.3
 I (7) boot.esp32c3: SPI Speed      : 80MHz
@@ -21,12 +21,12 @@ I (8) boot:  0 nvs              WiFi data        01 02 00009000 00006000
 I (8) boot:  1 phy_init         RF data          01 01 0000f000 00001000
 I (8) boot:  2 factory          factory app      00 00 00010000 007f0000
 I (8) boot: End of partition table
-I (8) esp_image: segment 0: paddr=00010020 vaddr=3c050020 size=2714e8h (2561256) map
-I (178) esp_image: segment 1: paddr=00281510 vaddr=3fc8f600 size=091e4h ( 37348) load
-I (181) esp_image: segment 2: paddr=0028a6fc vaddr=40380000 size=0591ch ( 22812) load
-I (183) esp_image: segment 3: paddr=00290020 vaddr=42000020 size=4c39ch (312220) map
-I (204) esp_image: segment 4: paddr=002dc3c4 vaddr=4038591c size=09ad8h ( 39640) load
-I (207) esp_image: segment 5: paddr=002e5ea4 vaddr=50000000 size=00020h (    32) load
+I (8) esp_image: segment 0: paddr=00010020 vaddr=3c050020 size=2718c0h (2562240) map
+I (178) esp_image: segment 1: paddr=002818e8 vaddr=3fc8f600 size=091e4h ( 37348) load
+I (181) esp_image: segment 2: paddr=0028aad4 vaddr=40380000 size=05544h ( 21828) load
+I (183) esp_image: segment 3: paddr=00290020 vaddr=42000020 size=4dd64h (318820) map
+I (204) esp_image: segment 4: paddr=002ddd8c vaddr=40385544 size=09eb0h ( 40624) load
+I (208) esp_image: segment 5: paddr=002e7c44 vaddr=50000000 size=00020h (    32) load
 I (212) boot: Loaded app from partition at offset 0x10000
 I (212) boot: Disabling RNG early entropy source...
 I (212) cpu_start: Unicore app
@@ -34,18 +34,18 @@ I (220) cpu_start: Pro cpu start user code
 I (220) cpu_start: cpu freq: 160000000 Hz
 I (220) app_init: Application information:
 I (220) app_init: Project name:     cloudpost
-I (220) app_init: App version:      2.11.0
-I (220) app_init: Compile time:     Dec 20 2026 21:18:49
-I (220) app_init: ELF file SHA256:  62b751c70...
-I (220) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND
-I (220) efuse_init: Min chip rev:     v0.3
-I (220) efuse_init: Max chip rev:     v1.99 
-I (220) efuse_init: Chip rev:         v1.1
-I (220) heap_init: Initializing. RAM available for dynamic allocation:
-I (220) heap_init: At 3FC9C860 len 000237A0 (141 KiB): RAM
-I (220) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM
-I (220) heap_init: At 3FCDC710 len 0000294C (10 KiB): Retention RAM
-I (220) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM
+I (220) app_init: App version:      2.12.0
+I (220) app_init: Compile time:     Dec 20 2026 21:48:45
+I (220) app_init: ELF file SHA256:  a7b7c5710...
+I (221) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND
+I (221) efuse_init: Min chip rev:     v0.3
+I (221) efuse_init: Max chip rev:     v1.99 
+I (221) efuse_init: Chip rev:         v1.1
+I (221) heap_init: Initializing. RAM available for dynamic allocation:
+I (221) heap_init: At 3FC9C860 len 000237A0 (141 KiB): RAM
+I (221) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM
+I (221) heap_init: At 3FCDC710 len 0000294C (10 KiB): Retention RAM
+I (221) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM
 I (221) spi_flash: detected chip: generic
 I (221) spi_flash: flash io: dio
 I (221) sleep_gpio: Configure to isolate all GPIO pins in sleep state
@@ -121,41 +121,41 @@ I (9018) POST: ui=13 sel=3 route=0 height=45 stamps=0 best=0 stars=0 tilt=1 musi
 I (9201) POST: mix track=2 master=8 bgm=7 fx=8
 I (9201) POST: ui=4 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=0 kills=0 total=2 skin=0
 I (9776) POST: play120 p99_ms_bucket=9 over=0
-I (10385) POST: frames=40 span_ms=2016 peak_us=14567 bytes=2279424 lag=0 x=120 h=93 stack=5460
+I (10385) POST: frames=40 span_ms=2016 peak_us=14568 bytes=2279424 lag=0 x=120 h=93 stack=5460
 I (11185) POST: mix track=1 master=8 bgm=4 fx=8
 I (11186) POST: profile 0 4643503101015043000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010102000000324f5042020000000000000000000000
 I (11186) POST: profile 96 000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
 I (11186) POST: profile 192 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005d000000000000000000000000000000
 I (11186) POST: ui=6 sel=0 route=-1 height=93 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=93 kills=0 total=2 skin=0
-I (11685) POST: ui=6 sel=2 route=-1 height=93 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=93 kills=0 total=2 skin=0
-I (11868) POST: ui=6 sel=0 route=-1 height=93 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=93 kills=0 total=2 skin=0
-I (12052) POST: mix track=2 master=8 bgm=7 fx=8
-I (12052) POST: ui=4 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=0 kills=0 total=2 skin=0
-I (12393) POST: frames=38 span_ms=2000 peak_us=14482 bytes=2162176 lag=0 x=120 h=80 stack=5460
-I (14035) POST: mix track=1 master=8 bgm=4 fx=8
-I (14035) POST: ui=6 sel=0 route=-1 height=93 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=93 kills=0 total=2 skin=0
-I (14402) POST: frames=50 span_ms=2016 peak_us=15341 bytes=2822912 lag=0 x=120 h=93 stack=5460
+I (11702) POST: ui=6 sel=2 route=-1 height=93 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=93 kills=0 total=2 skin=0
+I (11885) POST: ui=6 sel=0 route=-1 height=93 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=93 kills=0 total=2 skin=0
+I (12068) POST: mix track=2 master=8 bgm=7 fx=8
+I (12068) POST: ui=4 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=0 kills=0 total=2 skin=0
+I (12385) POST: frames=37 span_ms=2000 peak_us=14482 bytes=2118144 lag=0 x=120 h=78 stack=5460
+I (14052) POST: mix track=1 master=8 bgm=4 fx=8
+I (14052) POST: ui=6 sel=0 route=-1 height=93 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=93 kills=0 total=2 skin=0
+I (14402) POST: frames=51 span_ms=2016 peak_us=15293 bytes=2866944 lag=0 x=120 h=93 stack=5460
 I (14552) POST: ui=6 sel=3 route=-1 height=93 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=93 kills=0 total=2 skin=0
-I (14718) POST: mix track=1 master=8 bgm=7 fx=8
-I (14718) POST: ui=3 sel=1 route=-1 height=93 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=93 kills=0 total=2 skin=0
-I (14903) POST: profile 0 4643503101015043000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010100000000324f5042020000000000000000000000
-I (14903) POST: profile 96 000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
-I (14903) POST: profile 192 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005d000000000000000000000000000000
-I (14903) POST: ui=3 sel=1 route=-1 height=93 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=93 kills=0 total=2 skin=0
-I (15086) POST: profile 0 4643503101015043000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010101000000324f5042020000000000000000000000
-I (15086) POST: profile 96 000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
-I (15086) POST: profile 192 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005d000000000000000000000000000000
-I (15086) POST: ui=3 sel=1 route=-1 height=93 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=93 kills=0 total=2 skin=0
-I (15268) POST: ui=3 sel=0 route=-1 height=93 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=93 kills=0 total=2 skin=0
-I (15452) POST: ui=3 sel=8 route=-1 height=93 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=93 kills=0 total=2 skin=0
-I (15635) POST: mix track=1 master=8 bgm=4 fx=8
-I (15635) POST: ui=6 sel=0 route=-1 height=93 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=93 kills=0 total=2 skin=0
-I (15818) POST: mix track=2 master=8 bgm=7 fx=8
-I (15818) POST: ui=4 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=0 kills=0 total=2 skin=0
-I (16393) POST: play120 p99_ms_bucket=9 over=0
-I (16402) POST: frames=27 span_ms=2000 peak_us=14963 bytes=1744384 lag=0 x=120 h=93 stack=5460
-I (17802) POST: mix track=1 master=8 bgm=4 fx=8
-I (17802) POST: ui=6 sel=0 route=-1 height=93 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=93 kills=0 total=2 skin=0
+I (14735) POST: mix track=1 master=8 bgm=7 fx=8
+I (14735) POST: ui=3 sel=1 route=-1 height=93 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=93 kills=0 total=2 skin=0
+I (14919) POST: profile 0 4643503101015043000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010100000000324f5042020000000000000000000000
+I (14919) POST: profile 96 000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (14919) POST: profile 192 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005d000000000000000000000000000000
+I (14919) POST: ui=3 sel=1 route=-1 height=93 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=93 kills=0 total=2 skin=0
+I (15103) POST: profile 0 4643503101015043000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010101000000324f5042020000000000000000000000
+I (15103) POST: profile 96 000000000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (15103) POST: profile 192 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005d000000000000000000000000000000
+I (15103) POST: ui=3 sel=1 route=-1 height=93 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=93 kills=0 total=2 skin=0
+I (15285) POST: ui=3 sel=0 route=-1 height=93 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=93 kills=0 total=2 skin=0
+I (15468) POST: ui=3 sel=8 route=-1 height=93 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=93 kills=0 total=2 skin=0
+I (15652) POST: mix track=1 master=8 bgm=4 fx=8
+I (15652) POST: ui=6 sel=0 route=-1 height=93 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=93 kills=0 total=2 skin=0
+I (15835) POST: mix track=2 master=8 bgm=7 fx=8
+I (15835) POST: ui=4 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=0 kills=0 total=2 skin=0
+I (16410) POST: play120 p99_ms_bucket=9 over=0
+I (16410) POST: frames=27 span_ms=2000 peak_us=14950 bytes=1744384 lag=0 x=120 h=93 stack=5460
+I (17818) POST: mix track=1 master=8 bgm=4 fx=8
+I (17818) POST: ui=6 sel=0 route=-1 height=93 stamps=0 best=0 stars=0 tilt=1 music=1 lang=0 chain=0 score=93 kills=0 total=2 skin=0
 ESP-ROM:esp32c3-eco7-20230720
 Build:Jul 20 2023
 rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)
@@ -166,7 +166,7 @@ load:0x403cbf10,len:0xc44
 load:0x403ce710,len:0x2ff8
 entry 0x403cbf1a
 I (7) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader
-I (7) boot: compile time Dec 19 2026 17:20:54
+I (7) boot: compile time Dec 20 2026 21:48:54
 I (7) boot: chip revision: v1.1
 I (7) boot: efuse block revision: v1.3
 I (7) boot.esp32c3: SPI Speed      : 80MHz
@@ -179,12 +179,12 @@ I (8) boot:  0 nvs              WiFi data        01 02 00009000 00006000
 I (8) boot:  1 phy_init         RF data          01 01 0000f000 00001000
 I (8) boot:  2 factory          factory app      00 00 00010000 007f0000
 I (8) boot: End of partition table
-I (8) esp_image: segment 0: paddr=00010020 vaddr=3c050020 size=2714e8h (2561256) map
-I (178) esp_image: segment 1: paddr=00281510 vaddr=3fc8f600 size=091e4h ( 37348) load
-I (181) esp_image: segment 2: paddr=0028a6fc vaddr=40380000 size=0591ch ( 22812) load
-I (183) esp_image: segment 3: paddr=00290020 vaddr=42000020 size=4c39ch (312220) map
-I (204) esp_image: segment 4: paddr=002dc3c4 vaddr=4038591c size=09ad8h ( 39640) load
-I (207) esp_image: segment 5: paddr=002e5ea4 vaddr=50000000 size=00020h (    32) load
+I (8) esp_image: segment 0: paddr=00010020 vaddr=3c050020 size=2718c0h (2562240) map
+I (178) esp_image: segment 1: paddr=002818e8 vaddr=3fc8f600 size=091e4h ( 37348) load
+I (181) esp_image: segment 2: paddr=0028aad4 vaddr=40380000 size=05544h ( 21828) load
+I (183) esp_image: segment 3: paddr=00290020 vaddr=42000020 size=4dd64h (318820) map
+I (204) esp_image: segment 4: paddr=002ddd8c vaddr=40385544 size=09eb0h ( 40624) load
+I (208) esp_image: segment 5: paddr=002e7c44 vaddr=50000000 size=00020h (    32) load
 I (212) boot: Loaded app from partition at offset 0x10000
 I (212) boot: Disabling RNG early entropy source...
 I (212) cpu_start: Unicore app
@@ -192,18 +192,18 @@ I (220) cpu_start: Pro cpu start user code
 I (220) cpu_start: cpu freq: 160000000 Hz
 I (220) app_init: Application information:
 I (220) app_init: Project name:     cloudpost
-I (220) app_init: App version:      2.11.0
-I (220) app_init: Compile time:     Dec 20 2026 21:18:49
-I (220) app_init: ELF file SHA256:  62b751c70...
-I (220) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND
-I (220) efuse_init: Min chip rev:     v0.3
-I (220) efuse_init: Max chip rev:     v1.99 
-I (220) efuse_init: Chip rev:         v1.1
-I (220) heap_init: Initializing. RAM available for dynamic allocation:
-I (220) heap_init: At 3FC9C860 len 000237A0 (141 KiB): RAM
-I (220) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM
-I (220) heap_init: At 3FCDC710 len 0000294C (10 KiB): Retention RAM
-I (220) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM
+I (220) app_init: App version:      2.12.0
+I (220) app_init: Compile time:     Dec 20 2026 21:48:45
+I (220) app_init: ELF file SHA256:  a7b7c5710...
+I (221) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND
+I (221) efuse_init: Min chip rev:     v0.3
+I (221) efuse_init: Max chip rev:     v1.99 
+I (221) efuse_init: Chip rev:         v1.1
+I (221) heap_init: Initializing. RAM available for dynamic allocation:
+I (221) heap_init: At 3FC9C860 len 000237A0 (141 KiB): RAM
+I (221) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM
+I (221) heap_init: At 3FCDC710 len 0000294C (10 KiB): Retention RAM
+I (221) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM
 I (221) spi_flash: detected chip: generic
 I (221) spi_flash: flash io: dio
 I (221) sleep_gpio: Configure to isolate all GPIO pins in sleep state

@@ -1,0 +1,243 @@
+ESP-ROM:esp32c3-eco7-20230720
+Build:Jul 20 2023
+rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5830,len:0x1584
+load:0x403cbf10,len:0xc44
+load:0x403ce710,len:0x2ff8
+entry 0x403cbf1a
+I (7) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader
+I (7) boot: compile time Dec 20 2026 21:45:33
+I (7) boot: chip revision: v1.1
+I (7) boot: efuse block revision: v1.3
+I (7) boot.esp32c3: SPI Speed      : 80MHz
+I (7) boot.esp32c3: SPI Mode       : DIO
+I (7) boot.esp32c3: SPI Flash Size : 8MB
+I (7) boot: Enabling RNG early entropy source...
+I (8) boot: Partition Table:
+I (8) boot: ## Label            Usage          Type ST Offset   Length
+I (8) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (8) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (8) boot:  2 factory          factory app      00 00 00010000 007f0000
+I (8) boot: End of partition table
+I (8) esp_image: segment 0: paddr=00010020 vaddr=3c050020 size=271898h (2562200) map
+I (178) esp_image: segment 1: paddr=002818c0 vaddr=3fc8f600 size=091e4h ( 37348) load
+I (181) esp_image: segment 2: paddr=0028aaac vaddr=40380000 size=0556ch ( 21868) load
+I (183) esp_image: segment 3: paddr=00290020 vaddr=42000020 size=4dd88h (318856) map
+I (204) esp_image: segment 4: paddr=002dddb0 vaddr=4038556c size=09e88h ( 40584) load
+I (208) esp_image: segment 5: paddr=002e7c40 vaddr=50000000 size=00020h (    32) load
+I (212) boot: Loaded app from partition at offset 0x10000
+I (212) boot: Disabling RNG early entropy source...
+I (212) cpu_start: Unicore app
+I (220) cpu_start: Pro cpu start user code
+I (220) cpu_start: cpu freq: 160000000 Hz
+I (220) app_init: Application information:
+I (220) app_init: Project name:     cloudpost
+I (220) app_init: App version:      2.12.0
+I (220) app_init: Compile time:     Dec 20 2026 21:45:30
+I (220) app_init: ELF file SHA256:  edcf27b04...
+I (220) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND
+I (221) efuse_init: Min chip rev:     v0.3
+I (221) efuse_init: Max chip rev:     v1.99 
+I (221) efuse_init: Chip rev:         v1.1
+I (221) heap_init: Initializing. RAM available for dynamic allocation:
+I (221) heap_init: At 3FC9C850 len 000237B0 (141 KiB): RAM
+I (221) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM
+I (221) heap_init: At 3FCDC710 len 0000294C (10 KiB): Retention RAM
+I (221) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM
+I (221) spi_flash: detected chip: generic
+I (221) spi_flash: flash io: dio
+I (221) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (221) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (221) main_task: Started on CPU0
+I (221) main_task: Calling app_main()
+ESP-ROM:esp32c3-eco7-20230720
+Build:Jul 20 2023
+rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5830,len:0x1584
+load:0x403cbf10,len:0xc44
+load:0x403ce710,len:0x2ff8
+entry 0x403cbf1a
+I (352) bsp_disp: 背光 LEDC 就绪 gpio=21
+I (352) bsp_disp: 显示就绪 240x320
+I (352) bsp_i2c: I2C 就绪 SDA=GPIO10 SCL=GPIO7
+I (353) ES8311: Work in Slave mode
+I (353) bsp_audio: ES8311 就绪
+I (353) I2S_IF: Paired data: 0x3fca53bc, current mode: playback, paired in_enable: 0, paired out_enable: 0
+I (353) I2S_IF: STD: TX, data_bit: 16, slot_bit: 16, ws_width: 16, slot_mode: MONO, slot_mask: 0x1
+I (353) I2S_IF: STD: TX, sample_rate_hz: 16000, mclk_multiple: 256, clk_src: 6
+I (353) I2S_IF: Current mode(record) and peer mode have same sample_rate 16000, channel 2, bits_per_sample 16
+I (353) I2S_IF: STD: RX, data_bit: 16, slot_bit: 16, ws_width: 16, slot_mode: MONO, slot_mask: 0x1
+I (354) I2S_IF: STD: RX, sample_rate_hz: 16000, mclk_multiple: 256, clk_src: 6
+I (355) Adev_Codec: Open codec device OK
+I (355) bsp_audio: codec 打开 16000Hz/16bit/1ch
+I (367) POST: boot heap=82456 dma=53248
+I (367) POST: tilt preference=1 sensitivity=2
+I (367) POST: mix track=1 master=8 bgm=7 fx=8
+I (367) POST: ui=0 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (375) POST: motion ESP_ERR_NOT_FOUND
+I (1568) POST: ui=0 sel=5 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (1751) POST: ui=0 sel=4 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (1935) POST: ui=8 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (2118) POST: ui=9 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (2301) POST: ui=9 sel=1 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (2368) POST: frames=32 span_ms=2000 peak_us=12756 bytes=610560 lag=0 x=0 h=0 stack=5524
+I (2668) POST: ui=9 sel=2 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (3035) POST: ui=9 sel=3 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (3385) POST: ui=9 sel=4 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (3751) POST: ui=9 sel=5 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (4118) POST: ui=9 sel=6 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (4368) POST: frames=34 span_ms=2000 peak_us=12491 bytes=825088 lag=0 x=0 h=0 stack=5524
+I (4485) POST: ui=9 sel=7 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (4668) POST: ui=9 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (4851) POST: profile 0 4643503101015043000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010102000000324f5042000000000000000000000000
+I (4851) POST: profile 96 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (4851) POST: profile 192 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (4851) POST: ui=9 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (5035) POST: ui=9 sel=1 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (5385) POST: ui=9 sel=2 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (5751) POST: ui=9 sel=3 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (6118) POST: ui=9 sel=4 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (6368) POST: frames=35 span_ms=2000 peak_us=12143 bytes=891904 lag=0 x=0 h=0 stack=5524
+I (6485) POST: ui=9 sel=5 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (6851) POST: ui=9 sel=6 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (7218) POST: ui=9 sel=7 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (7401) POST: ui=9 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (7568) POST: profile 0 4643503101015043000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010102000000324f5042000000000000000000000000
+I (7568) POST: profile 96 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (7568) POST: profile 192 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (7568) POST: ui=9 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (7768) POST: ui=9 sel=1 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (8118) POST: ui=9 sel=2 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (8385) POST: frames=35 span_ms=2016 peak_us=12537 bytes=898048 lag=0 x=0 h=0 stack=5524
+I (8485) POST: ui=9 sel=3 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (8851) POST: ui=9 sel=4 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (9218) POST: ui=9 sel=5 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (9585) POST: ui=9 sel=6 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (9951) POST: ui=9 sel=7 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (10118) POST: ui=9 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (10302) POST: profile 0 4643503101015043000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010102000000324f5042000000000000000000000000
+I (10302) POST: profile 96 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (10302) POST: profile 192 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (10302) POST: ui=9 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (10385) POST: frames=34 span_ms=2000 peak_us=12077 bytes=858112 lag=0 x=0 h=0 stack=5524
+I (10485) POST: ui=9 sel=1 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (10852) POST: ui=9 sel=2 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (11218) POST: ui=9 sel=3 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (11585) POST: ui=9 sel=4 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (11952) POST: ui=9 sel=5 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (12302) POST: ui=9 sel=6 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (12385) POST: frames=33 span_ms=2000 peak_us=12346 bytes=889856 lag=0 x=0 h=0 stack=5444
+I (12668) POST: ui=9 sel=7 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (12852) POST: ui=9 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (13035) POST: profile 0 4643503101015043000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010102000000324f5042000000000000000000000000
+I (13035) POST: profile 96 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (13035) POST: profile 192 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (13035) POST: ui=9 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (13218) POST: ui=9 sel=1 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (13585) POST: ui=9 sel=2 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (13952) POST: ui=9 sel=3 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (14318) POST: ui=9 sel=4 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (14402) POST: frames=35 span_ms=2016 peak_us=12488 bytes=1058304 lag=0 x=0 h=0 stack=5444
+I (14668) POST: ui=9 sel=5 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (15035) POST: ui=9 sel=6 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (15402) POST: ui=9 sel=7 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (15585) POST: ui=9 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (15768) POST: profile 0 4643503101015043000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010102000000324f5042000000000000000000000000
+I (15768) POST: profile 96 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (15768) POST: profile 192 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (15768) POST: ui=8 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (15952) POST: ui=9 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (16135) POST: ui=9 sel=7 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (16318) POST: ui=8 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (16402) POST: frames=34 span_ms=2000 peak_us=12821 bytes=1334016 lag=0 x=0 h=0 stack=5444
+I (16502) POST: ui=8 sel=5 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (16668) POST: ui=0 sel=4 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (16852) POST: ui=0 sel=5 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (17035) POST: ui=0 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (17218) POST: ui=0 sel=5 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=0 chain=0 score=0 kills=0 total=0 skin=0
+I (17403) POST: profile 0 4643503101015043000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010102010000324f5042000000000000000000000000
+I (17403) POST: profile 96 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (17403) POST: profile 192 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (17403) POST: ui=0 sel=5 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (17585) POST: ui=0 sel=4 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (17768) POST: ui=8 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (17952) POST: ui=9 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (18135) POST: ui=9 sel=1 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (18402) POST: frames=32 span_ms=2000 peak_us=12840 bytes=918272 lag=0 x=0 h=0 stack=5444
+I (18502) POST: ui=9 sel=2 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (18852) POST: ui=9 sel=3 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (19218) POST: ui=9 sel=4 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (19585) POST: ui=9 sel=5 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (19952) POST: ui=9 sel=6 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (20318) POST: ui=9 sel=7 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (20402) POST: frames=34 span_ms=2000 peak_us=12630 bytes=916992 lag=0 x=0 h=0 stack=5444
+I (20502) POST: ui=9 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (20685) POST: profile 0 4643503101015043000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010102010000324f5042000000000000000000000000
+I (20685) POST: profile 96 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (20685) POST: profile 192 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (20685) POST: ui=9 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (20868) POST: ui=9 sel=1 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (21235) POST: ui=9 sel=2 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (21585) POST: ui=9 sel=3 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (21952) POST: ui=9 sel=4 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (22318) POST: ui=9 sel=5 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (22402) POST: frames=35 span_ms=2000 peak_us=12191 bytes=871936 lag=0 x=0 h=0 stack=5444
+I (22685) POST: ui=9 sel=6 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (23052) POST: ui=9 sel=7 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (23235) POST: ui=9 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (23418) POST: profile 0 4643503101015043000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010102010000324f5042000000000000000000000000
+I (23418) POST: profile 96 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (23418) POST: profile 192 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (23418) POST: ui=9 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (23585) POST: ui=9 sel=1 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (23952) POST: ui=9 sel=2 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (24318) POST: ui=9 sel=3 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (24402) POST: frames=34 span_ms=2000 peak_us=12472 bytes=900864 lag=0 x=0 h=0 stack=5444
+I (24685) POST: ui=9 sel=4 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (25052) POST: ui=9 sel=5 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (25418) POST: ui=9 sel=6 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (25768) POST: ui=9 sel=7 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (25952) POST: ui=9 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (26135) POST: profile 0 4643503101015043000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010102010000324f5042000000000000000000000000
+I (26135) POST: profile 96 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (26135) POST: profile 192 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (26135) POST: ui=9 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (26318) POST: ui=9 sel=1 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (26402) POST: frames=34 span_ms=2000 peak_us=12332 bytes=915456 lag=0 x=0 h=0 stack=5444
+I (26685) POST: ui=9 sel=2 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (27052) POST: ui=9 sel=3 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (27419) POST: ui=9 sel=4 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (27785) POST: ui=9 sel=5 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (28152) POST: ui=9 sel=6 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (28402) POST: frames=32 span_ms=2000 peak_us=12216 bytes=835328 lag=0 x=0 h=0 stack=5444
+I (28502) POST: ui=9 sel=7 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (28685) POST: ui=9 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (28869) POST: profile 0 4643503101015043000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010102010000324f5042000000000000000000000000
+I (28869) POST: profile 96 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (28869) POST: profile 192 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (28869) POST: ui=9 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (29052) POST: ui=9 sel=1 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (29419) POST: ui=9 sel=2 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (29785) POST: ui=9 sel=3 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (30152) POST: ui=9 sel=4 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (30402) POST: frames=34 span_ms=2000 peak_us=12284 bytes=1090816 lag=0 x=0 h=0 stack=5396
+I (30502) POST: ui=9 sel=5 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (30869) POST: ui=9 sel=6 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (31235) POST: ui=9 sel=7 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (31419) POST: ui=9 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (31602) POST: profile 0 4643503101015043000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001010102010000324f5042000000000000000000000000
+I (31602) POST: profile 96 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (31602) POST: profile 192 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+I (31602) POST: ui=8 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (31785) POST: ui=9 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (31969) POST: ui=9 sel=7 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (32152) POST: ui=8 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (32335) POST: ui=8 sel=5 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (32402) POST: frames=31 span_ms=2000 peak_us=13047 bytes=1288960 lag=0 x=0 h=0 stack=5396
+I (32519) POST: ui=0 sel=4 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (32685) POST: ui=0 sel=5 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0
+I (32869) POST: ui=0 sel=0 route=-1 height=0 stamps=0 best=0 stars=0 tilt=0 music=1 lang=1 chain=0 score=0 kills=0 total=0 skin=0

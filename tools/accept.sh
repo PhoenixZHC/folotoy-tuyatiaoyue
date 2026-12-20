@@ -14,8 +14,9 @@ bash tools/build.sh
 RECORD=1 node tests/sim.mjs
 RESPONSE=1 RESULT=.work/response node tests/sim.mjs
 MIXER=1 RECORD=1 RESULT=.work/mixer node tests/sim.mjs
-PHASE_SWEEP=1 RESPONSE=1 RESULT=.work/sweep211 node tests/sim.mjs
+PHASE_SWEEP=1 RESPONSE=1 RESULT=.work/sweep212 node tests/sim.mjs
 FEEDBACK=1 RESULT=.work/feedback node tests/sim.mjs
+WARDROBE=1 RESULT=.work/wardrobe node tests/sim.mjs
 POWER=1 LEVELS=1 RESULT=.work/power node tests/sim.mjs
 BILINGUAL=1 LEVELS=1 RESULT=.work/bilingual node tests/sim.mjs
 ENDLESS=1 RESULT=.work/endless node tests/sim.mjs

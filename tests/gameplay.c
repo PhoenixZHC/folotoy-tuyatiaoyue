@@ -141,13 +141,24 @@ static void collection(void){
     game_init(&g,NULL,57);assert(valid_book(&g.book));
     g.book.style[1]=STYLES;assert(!valid_book(&g.book));g.book.style[1]=0;
     key(UP);key(UP);key(OK);assert(g.page==CLUB);
-    key(OK);key(DOWN);key(OK);assert(g.page==WARDROBE&&!g.slot&&!g.book.style[0]);
+    key(OK);
+    int changes=g.changes;
+    for(int i=1;i<STYLES;i++){
+        key(DOWN);key(OK);
+        assert(g.page==WARDROBE&&g.choice==i&&!g.slot&&!g.book.style[0]&&g.changes==changes);
+    }
+    key(DOWN);assert(g.choice==STYLES);key(OK);assert(g.page==CLUB&&g.changes==changes);
+    key(OK);key(UP);assert(g.choice==STYLES);key(DOWN);key(DOWN);
+    assert(g.choice==1&&!g.book.style[0]);
     g.book.total=15;g.book.kills=5;g.book.gold=10;g.save.chain_best=8;g.save.best=1800;
     for(int i=0;i<20;i++)g.save.stars[i]=3;
     for(int i=0;i<STYLES;i++)assert(unlocked(&g,i));
     key(OK);assert(g.slot==1&&g.book.style[0]==1);
     for(int i=1;i<PARTS;i++){key(DOWN);key(OK);}
     assert(g.page==CLUB);
+    key(OK);assert(g.choice==1&&!g.slot);
+    key(OK);assert(g.choice==1&&g.slot==1);
+    key(UP);key(UP);key(OK);assert(g.page==CLUB&&g.book.style[1]==1);
     unsigned before=g.book.total;
     for(int i=1;i<=7;i++){
         start_game(&g,-1);g.high=1000;g.points=100*((i*3)%7+1);g.stamps=2;g.kills=1;

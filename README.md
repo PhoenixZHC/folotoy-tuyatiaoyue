@@ -1,4 +1,4 @@
-# 云端邮差 · Cloud Post 2.11.0
+# 云端邮差 · Cloud Post 2.12.0
 
 AI Passport 离线竖屏游戏，支持标准版与 Motion 版。飞鼠邮差从晨风港出发，在十二个天区送信，也可以选择无尽飞行。角色、画面、音效和旋律为本项目原创。字体使用 Noto Sans CJK SC 的栅格字形。
 
@@ -14,6 +14,12 @@ AI Passport 离线竖屏游戏，支持标准版与 Motion 版。飞鼠邮差从
 - **Switch to English**　From the first menu item, press Up and then OK. On the offline player, click English on the title screen.
 
 12 个天区共 60 条航线，每条最多 3 星。还可以尝试无尽飞行、七种挑战和十二位守卫。[中文录像](dist/first-flight.mp4) · [英文录像](dist/first-flight-en.mp4) · [原声试听](dist/Music.html) · [双语界面](dist/languages.png)
+
+## 2.12 更衣室
+
+从首页进入「俱乐部与挑战 → 更衣室」。上方高亮当前部位，下方金框表示正在看哪款，勾表示实际穿戴，锁表示尚未解锁。按上下键试穿，按确定穿戴或保留当前款，自动进入下一项。想提前离开，选最右侧的回箭头并确定。从第一格按上可直接到回箭头。
+
+![试穿、锁定进度、尾焰、落地与退出](dist/evidence/wardrobe.png)
 
 ## 2.11 体感灵敏度
 
@@ -31,7 +37,7 @@ AI Passport 离线竖屏游戏，支持标准版与 Motion 版。飞鼠邮差从
 
 ## 验证范围
 
-2.11.0 正式固件在 PassportSim 分组通过 60 关，首轮 175 星，补玩后的各关最佳合计 180 星。Motion 实机确认启动、校准及旧存档恢复。连续失败入口已用模拟体感验证。约 30 FPS 来自 Motion 版 2.10.0 的首关实测。各版本、设备和测试方法见[验收报告](docs/acceptance.zh-CN.md)。
+2.12.0 正式固件在 PassportSim 验证了双语更衣室的 80 种状态，分组通过 60 关，首轮 176 星，补玩后的各关最佳合计 180 星。2.12.0 尚未上板。Motion 实机在 2.11.0 确认启动、校准及旧存档恢复。连续失败入口已用模拟体感验证。约 30 FPS 来自 Motion 版 2.10.0 的首关实测。各版本、设备和测试方法见[验收报告](docs/acceptance.zh-CN.md)。
 
 下载仓库后在根目录运行 `(cd dist && sha256sum -c SHA256SUMS)` 核对公开交付物。完整调试包、源码副本和合并 ZIP 仅在本地生成。
 
@@ -70,6 +76,6 @@ AI Passport 离线竖屏游戏，支持标准版与 Motion 版。飞鼠邮差从
    修改配乐或音效后运行 `python3 tools/score.py`，再运行 `bash tools/audio.sh` 测试混音器并生成离线试听页、选段和无损包。需 FFmpeg 支持 libmp3lame。
 3. `bash tools/build.sh` 生成正式版 BIN 和 ELF。工程使用 ESP-IDF 原生最小构建与本地依赖，标准分区起点固定为 0x10000。该脚本显式关闭测试传感器。
 4. `bash tools/accept.sh` 执行构建、主机测试、PassportSim 菜单交互、断电重启、闲置、双语往返、60 关模拟通关、首关录制、七种挑战与体感注入。需在 .work/sim 提供 PassportSim 1.0.3 的 Web 发行包文件，脚本也能从本机缓存解包。录制使用 FFmpeg 与 ffprobe，需支持 libx264 和 AAC。运行 `bash tools/replay.sh` 可用方向键自动玩家录制首关。运行 `bash tools/stamps.sh` 可单独重建首关跟练页。设置 RUN_SECTORS=1 可用主机通关存档分十二组并行跑全关、甲虫连踩、传送火箭支路及补星。设置 RUN_DISPLAY_LAB=1 可在隔离目录进行九组显示实验。设置 RUN_PERFECT=1 可额外运行模拟器补星挑战。设置 RUN_BROWSER=1 会在生成网页后运行浏览器回归，需要 Playwright 和 Chrome。
-5. `python3 tools/release.py` 校验交付物、输出截图、报告、调试包和校验文件。本地生成的完整包可用 `python3 tools/verify_delivery.py dist/CloudPost-2.11.0.zip` 复核摘要、文档链接、源码包与内嵌固件。测试版独立构建至 build-motion，严禁将此目录的固件用于实体设备。
+5. `python3 tools/release.py` 校验交付物、输出截图、报告、调试包和校验文件。本地生成的完整包可用 `python3 tools/verify_delivery.py dist/CloudPost-2.12.0.zip` 复核摘要、文档链接、源码包与内嵌固件。测试版独立构建至 build-motion，严禁将此目录的固件用于实体设备。
 
 [中文快速上手](docs/quick-start.zh-CN.md) · [需求](docs/requirements.zh-CN.md) · [开发计划](docs/development.zh-CN.md) · [验收记录](docs/acceptance.zh-CN.md) · [硬件调研](docs/feasibility.zh-CN.md) · [来源与许可](docs/credits.zh-CN.md)

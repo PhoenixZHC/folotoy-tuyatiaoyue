@@ -1,4 +1,4 @@
-# 云端邮差 2.11.0 · 工程维护
+# 云端邮差 2.12.0 · 工程维护
 
 [项目首页](../README.md) · [需求](requirements.zh-CN.md) · [设计与版本演进](development.zh-CN.md) · [验收报告](acceptance.zh-CN.md) · [来源与许可](credits.zh-CN.md)
 
@@ -25,6 +25,10 @@
 | 乐谱、音量与音效 | `main/sound.c`、`tools/score.py` | `bash tools/audio.sh` |
 | 存档与电量计 | `main/main.c` | `bash tools/storage_host.sh` |
 
+## 更衣室专项复测
+
+完成正式构建、解包模拟器并运行主机测试后，执行 `WARDROBE=1 RESULT=.work/wardrobe node tests/sim.mjs`。正式验收脚本包含此步骤。打包阶段逐像素比对两种语言、五个部位、七个款式和返回项的静态区域。角色和粒子按时间变化，另看[混搭图](../dist/evidence/wardrobe.png)。核对早退保存用 [power 报告](../dist/evidence/power-report.json)。
+
 ## 从干净目录构建
 
 1. 按[项目首页](../README.md)准备 ESP-IDF 5.5.4、主机工具与字体。仓库已包含 `main/art.inc` 和 `main/score.inc`，直接构建无需重新生成。修改文案后需要更新字形。
@@ -33,7 +37,7 @@
 
 ```bash
 RUN_SECTORS=1 RUN_DISPLAY_LAB=1 RUN_BROWSER=1 bash tools/accept.sh
-python3 tools/verify_delivery.py dist/CloudPost-2.11.0.zip
+python3 tools/verify_delivery.py dist/CloudPost-2.12.0.zip
 ```
 
 `build-motion/` 是模拟器注入传感器信号的专用构建，不能刷到设备。实机证据与历史基线来自对应版本的独立采集，重新跑模拟器不能生成实机记录。复核时按版本查阅[实机和电脑验收](acceptance.zh-CN.md)。

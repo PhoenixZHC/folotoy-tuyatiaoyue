@@ -7,7 +7,9 @@
 - 栅格字形使用 Noto Sans CJK SC 字体，遵循 SIL Open Font License。见 [字体声明](Noto-CJK-copyright.txt)。工程不分发原字体文件。
 - 电脑验收使用 [PassportSim](https://github.com/BlackHole1/passportsim) 1.0.3 Web 发行版，WASM ABI 3，MIT。离线播放器内置该运行时，附带其许可与 esp-rom-elfs 声明，未使用发行包内的演示固件。
 
-## 2.11.0 分发文件
+## 2.12.0 分发文件
+
+- 更衣室五个部位图标、邮封条纹展示台、色格与锁标记由项目用 RGB565 绘图函数制作，复用现有角色和字体。
 
 - [ESP-IDF 许可](ESP-IDF-LICENSE.txt)与[板级组件许可](../components/board/LICENSE)随源码保留。各依赖的许可适用于对应组件。
 - 试玩页沿用 [PassportSim 许可](../dist/evidence/sim-LICENSE)、[第三方声明](../dist/evidence/sim-THIRD_PARTY.md)、[esp-rom-elfs 许可](../dist/evidence/licenses-esp-rom-elfs.LICENSE)和[补充声明](../dist/evidence/licenses-esp-rom-elfs.NOTICE)。网页可离线使用。

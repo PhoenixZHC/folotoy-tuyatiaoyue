@@ -8,7 +8,7 @@ load:0x403cbf10,len:0xc44
 load:0x403ce710,len:0x2ff8
 entry 0x403cbf1a
 I (7) boot: ESP-IDF HEAD-HASH-NOTFOUND 2nd stage bootloader
-I (7) boot: compile time Dec 19 2026 17:08:29
+I (7) boot: compile time Dec 20 2026 21:45:33
 I (7) boot: chip revision: v1.1
 I (7) boot: efuse block revision: v1.3
 I (7) boot.esp32c3: SPI Speed      : 80MHz
@@ -21,7 +21,7 @@ I (8) boot:  0 nvs              WiFi data        01 02 00009000 00006000
 I (8) boot:  1 phy_init         RF data          01 01 0000f000 00001000
 I (8) boot:  2 factory          factory app      00 00 00010000 007f0000
 I (8) boot: End of partition table
-I (8) esp_image: segment 0: paddr=00010020 vaddr=3c050020 size=2714c0h (2561216) map
+I (8) esp_image: segment 0: paddr=00010020 vaddr=3c050020 size=271898h (2562200) map
 ESP-ROM:esp32c3-eco7-20230720
 Build:Jul 20 2023
 rst:0x1 (POWERON),boot:0xa (SPI_FAST_FLASH_BOOT)
@@ -31,11 +31,11 @@ load:0x3fcd5830,len:0x1584
 load:0x403cbf10,len:0xc44
 load:0x403ce710,len:0x2ff8
 entry 0x403cbf1a
-I (178) esp_image: segment 1: paddr=002814e8 vaddr=3fc8f600 size=091e4h ( 37348) load
-I (181) esp_image: segment 2: paddr=0028a6d4 vaddr=40380000 size=05944h ( 22852) load
-I (183) esp_image: segment 3: paddr=00290020 vaddr=42000020 size=4c3c0h (312256) map
-I (204) esp_image: segment 4: paddr=002dc3e8 vaddr=40385944 size=09ab0h ( 39600) load
-I (207) esp_image: segment 5: paddr=002e5ea0 vaddr=50000000 size=00020h (    32) load
+I (178) esp_image: segment 1: paddr=002818c0 vaddr=3fc8f600 size=091e4h ( 37348) load
+I (181) esp_image: segment 2: paddr=0028aaac vaddr=40380000 size=0556ch ( 21868) load
+I (183) esp_image: segment 3: paddr=00290020 vaddr=42000020 size=4dd88h (318856) map
+I (204) esp_image: segment 4: paddr=002dddb0 vaddr=4038556c size=09e88h ( 40584) load
+I (208) esp_image: segment 5: paddr=002e7c40 vaddr=50000000 size=00020h (    32) load
 I (212) boot: Loaded app from partition at offset 0x10000
 I (212) boot: Disabling RNG early entropy source...
 I (212) cpu_start: Unicore app
@@ -43,18 +43,18 @@ I (220) cpu_start: Pro cpu start user code
 I (220) cpu_start: cpu freq: 160000000 Hz
 I (220) app_init: Application information:
 I (220) app_init: Project name:     cloudpost
-I (220) app_init: App version:      2.11.0
-I (220) app_init: Compile time:     Dec 20 2026 21:18:47
-I (220) app_init: ELF file SHA256:  0e409c2fb...
+I (220) app_init: App version:      2.12.0
+I (220) app_init: Compile time:     Dec 20 2026 21:45:30
+I (220) app_init: ELF file SHA256:  edcf27b04...
 I (220) app_init: ESP-IDF:          HEAD-HASH-NOTFOUND
-I (220) efuse_init: Min chip rev:     v0.3
-I (220) efuse_init: Max chip rev:     v1.99 
-I (220) efuse_init: Chip rev:         v1.1
-I (220) heap_init: Initializing. RAM available for dynamic allocation:
-I (220) heap_init: At 3FC9C850 len 000237B0 (141 KiB): RAM
-I (220) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM
-I (220) heap_init: At 3FCDC710 len 0000294C (10 KiB): Retention RAM
-I (220) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM
+I (221) efuse_init: Min chip rev:     v0.3
+I (221) efuse_init: Max chip rev:     v1.99 
+I (221) efuse_init: Chip rev:         v1.1
+I (221) heap_init: Initializing. RAM available for dynamic allocation:
+I (221) heap_init: At 3FC9C850 len 000237B0 (141 KiB): RAM
+I (221) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM
+I (221) heap_init: At 3FCDC710 len 0000294C (10 KiB): Retention RAM
+I (221) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM
 I (221) spi_flash: detected chip: generic
 I (221) spi_flash: flash io: dio
 I (221) sleep_gpio: Configure to isolate all GPIO pins in sleep state
@@ -91,39 +91,39 @@ I (2851) POST: ui=8 sel=4 route=-1 height=0 stamps=0 best=0 stars=178 tilt=0 mus
 I (3035) POST: ui=13 sel=0 route=-1 height=0 stamps=0 best=0 stars=178 tilt=0 music=1 lang=0 chain=91 score=0 kills=0 total=0 skin=0
 I (3201) POST: mix track=14 master=8 bgm=7 fx=8
 I (3201) POST: ui=4 sel=0 route=-1 height=0 stamps=0 best=0 stars=178 tilt=0 music=1 lang=0 chain=91 score=0 kills=0 total=0 skin=0
-I (4385) POST: frames=41 span_ms=2016 peak_us=14698 bytes=1689600 lag=0 x=40 h=93 stack=5588
-I (6385) POST: frames=60 span_ms=2000 peak_us=8340 bytes=2121984 lag=0 x=133 h=93 stack=5588
+I (4385) POST: frames=41 span_ms=2016 peak_us=14698 bytes=1689600 lag=0 x=40 h=93 stack=5524
+I (6385) POST: frames=60 span_ms=2000 peak_us=8340 bytes=2121984 lag=0 x=133 h=93 stack=5524
 I (6818) POST: mix track=15 master=8 bgm=7 fx=8
 I (7174) POST: play120 p99_ms_bucket=9 over=0
-I (8408) POST: frames=61 span_ms=2016 peak_us=8099 bytes=2119424 lag=0 x=97 h=93 stack=5588
-I (10409) POST: frames=60 span_ms=2000 peak_us=9461 bytes=5155840 lag=0 x=205 h=93 stack=5588
+I (8408) POST: frames=61 span_ms=2016 peak_us=8099 bytes=2119424 lag=0 x=97 h=93 stack=5524
+I (10409) POST: frames=60 span_ms=2000 peak_us=9461 bytes=5155840 lag=0 x=205 h=93 stack=5524
 I (10985) POST: mix track=2 master=8 bgm=7 fx=8
 I (11174) POST: play120 p99_ms_bucket=10 over=0
 I (11902) POST: mix track=14 master=8 bgm=7 fx=8
-I (12409) POST: frames=60 span_ms=2000 peak_us=8711 bytes=2747136 lag=0 x=59 h=93 stack=5588
-I (14409) POST: frames=60 span_ms=2000 peak_us=8562 bytes=5056256 lag=0 x=194 h=93 stack=5588
+I (12409) POST: frames=60 span_ms=2000 peak_us=8711 bytes=2747136 lag=0 x=59 h=93 stack=5524
+I (14409) POST: frames=60 span_ms=2000 peak_us=8562 bytes=5056256 lag=0 x=194 h=93 stack=5524
 I (15176) POST: play120 p99_ms_bucket=9 over=0
 I (15502) POST: mix track=15 master=8 bgm=7 fx=8
-I (16409) POST: frames=60 span_ms=2000 peak_us=8484 bytes=4815104 lag=0 x=56 h=93 stack=5588
+I (16409) POST: frames=60 span_ms=2000 peak_us=8484 bytes=4815104 lag=0 x=56 h=93 stack=5524
 I (17268) POST: mix track=3 master=8 bgm=7 fx=8
 I (18185) POST: mix track=14 master=8 bgm=7 fx=8
-I (18408) POST: frames=60 span_ms=2000 peak_us=8590 bytes=4257280 lag=0 x=95 h=93 stack=5588
+I (18408) POST: frames=60 span_ms=2000 peak_us=8590 bytes=4257280 lag=0 x=95 h=93 stack=5524
 I (19174) POST: play120 p99_ms_bucket=9 over=0
-I (20408) POST: frames=60 span_ms=2000 peak_us=8301 bytes=2449920 lag=0 x=211 h=93 stack=5588
+I (20408) POST: frames=60 span_ms=2000 peak_us=8301 bytes=2449920 lag=0 x=211 h=93 stack=5524
 I (21785) POST: mix track=15 master=8 bgm=7 fx=8
-I (22409) POST: frames=60 span_ms=2000 peak_us=8127 bytes=2032640 lag=0 x=109 h=93 stack=5588
+I (22409) POST: frames=60 span_ms=2000 peak_us=8127 bytes=2032640 lag=0 x=109 h=93 stack=5524
 I (23175) POST: play120 p99_ms_bucket=9 over=0
-I (24410) POST: frames=60 span_ms=2000 peak_us=8494 bytes=4088832 lag=0 x=66 h=93 stack=5588
+I (24410) POST: frames=60 span_ms=2000 peak_us=8494 bytes=4088832 lag=0 x=66 h=93 stack=5524
 I (25819) POST: mix track=4 master=8 bgm=7 fx=8
-I (26407) POST: frames=60 span_ms=2000 peak_us=9545 bytes=2390528 lag=0 x=103 h=93 stack=5588
+I (26407) POST: frames=60 span_ms=2000 peak_us=9545 bytes=2390528 lag=0 x=103 h=93 stack=5524
 I (26735) POST: mix track=14 master=8 bgm=7 fx=8
 I (27176) POST: play120 p99_ms_bucket=9 over=0
-I (28410) POST: frames=60 span_ms=2000 peak_us=8645 bytes=2419456 lag=0 x=22 h=93 stack=5588
+I (28410) POST: frames=60 span_ms=2000 peak_us=8645 bytes=2419456 lag=0 x=22 h=93 stack=5524
 I (30385) POST: mix track=15 master=8 bgm=7 fx=8
-I (30409) POST: frames=60 span_ms=2000 peak_us=7958 bytes=2444032 lag=0 x=114 h=93 stack=5588
+I (30409) POST: frames=60 span_ms=2000 peak_us=7958 bytes=2444032 lag=0 x=114 h=93 stack=5524
 I (31175) POST: play120 p99_ms_bucket=9 over=0
-I (32409) POST: frames=60 span_ms=2000 peak_us=8397 bytes=2704128 lag=0 x=139 h=93 stack=5588
-I (34408) POST: frames=60 span_ms=2000 peak_us=9921 bytes=4093440 lag=0 x=111 h=93 stack=5588
+I (32409) POST: frames=60 span_ms=2000 peak_us=8397 bytes=2704128 lag=0 x=139 h=93 stack=5524
+I (34408) POST: frames=60 span_ms=2000 peak_us=9921 bytes=4093440 lag=0 x=111 h=93 stack=5524
 I (35169) POST: mix track=5 master=8 bgm=7 fx=8
 I (35177) POST: play120 p99_ms_bucket=10 over=0
 I (36085) POST: mix track=14 master=8 bgm=7 fx=8
@@ -203,25 +203,25 @@ I (111178) POST: play120 p99_ms_bucket=9 over=0
 I (112420) POST: frames=60 span_ms=2016 peak_us=8670 bytes=5657088 lag=0 x=175 h=93 stack=5460
 I (114444) POST: frames=61 span_ms=2016 peak_us=8721 bytes=5631232 lag=0 x=90 h=93 stack=5460
 I (115176) POST: play120 p99_ms_bucket=9 over=0
-I (116444) POST: frames=60 span_ms=2000 peak_us=8698 bytes=5121280 lag=0 x=118 h=93 stack=5460
+I (116444) POST: frames=60 span_ms=2000 peak_us=8698 bytes=5121792 lag=0 x=119 h=93 stack=5460
 I (116687) POST: mix track=11 master=8 bgm=7 fx=8
 I (117604) POST: mix track=14 master=8 bgm=7 fx=8
-I (118443) POST: frames=60 span_ms=2000 peak_us=8698 bytes=3184896 lag=0 x=42 h=93 stack=5460
+I (118443) POST: frames=60 span_ms=2000 peak_us=8698 bytes=3184384 lag=0 x=43 h=93 stack=5460
 I (119177) POST: play120 p99_ms_bucket=9 over=0
-I (120443) POST: frames=60 span_ms=2000 peak_us=8733 bytes=2623232 lag=0 x=135 h=93 stack=5460
+I (120443) POST: frames=60 span_ms=2000 peak_us=8747 bytes=2488832 lag=0 x=136 h=93 stack=5460
 I (122404) POST: mix track=15 master=8 bgm=7 fx=8
-I (122444) POST: frames=60 span_ms=2000 peak_us=8357 bytes=2268928 lag=0 x=117 h=93 stack=5460
+I (122444) POST: frames=60 span_ms=2000 peak_us=8354 bytes=2262528 lag=0 x=118 h=93 stack=5460
 I (123178) POST: play120 p99_ms_bucket=9 over=0
-I (124443) POST: frames=60 span_ms=2000 peak_us=8512 bytes=2484992 lag=0 x=111 h=93 stack=5460
-I (126443) POST: frames=60 span_ms=2000 peak_us=9696 bytes=3667200 lag=0 x=147 h=93 stack=5460
+I (124443) POST: frames=60 span_ms=2000 peak_us=8501 bytes=2519040 lag=0 x=113 h=93 stack=5460
+I (126443) POST: frames=60 span_ms=2000 peak_us=9656 bytes=3722752 lag=0 x=138 h=93 stack=5460
 I (127180) POST: play120 p99_ms_bucket=10 over=0
 I (127654) POST: mix track=12 master=8 bgm=7 fx=8
-I (128443) POST: frames=60 span_ms=2000 peak_us=9902 bytes=4728832 lag=0 x=145 h=93 stack=5460
+I (128443) POST: frames=60 span_ms=2000 peak_us=9890 bytes=4727808 lag=0 x=145 h=93 stack=5460
 I (128571) POST: mix track=14 master=8 bgm=7 fx=8
-I (130444) POST: frames=60 span_ms=2000 peak_us=9725 bytes=4510976 lag=0 x=14 h=93 stack=5460
+I (130444) POST: frames=60 span_ms=2000 peak_us=9723 bytes=4510464 lag=0 x=14 h=93 stack=5460
 I (131176) POST: play120 p99_ms_bucket=10 over=0
 I (132446) POST: frames=60 span_ms=2000 peak_us=9271 bytes=3787264 lag=0 x=115 h=93 stack=5460
-I (134445) POST: frames=60 span_ms=2000 peak_us=9402 bytes=3979776 lag=0 x=119 h=93 stack=5460
+I (134445) POST: frames=60 span_ms=2000 peak_us=9402 bytes=3980032 lag=0 x=119 h=93 stack=5460
 I (135178) POST: play120 p99_ms_bucket=10 over=0
 I (136171) POST: mix track=15 master=8 bgm=7 fx=8
 I (136445) POST: frames=60 span_ms=2000 peak_us=10006 bytes=4329472 lag=0 x=98 h=93 stack=5460

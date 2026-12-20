@@ -1,6 +1,6 @@
 # AI Passport 竖屏跳跃游戏选型与显示预算
 
-**2.11.0 采用 32 行分块、双缓冲与异步 DMA。** 当前构建使用 ESP-IDF 5.5.4。两块 240 × 32 的 RGB565 缓冲共占 30 KiB，每条带仅传有变化的横向范围。实机测量与模拟器结果分开列在[验收报告](acceptance.zh-CN.md)。
+**2.12.0 采用 32 行分块、双缓冲与异步 DMA。** 当前构建使用 ESP-IDF 5.5.4。两块 240 × 32 的 RGB565 缓冲共占 30 KiB，每条带仅传有变化的横向范围。实机测量与模拟器结果分开列在[验收报告](acceptance.zh-CN.md)。
 
 以下保留立项时基于 AI Passport [上游 b2c65ce](https://github.com/FoloToy/ai-passport/commit/b2c65ce162dfe18803af60040a038ff136132af3) 的方案比较。20 行和固定远景用于早期估算，正式版采用滚动背景和像素比较。
 

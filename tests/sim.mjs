@@ -112,6 +112,38 @@ try{
         for(let n=0;n<40&&!log.includes('BENCH bytes=');n++)step(500);
         assert(log.includes('BENCH bytes='));
         step(250);shot('final');passed.push('360 frames and audio');
+    }else if(process.env.WARDROBE){
+        step(1550);check(0,0,'home');
+        for(let lang=0;lang<2;lang++){
+            if(lang){tap(up);tap(ok);tap(up);}
+            else{tap(up);tap(up);}
+            tap(ok);check(8,0,'club'+lang);tap(ok);
+            const heads=new Set();
+            for(let slot=0;slot<5;slot++){
+                for(let item=0;item<=7;item++){
+                    const tag='fit'+lang+slot+item;
+                    if(item)tap(down);
+                    check(9,item,tag);
+                    const frame=read(dir+'/'+tag+'.rgb');
+                    const top=sha(frame.subarray(13*480,49*480));
+                    if(!item)heads.add(top);
+                    assert.equal(heads.size,slot+1);
+                    assert(heads.has(top));
+                    if(item>0&&item<7){
+                        tap(ok);check(9,item,tag+'Locked');
+                        const after=read(dir+'/'+tag+'Locked.rgb');
+                        assert(frame.subarray(179*480).equals(after.subarray(179*480)),tag);
+                        assert.equal(sha(after.subarray(13*480,49*480)),top);
+                    }
+                }
+                tap(down);tap(ok);
+            }
+            check(8,0,'done'+lang);
+            tap(ok);tap(up);tap(ok);check(8,0,'exit'+lang);
+            tap(up);tap(ok);check(0,4,'back'+lang);
+            tap(down);tap(down);
+        }
+        passed.push('80 wardrobe states, blocked selections, wrap and early exit');
     }else if(process.env.SHOWCASE){
         step(1550);check(0,0,'home');
         tap(up,95,340);check(0,5,'language');
